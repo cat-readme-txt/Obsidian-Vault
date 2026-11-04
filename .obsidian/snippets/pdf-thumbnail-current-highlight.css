@@ -1,0 +1,14 @@
+/* Give the current PDF thumbnail a clear accent border. */
+.pdf-sidebar-container .pdf-thumbnail-view .thumbnail.selected {
+  border-color: var(--interactive-accent) !important;
+  /* outline: 2px solid var(--interactive-accent); */
+  outline-offset: 2px;
+}
+
+
+/* Highlight its page-number badge too.
+.pdf-sidebar-container .pdf-thumbnail-view .thumbnail.selected::after {
+  background-color: var(--interactive-accent) !important;
+  color: var(--text-on-accent) !important;
+}
+*/

@@ -1,0 +1,6 @@
+{
+  "tinymist.typstExtraArgs": [
+    "--package-path",
+    "${workspaceFolder}/dotfiles/typst"
+  ]
+}

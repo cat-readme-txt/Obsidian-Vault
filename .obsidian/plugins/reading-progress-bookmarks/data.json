@@ -1,0 +1,247 @@
+{
+  "version": 3,
+  "settings": {
+    "autoResume": true,
+    "reuseOpenTabs": false,
+    "completionThreshold": 0.98,
+    "restartFromTopOnComplete": false,
+    "debugLogging": false
+  },
+  "positions": {
+    "Text Books/Math/Hammack Book of Proof.pdf": {
+      "kind": "pdf",
+      "progress": 0.806226815085651,
+      "scrollTop": 756329.4375,
+      "page": 307,
+      "totalPages": 380,
+      "pageOffset": 0.03277494651953426,
+      "updatedAt": 1793827940584,
+      "fileMtime": 1788923134074,
+      "restartFromTopOnNextOpen": false
+    },
+    "MATH 257 Linear Algebra/Notes/Concepts & Theorems W5.pdf": {
+      "kind": "pdf",
+      "progress": 0.2136700123250095,
+      "scrollTop": 490.8000183105469,
+      "updatedAt": 1793413939423,
+      "fileMtime": 1788287859596,
+      "restartFromTopOnNextOpen": false,
+      "page": 1,
+      "totalPages": 2,
+      "pageOffset": 0.2957339100142665
+    },
+    "MATH 257 Linear Algebra/Notes/Concepts & Theorems W6.pdf": {
+      "kind": "pdf",
+      "progress": 0,
+      "scrollTop": 0,
+      "updatedAt": 1793413941302,
+      "fileMtime": 1788287903825,
+      "restartFromTopOnNextOpen": false,
+      "page": 1,
+      "totalPages": 3,
+      "pageOffset": 0
+    },
+    "MATH 257 Linear Algebra/Notes/Concepts & Theorems W7.pdf": {
+      "kind": "pdf",
+      "progress": 0.8887035879849001,
+      "scrollTop": 3516.60009765625,
+      "updatedAt": 1793413980094,
+      "fileMtime": 1788287934047,
+      "restartFromTopOnNextOpen": false,
+      "page": 3,
+      "totalPages": 3,
+      "pageOffset": 0.11894432245096224
+    },
+    "MATH 257 Linear Algebra/Notes/Concepts & Theorems W9.pdf": {
+      "kind": "pdf",
+      "progress": 1,
+      "scrollTop": 0,
+      "updatedAt": 1793488916612,
+      "fileMtime": 1788292009112,
+      "restartFromTopOnNextOpen": false
+    },
+    "MATH 257 Linear Algebra/Notes/Concepts & Theorems W8.pdf": {
+      "kind": "pdf",
+      "progress": 0,
+      "scrollTop": 0,
+      "updatedAt": 1793653209833,
+      "fileMtime": 1788291976229,
+      "restartFromTopOnNextOpen": false,
+      "page": 1,
+      "totalPages": 2,
+      "pageOffset": 0
+    },
+    "MATH 441 Differential Equations/Slides/Lecture 21 Slides.pdf": {
+      "kind": "pdf",
+      "progress": 0.8683811938842266,
+      "scrollTop": 9623.400390625,
+      "updatedAt": 1793488911781,
+      "fileMtime": 1788021948839,
+      "restartFromTopOnNextOpen": false,
+      "page": 8,
+      "totalPages": 10,
+      "pageOffset": 0.949249701838038
+    },
+    "MATH 441 Differential Equations/Homework/lastname_441HW06.pdf": {
+      "kind": "pdf",
+      "progress": 0,
+      "scrollTop": 0,
+      "updatedAt": 1793488914347,
+      "fileMtime": 1788021948822,
+      "restartFromTopOnNextOpen": false,
+      "page": 1,
+      "totalPages": 3,
+      "pageOffset": 0
+    },
+    "MATH 441 Differential Equations/Slides/Lecture 22 Slides.pdf": {
+      "kind": "pdf",
+      "progress": 0.9897037398930454,
+      "scrollTop": 19339.80078125,
+      "updatedAt": 1793488911171,
+      "fileMtime": 1793460681546,
+      "restartFromTopOnNextOpen": false,
+      "page": 16,
+      "totalPages": 17,
+      "pageOffset": 0.9885912367025518
+    },
+    "MATH 441 Differential Equations/Slides/Lecture 23 Slides.pdf": {
+      "kind": "pdf",
+      "progress": 0.8581074143089374,
+      "scrollTop": 9303.6005859375,
+      "updatedAt": 1793488910086,
+      "fileMtime": 1793460693921,
+      "restartFromTopOnNextOpen": false,
+      "page": 8,
+      "totalPages": 9,
+      "pageOffset": 0.05780609948702135
+    },
+    "Check List.md": {
+      "kind": "markdown",
+      "progress": 1,
+      "scrollTop": 0,
+      "updatedAt": 1793653226466,
+      "fileMtime": 1788924693072,
+      "restartFromTopOnNextOpen": false,
+      "mode": "preview",
+      "line": 37,
+      "totalLines": 37
+    },
+    "MATH 441 Differential Equations/Slides/Lecture 24 Slides.pdf": {
+      "kind": "pdf",
+      "progress": 1,
+      "scrollTop": 0,
+      "updatedAt": 1793570469496,
+      "fileMtime": 1793488815038,
+      "restartFromTopOnNextOpen": false
+    },
+    "MATH 441 Differential Equations/Slides/Lecture 25 Slides.pdf": {
+      "kind": "pdf",
+      "progress": 1,
+      "scrollTop": 0,
+      "updatedAt": 1793640899930,
+      "fileMtime": 1793488825103,
+      "restartFromTopOnNextOpen": false
+    },
+    "MATH 441 Differential Equations/Slides/Lecture 26 Slides.pdf": {
+      "kind": "pdf",
+      "progress": 1,
+      "scrollTop": 0,
+      "updatedAt": 1793749112474,
+      "fileMtime": 1793636474849,
+      "restartFromTopOnNextOpen": false
+    },
+    "CS 173 Discrete Structures/Lecture Notes/Chapter 2/ln08.pdf": {
+      "kind": "pdf",
+      "progress": 1,
+      "scrollTop": 0,
+      "updatedAt": 1793691274305,
+      "fileMtime": 1793650397231,
+      "restartFromTopOnNextOpen": false
+    },
+    "MATH 257 Linear Algebra/Notes/(filled) Complete Lectur Notes.pdf": {
+      "kind": "pdf",
+      "progress": 1,
+      "scrollTop": 0,
+      "updatedAt": 1793653214058,
+      "fileMtime": 1788292258712,
+      "restartFromTopOnNextOpen": false
+    },
+    "MATH 441 Differential Equations/Homework/lastname_441HW04.pdf": {
+      "kind": "pdf",
+      "progress": 0,
+      "scrollTop": 0,
+      "updatedAt": 1793653217152,
+      "fileMtime": 1788021948821,
+      "restartFromTopOnNextOpen": false,
+      "page": 1,
+      "totalPages": 3,
+      "pageOffset": 0
+    },
+    "Dr. Pal Physics Project/Pasta/03-cuda.md": {
+      "kind": "markdown",
+      "progress": 1,
+      "scrollTop": null,
+      "line": 311,
+      "totalLines": 311,
+      "updatedAt": 1793770943773,
+      "fileMtime": 1789702427845,
+      "mode": "preview",
+      "restartFromTopOnNextOpen": false
+    },
+    "Text Books/ECE/CUDA Programming Guide.pdf": {
+      "kind": "pdf",
+      "progress": 1,
+      "scrollTop": 0,
+      "updatedAt": 1793653219907,
+      "fileMtime": 1789510753865,
+      "restartFromTopOnNextOpen": false
+    },
+    "CS 173 Discrete Structures/Lecture Notes/Chapter 1/ln05.pdf": {
+      "kind": "pdf",
+      "progress": 0.01398838408803432,
+      "scrollTop": 173.40000915527344,
+      "page": 1,
+      "totalPages": 6,
+      "pageOffset": 0.07756307102377652,
+      "updatedAt": 1793812091622,
+      "fileMtime": 1790871889440,
+      "restartFromTopOnNextOpen": false
+    },
+    "Text Books/Math/Putnam and Beyond.pdf": {
+      "kind": "pdf",
+      "progress": 1,
+      "scrollTop": 0,
+      "updatedAt": 1793813457292,
+      "fileMtime": 1788921211381,
+      "restartFromTopOnNextOpen": false
+    },
+    "Text Books/Math/Diestel Graph Theory.pdf": {
+      "kind": "pdf",
+      "progress": 1,
+      "scrollTop": 0,
+      "updatedAt": 1793813453508,
+      "fileMtime": 1793460522378,
+      "restartFromTopOnNextOpen": false
+    },
+    "Text Books/Latin/Wheelock - Latin.pdf": {
+      "kind": "pdf",
+      "progress": 1,
+      "scrollTop": 0,
+      "updatedAt": 1793813452929,
+      "fileMtime": 1793813299373,
+      "restartFromTopOnNextOpen": false
+    },
+    "CS 173 Discrete Structures/Problem Sets/ps07.pdf": {
+      "kind": "pdf",
+      "progress": 0.1700164820059913,
+      "scrollTop": 206.40000915527344,
+      "page": 1,
+      "totalPages": 1,
+      "pageOffset": 0.09232420832851918,
+      "updatedAt": 1793827933588,
+      "fileMtime": 1793747961247,
+      "restartFromTopOnNextOpen": false
+    }
+  },
+  "bookmarks": {}
+}

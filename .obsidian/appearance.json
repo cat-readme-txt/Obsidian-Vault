@@ -2,6 +2,7 @@
   "translucency": false,
   "enabledCssSnippets": [
     "heading-colors",
-    "wider-horizontal-view"
+    "wider-horizontal-view",
+    "pdf-thumbnail-current-highlight"
   ]
 }

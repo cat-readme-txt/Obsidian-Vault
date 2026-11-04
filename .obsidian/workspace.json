@@ -4,218 +4,171 @@
     "type": "split",
     "children": [
       {
-        "id": "64d100bf936a2349",
-        "type": "split",
+        "id": "abc68b301ba7c4ee",
+        "type": "tabs",
         "children": [
           {
-            "id": "abc68b301ba7c4ee",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "31fd3b340a7a4659",
-                "type": "leaf",
-                "state": {
-                  "type": "pdf",
-                  "state": {
-                    "file": "Text Books/ECE/Agarwal and Lang (2005) Foundations of Analog and Digital.pdf"
-                  },
-                  "icon": "lucide-file-text",
-                  "title": "Agarwal and Lang (2005) Foundations of Analog and Digital"
-                }
+            "id": "4a60c87987a6535a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Check List.md",
+                "mode": "preview",
+                "source": true
               },
-              {
-                "id": "e9442e5a6fac3fac",
-                "type": "leaf",
-                "state": {
-                  "type": "pdf",
-                  "state": {
-                    "file": "Text Books/Math/Axler Linear Algebra Done Right.pdf"
-                  },
-                  "icon": "lucide-file-text",
-                  "title": "Axler Linear Algebra Done Right"
-                }
-              },
-              {
-                "id": "828b54738db4166a",
-                "type": "leaf",
-                "state": {
-                  "type": "pdf",
-                  "state": {
-                    "file": "Text Books/Math/Putnam and Beyond.pdf"
-                  },
-                  "icon": "lucide-file-text",
-                  "title": "Putnam and Beyond"
-                }
-              },
-              {
-                "id": "e5f73db362032a80",
-                "type": "leaf",
-                "state": {
-                  "type": "pdf",
-                  "state": {
-                    "file": "Text Books/CS/Laaksonen Competitive Programmer's Handbook.pdf"
-                  },
-                  "icon": "lucide-file-text",
-                  "title": "Laaksonen Competitive Programmer's Handbook"
-                }
-              },
-              {
-                "id": "4a60c87987a6535a",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Check List.md",
-                    "mode": "preview",
-                    "source": true
-                  },
-                  "icon": "lucide-file",
-                  "title": "Check List"
-                }
-              },
-              {
-                "id": "068361faa5568ae9",
-                "type": "leaf",
-                "state": {
-                  "type": "pdf",
-                  "state": {
-                    "file": "MATH 257 Linear Algebra/Notes/Concepts & Theorems W4.pdf"
-                  },
-                  "icon": "lucide-file-text",
-                  "title": "Concepts & Theorems W4"
-                }
-              },
-              {
-                "id": "67411bcd032499da",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Dr. Pal Physics Project/Pasta/00-start-here.md",
-                    "mode": "preview",
-                    "source": true
-                  },
-                  "icon": "lucide-file",
-                  "title": "00-start-here"
-                }
-              },
-              {
-                "id": "c2e990d450c6ab27",
-                "type": "leaf",
-                "state": {
-                  "type": "pdf",
-                  "state": {
-                    "file": "MATH 441 Differential Equations/Slides/Lecture 21 Slides.pdf"
-                  },
-                  "icon": "lucide-file-text",
-                  "title": "Lecture 21 Slides"
-                }
-              },
-              {
-                "id": "f3cbed2103bb02a4",
-                "type": "leaf",
-                "state": {
-                  "type": "pdf",
-                  "state": {
-                    "file": "Text Books/ECE/CUDA Programming Guide.pdf"
-                  },
-                  "icon": "lucide-file-text",
-                  "title": "CUDA Programming Guide"
-                }
-              },
-              {
-                "id": "230d916596d0c307",
-                "type": "leaf",
-                "state": {
-                  "type": "pdf",
-                  "state": {
-                    "file": "MATH 257 Linear Algebra/Notes/Concepts & Theorems W5.pdf"
-                  },
-                  "icon": "lucide-file-text",
-                  "title": "Concepts & Theorems W5"
-                }
-              },
-              {
-                "id": "c596ca9399732f30",
-                "type": "leaf",
-                "state": {
-                  "type": "pdf",
-                  "state": {
-                    "file": "Text Books/Physics/Mechanics & E&M/Halliday Resnick Krane Physics Volume 2.pdf"
-                  },
-                  "icon": "lucide-file-text",
-                  "title": "Halliday Resnick Krane Physics Volume 2"
-                }
-              },
-              {
-                "id": "4705cc82c5db73b1",
-                "type": "leaf",
-                "state": {
-                  "type": "pdf",
-                  "state": {
-                    "file": "MATH 441 Differential Equations/Homework/lastname_441HW03.pdf"
-                  },
-                  "icon": "lucide-file-text",
-                  "title": "lastname_441HW03"
-                }
-              },
-              {
-                "id": "996e7fa5397e5ea6",
-                "type": "leaf",
-                "state": {
-                  "type": "pdf",
-                  "state": {
-                    "file": "MATH 441 Differential Equations/Homework/Wang_441HW03.pdf"
-                  },
-                  "icon": "lucide-file-text",
-                  "title": "Wang_441HW03"
-                }
-              },
-              {
-                "id": "65750aecfa51be00",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Dr. Pal Physics Project/Pasta/04-pasta.md",
-                    "mode": "source",
-                    "source": true
-                  },
-                  "icon": "lucide-file",
-                  "title": "04-pasta"
-                }
-              }
-            ],
-            "currentTab": 13
+              "icon": "lucide-file",
+              "title": "Check List"
+            }
           },
           {
-            "id": "76a4dc40b4bf1d11",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "f4f9ebc80298acae",
-                "type": "leaf",
-                "state": {
-                  "type": "terminal-view",
-                  "state": {
-                    "tabs": [
-                      {
-                        "name": "Terminal 1",
-                        "color": "",
-                        "cwd": "/Users/gjimb/Documents/Obsidian Vault",
-                        "bufferSerial": "\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ \u001b[?2004h"
-                      }
-                    ],
-                    "activeIndex": 0
-                  },
-                  "icon": "terminal",
-                  "title": "Terminal"
-                }
-              }
-            ]
+            "id": "f3cbed2103bb02a4",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Text Books/ECE/CUDA Programming Guide.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "CUDA Programming Guide"
+            }
+          },
+          {
+            "id": "c5913dfa3bf3b92a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Dr. Pal Physics Project/Pasta/03-cuda.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "03-cuda"
+            }
+          },
+          {
+            "id": "c0fbb39c286bdcb1",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "MATH 257 Linear Algebra/Notes/(filled) Complete Lectur Notes.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "(filled) Complete Lectur Notes"
+            }
+          },
+          {
+            "id": "64463baac8aa1bdf",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "MATH 257 Linear Algebra/Notes/Concepts & Theorems W9.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Concepts & Theorems W9"
+            }
+          },
+          {
+            "id": "04cd3cb987695c25",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "MATH 441 Differential Equations/Slides/Lecture 24 Slides.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Lecture 24 Slides"
+            }
+          },
+          {
+            "id": "fb47322e7dab32db",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "MATH 441 Differential Equations/Slides/Lecture 25 Slides.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Lecture 25 Slides"
+            }
+          },
+          {
+            "id": "33eb2d498d6fce2b",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "MATH 441 Differential Equations/Slides/Lecture 26 Slides.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Lecture 26 Slides"
+            }
+          },
+          {
+            "id": "9b6fd285b4bebe1c",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Text Books/Math/Putnam and Beyond.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Putnam and Beyond"
+            }
+          },
+          {
+            "id": "188a6a21738b18d0",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Text Books/Math/Diestel Graph Theory.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Diestel Graph Theory"
+            }
+          },
+          {
+            "id": "234a389ee1b62d52",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Text Books/Latin/Wheelock - Latin.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Wheelock - Latin"
+            }
+          },
+          {
+            "id": "628328b8568adc81",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Text Books/Math/Hammack Book of Proof.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Hammack Book of Proof"
+            }
+          },
+          {
+            "id": "b7d1b7a22ab10c67",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Text Books/Math/Hammack Book of Proof.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Hammack Book of Proof"
+            }
           }
         ],
-        "direction": "horizontal"
+        "currentTab": 12
       }
     ],
     "direction": "vertical"
@@ -235,7 +188,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false,
+                "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -277,7 +230,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "b584ce79f1eaf50b",
@@ -394,88 +348,77 @@
               "icon": "spreadsheet",
               "title": "Advanced Tables"
             }
-          },
-          {
-            "id": "c91ed06071dbe209",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
           }
         ],
-        "currentTab": 8
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
-    "width": 349.203125,
+    "width": 401.9796142578125,
     "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
-      "table-editor-obsidian:Advanced Tables Toolbar": false,
-      "realclaudian:Open Claudian": false,
-      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
+      "daily-notes:Open today's daily note": true,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false,
+      "command-palette:Open command palette": true,
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "realclaudian:Open Claudian": false,
       "lean-terminal:Open terminal": false
     }
   },
-  "active": "f4f9ebc80298acae",
+  "active": "b7d1b7a22ab10c67",
   "lastOpenFiles": [
-    "MATH 441 Differential Equations/Slides/Lecture 13 Slides.pdf",
-    "MATH 441 Differential Equations/Slides/Lecture 12 Slides.pdf",
-    "MATH 441 Differential Equations/Slides/Lecture 01 Slides.pdf",
-    "MATH 441 Differential Equations/Slides/Lecture 02 Slides.pdf",
-    "MATH 441 Differential Equations/Slides/Lecture 03 Slides.pdf",
-    "MATH 441 Differential Equations/Slides/Lecture 04 Slides.pdf",
-    "MATH 441 Differential Equations/Slides/Lecture 05 Slides.pdf",
-    "MATH 441 Differential Equations/Slides/Lecture 06 Slides.pdf",
-    "MATH 441 Differential Equations/Slides/Lecture 07 Slides.pdf",
-    "MATH 441 Differential Equations/Slides/Lecture 08 Slides.pdf",
-    "MATH 441 Differential Equations/Slides/Lecture 09 Slides.pdf",
-    "MATH 441 Differential Equations/Notes/Existence and Uniqueness Theorem for a First-Order IVP.md",
-    "MATH 441 Differential Equations/Notes/Brachistochrone Problem.md",
-    "MATH 441 Differential Equations/Notes/Existence and Uniqueness Theorem for First-Order Linear Equations.md",
-    "MATH 441 Differential Equations/Notes/Bernoulli Equations.md",
-    "Excalidraw/ECE 110/(editable) HW5.md",
-    "MATH 241/Series.jpeg",
-    "questions.md",
-    "Excalidraw/Drawing 2026-09-28 19.21.06.excalidraw.md",
-    "Excalidraw/Drawing 2026-09-27 14.53.17.excalidraw.md",
-    "Excalidraw/MATH 441/(editable) Wang_441HW05.md",
-    "Excalidraw/ECE 110/(editable) HW4.md",
-    "Check List.md",
-    "Dr. Pal Physics Project/Pasta/00-start-here.md",
-    "Excalidraw/CS 173/(editable) Problem Set 2.md",
-    "Excalidraw/MATH 441/(editable) Wang_441HW02.md",
-    "Excalidraw/ECE 110/(editable) Engineering Ethics Pre Lab.md",
-    "Opportunities.md",
-    "Excalidraw/Drawing 2026-09-20 15.04.51.excalidraw.md",
-    "Dr. Pal Physics Project/Hamiltonian/00-start-here.md",
-    "Dr. Pal Physics Project/Pasta/01-tooling.md",
-    "Dr. Pal Physics Project/Pasta/02-forces.md",
+    "CS 173 Discrete Structures/Problem Sets/ps07.pdf",
+    "Text Books/Math/Hammack Book of Proof.pdf",
+    "Text Books/Math/Putnam and Beyond.pdf",
+    "Text Books/Math/Diestel Graph Theory.pdf",
+    "Text Books/Latin/Wheelock - Latin.pdf",
+    "Text Books/Latin",
+    "Text Books/Math/J. D. Hamkins - Lectures on the Philosophy of Mathematics.pdf",
+    "CS 173 Discrete Structures/Lecture Notes/Chapter 1/ln05.pdf",
     "Dr. Pal Physics Project/Pasta/03-cuda.md",
-    "Dr. Pal Physics Project/Pasta/04-pasta.md",
-    "Dr. Pal Physics Project/Pasta/05-coda.md",
-    "Dr. Pal Physics Project/Pasta/06-checklist.md",
-    "Dr. Pal Physics Project/Hamiltonian/01-tooling.md",
+    "MATH 441 Differential Equations/Slides/Lecture 26 Slides.pdf",
+    "CS 173 Discrete Structures/Solution Sets/ss04.pdf",
+    "Excalidraw/MATH 441/(editable) Wang_441HW07.md",
+    "CS 173 Discrete Structures/Lecture Notes/Chapter 2/ln08.pdf",
+    "Check List.md",
+    "MATH 441 Differential Equations/Slides/Untitled 1.md",
+    "MATH 441 Differential Equations/Slides/Untitled.md",
+    "Excalidraw/Drawing 2026-10-31 18.47.54.excalidraw.md",
+    "Excalidraw/Drawing 2026-10-31 18.42.00.excalidraw.md",
+    "Excalidraw/Drawing 2026-10-31 18.40.54.excalidraw.md",
+    "Excalidraw/Drawing 2026-10-31 18.41.30.excalidraw.md",
+    "Excalidraw/MATH 441/(editable) Wang_441HW06.md",
+    "Excalidraw/ECE 110/(editable) HW9.md",
+    "CS 173 Discrete Structures/Problem Sets/ps06 proofs.md",
+    "Excalidraw/ECE 110/(editable) HW8.md",
+    "Excalidraw/CS 173/(editable) ps06.md",
+    "Excalidraw/CS 173/(editable) ps05.md",
+    "CS 173 Discrete Structures/Problem Sets/ps05 proofs.md",
+    "ECE 110 Intro to Electronics/Science Olympiad Circuit Lab Binder.md",
+    "MATH 241/Series.jpeg",
+    "AxionElectron.md",
+    "Axler Linear Algebra Done Right.md",
+    "Dr. Pal Physics Project/Pasta/02-forces.md",
+    "Dr. Pal Physics Project/Pasta/00-start-here.md",
+    "Excalidraw/attachments/Pasted image 20261022234734.png",
+    "Excalidraw/attachments/Pasted image 20261021205147.png",
+    "Dr. Pal Physics Project/Pasta/01-tooling.md",
+    "Untitled.canvas",
+    "2026-10-21.md",
+    "Excalidraw/ECE 110/(editable) HW7.md",
+    "MATH 241/Trig Identities.png",
+    "CS 173 Discrete Structures/Well-Formed Formula (wff).md",
+    "MATH 241/Quadric Surfaces.png",
     "C++/attachments/Pasted image 20260910235946.png",
-    "MATH 241/attachments/Pasted image 20260902121124.png",
-    "MATH 241/attachments/Pasted image 20260828074104.png",
     "MATH 441 Differential Equations/Exams/Wang_441Exam1_page2.jpeg",
     "MATH 441 Differential Equations/Exams/Wang_441Exam1_page1.jpeg",
     "MATH 441/Wang_441Exam1_page2.jpeg",
-    "MATH 441/Wang_441Exam1_page1.jpeg",
-    "MATH 441/Homework/Wang_441Exam1_page2.jpeg",
-    "MATH 441/Homework/Wang_441Exam1_page1.jpeg",
-    "Untitled.canvas"
+    "MATH 441/Wang_441Exam1_page1.jpeg"
   ]
 }

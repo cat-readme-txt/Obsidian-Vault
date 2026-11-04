@@ -80,6 +80,26 @@ You can also access script settings at the bottom of Excalidraw Plugin settings.
 `;
 
 async function run() {
+    const numberedFrames = ea.getViewElements().filter(
+      el => el.type === "frame"
+        && !el.isDeleted
+        && /^\d+$/.test(el.name ?? "")
+    );
+
+    if (numberedFrames.length > 0) {
+      const width = 2;
+
+      ea.clear();
+      ea.copyViewElementsToEAforEditing(numberedFrames);
+
+      for (const frame of numberedFrames) {
+        ea.getElement(frame.id).name =
+        String(Number(frame.name)).padStart(width, "0");  
+      }
+
+      await ea.addElementsToView(false, true, false);
+      ea.clear();
+    }
   modal = new ea.FloatingModal(ea.plugin.app);
   window.excalidrawPrintableLayoutWizardModal = modal;
   modal.contentEl.empty();
@@ -389,7 +409,26 @@ async function run() {
     );
   };
 
-  const printToPDF = async (marginSize) => {  
+  const printToPDF = async (marginSize) => { 
+    const numberedFrames = ea.getViewElements().filter(
+      el => el.type === "frame"
+        && !el.isDeleted
+        && /^\d+$/.test(el.name ?? "")
+    );
+
+    if (numberedFrames.length > 0) {
+      const width = 2;
+      ea.clear();
+      ea.copyViewElementsToEAforEditing(numberedFrames);
+
+      for (const frame of numberedFrames) {
+        ea.getElement(frame.id).name =
+        String(Number(frame.name)).padStart(width, "0");  
+      }
+
+      await ea.addElementsToView(false, true, false);
+      ea.clear();
+    }
     const margin = MARGINS[marginSize] || 0;  
     
     // Save margin setting

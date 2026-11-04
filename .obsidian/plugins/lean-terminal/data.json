@@ -7,6 +7,7 @@
   "fontSize": 14,
   "fontFamily": "Menlo, Monaco, 'Courier New', monospace",
   "lineHeight": 1,
+  "minimumContrastRatio": 4.5,
   "theme": "auto",
   "backgroundColor": "",
   "cursorBlink": true,
@@ -22,6 +23,41 @@
   "persistBuffer": true,
   "recentSessionsMax": 10,
   "recentSessions": [
+    {
+      "name": "Terminal 1",
+      "color": "",
+      "cwd": "/Users/gjimb/Documents/Obsidian Vault",
+      "bufferSerial": "\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ \u001b[?2004h",
+      "closedAt": 1793312185531
+    },
+    {
+      "name": "Terminal 1",
+      "color": "",
+      "cwd": "/Users/gjimb/Documents/Obsidian Vault",
+      "bufferSerial": "\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ \u001b[?2004h",
+      "closedAt": 1792607093659
+    },
+    {
+      "name": "Terminal 1",
+      "color": "",
+      "cwd": "/Users/gjimb/Documents/Obsidian Vault",
+      "bufferSerial": "\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ \u001b[?2004h",
+      "closedAt": 1792551198218
+    },
+    {
+      "name": "Terminal 1",
+      "color": "",
+      "cwd": "/Users/gjimb/Documents/Obsidian Vault",
+      "bufferSerial": "\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ git status\r\nOn branch main\r\nYour branch is up to date with 'origin/main'.\r\n\r\nChanges not staged for commit:\r\n  (use \"git add/rm <file>...\" to update what will be committed)\r\n  (use \"git restore <file>...\" to discard changes in working directory)\r\n\u001b[8C\u001b[31mmodified:   .obsidian/community-plugins.json\r\n\u001b[8Cmodified:   .obsidian/plugins/lean-terminal/data.json\r\n\u001b[8Cmodified:   .obsidian/plugins/lean-terminal/shell-integration/.zsh_history\r\n\u001b[8Cdeleted:    .obsidian/plugins/obsidian-git/data.json\r\n\u001b[8Cdeleted:    .obsidian/plugins/obsidian-git/main.js\r\n\u001b[8Cdeleted:    .obsidian/plugins/obsidian-git/manifest.json\r\n\u001b[8Cdeleted:    .obsidian/plugins/obsidian-git/obsidian_askpass.sh\r\n\u001b[8Cdeleted:    .obsidian/plugins/obsidian-git/styles.css\r\n\u001b[8Cmodified:   .obsidian/workspace.json\r\n\r\n\u001b[0mno changes added to commit (use \"git add\" and/or \"git commit -a\")\r\n\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ \u001b[?2004h",
+      "closedAt": 1791152450709
+    },
+    {
+      "name": "Terminal 1",
+      "color": "",
+      "cwd": "/Users/gjimb/Documents/Obsidian Vault",
+      "bufferSerial": "\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ git status\r\nOn branch main\r\nYour branch is up to date with 'origin/main'.\r\n\r\nChanges not staged for commit:\r\n  (use \"git add/rm <file>...\" to update what will be committed)\r\n  (use \"git restore <file>...\" to discard changes in working directory)\r\n\u001b[8C\u001b[31mmodified:   .claudian/claudian-settings.json\r\n\u001b[8Cmodified:   .obsidian/plugins/editing-toolbar/data.json\r\n\u001b[8Cmodified:   .obsidian/plugins/editing-toolbar/main.js\r\n\u001b[8Cmodified:   .obsidian/plugins/editing-toolbar/manifest.json\r\n\u001b[8Cmodified:   .obsidian/plugins/lean-terminal/data.json\r\n\u001b[8Cmodified:   .obsidian/plugins/obsidian-excalidraw-plugin/data.json\r\n\u001b[8Cmodified:   .obsidian/plugins/obsidian-excalidraw-plugin/main.js\r\n\u001b[8Cmodified:   .obsidian/plugins/obsidian-excalidraw-plugin/manifest.json\r\n\u001b[8Cmodified:   .obsidian/plugins/obsidian-excalidraw-plugin/styles.css\r\n\u001b[8Cmodified:   .obsidian/plugins/obsidian-git/main.js\r\n\u001b[8Cmodified:   .obsidian/plugins/obsidian-git/manifest.json\r\n\u001b[8Cmodified:   .obsidian/plugins/obsidian-git/styles.css\r\n\u001b[8Cmodified:   .obsidian/plugins/realclaudian/main.js\r\n\u001b[8Cmodified:   .obsidian/plugins/realclaudian/manifest.json\r\n\u001b[8Cmodified:   .obsidian/plugins/realclaudian/styles.css\r\n\u001b[8Cmodified:   .obsidian/workspace.json\r\n\u001b[8Cmodified:   CS 173 Discrete Structures/Lecture Notes/Chapter 1/ln05.pdf\r\n\u001b[8Cdeleted:    CS 173 Discrete Structures/Problem Sets/Problem Set 0.pdf\r\n\u001b[8Cdeleted:    CS 173 Discrete Structures/Problem Sets/Problem Set 1.pdf\r\n\u001b[8Cdeleted:    CS 173 Discrete Structures/Problem Sets/Problem Set 2.pdf\r\n\u001b[8Cdeleted:    CS 173 Discrete Structures/Solution Sets/(writtent) Problem Set 1.pdf\r\n\u001b[8Cdeleted:    CS 173 Discrete Structures/Solution Sets/Solution Set 0.pdf\r\n\u001b[8Cdeleted:    CS 173 Discrete Structures/Solution Sets/Solution Set 1.pdf\r\n\u001b[8Cmodified:   Excalidraw/CS 173/(editable) Problem Set 1.md\r\n\u001b[8Cmodified:   Excalidraw/CS 173/(editable) Problem Set 2.md\r\n\u001b[8Cmodified:   Excalidraw/MATH 441/(editable) Wang_441HW05.md\r\n\u001b[8Cmodified:   MATH 441 Differential Equations/Slides/Lecture 10 Slides.pdf\r\n\u001b[8Cmodified:   MATH 441 Differential Equations/Slides/Lecture 11 Slides.pdf\r\n\u001b[8Cmodified:   MATH 441 Differential Equations/Slides/Lecture 13 Slides.pdf\r\n\r\n\u001b[0mUntracked files:\r\n  (use \"git add <file>...\" to include in what will be committed)\r\n\u001b[8C\u001b[31m.obsidian/plugins/lean-terminal/shell-integration/.zsh_history\r\n\u001b[8CCS 173 Discrete Structures/Lecture Notes/Chapter 1/ln06.pdf\r\n\u001b[8CCS 173 Discrete Structures/Lecture Notes/Chapter 1/ln07.pdf\r\n\u001b[8CCS 173 Discrete Structures/Practice Exams/\r\n\u001b[8CCS 173 Discrete Structures/Problem Sets/ps00.pdf\r\n\u001b[8CCS 173 Discrete Structures/Problem Sets/ps01.pdf\r\n\u001b[8CCS 173 Discrete Structures/Problem Sets/ps02.pdf\r\n\u001b[8CCS 173 Discrete Structures/Problem Sets/ps03.pdf\r\n\u001b[8CCS 173 Discrete Structures/Quizes/Problems/qz02-01.pdf\r\n\u001b[8CCS 173 Discrete Structures/Quizes/Problems/qz02-02.pdf\r\n\u001b[8CCS 173 Discrete Structures/Quizes/Solutions/qs02-01.pdf\r\n\u001b[8CCS 173 Discrete Structures/Quizes/Solutions/qs02-02.pdf\r\n\u001b[8CCS 173 Discrete Structures/Solution Sets/(written) ps02.pdf\r\n\u001b[8CCS 173 Discrete Structures/Solution Sets/(writtent) ps01.pdf\r\n\u001b[8CCS 173 Discrete Structures/Solution Sets/ss00.pdf\r\n\u001b[8CCS 173 Discrete Structures/Solution Sets/ss01.pdf\r\n\u001b[8CCS 173 Discrete Structures/Solution Sets/ss02.pdf\r\n\u001b[8CECE 110 Intro to Electronics/Homework/(written) HW4.pdf\r\n\u001b[8CECE 110 Intro to Electronics/Homework/(written) HW5.pdf\r\n\u001b[8CECE 110 Intro to Electronics/Homework/HW4.pdf\r\n\u001b[8CECE 110 Intro to Electronics/Homework/HW5.pdf\r\n\u001b[8CExcalidraw/ECE 110/(editable) HW4.md\r\n\u001b[8CExcalidraw/ECE 110/(editable) HW5.md\r\n\u001b[8CMATH 241/Mid Term 1/\r\n\u001b[8CText Books/CS/The Rust Programming Language.pdf\r\n\u001b[8CText Books/Math/Introduction to Set Theory.pdf\r\n\r\n\u001b[0mno changes added to commit (use \"git add\" and/or \"git commit -a\")\r\n\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ git add -A\r\n\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ git commit -m \"backup 10/4/2026\"\r\n[main c88e478] backup 10/4/2026\r\n 51 files changed, 11853 insertions(+), 15559 deletions(-)\r\n create mode 100644 .obsidian/plugins/lean-terminal/shell-integration/.zsh_history\r\n create mode 100644 CS 173 Discrete Structures/Lecture Notes/Chapter 1/ln06.pdf\r\n create mode 100644 CS 173 Discrete Structures/Lecture Notes/Chapter 1/ln07.pdf\r\n create mode 100644 CS 173 Discrete Structures/Practice Exams/ep01.pdf\r\n create mode 100644 CS 173 Discrete Structures/Practice Exams/es01.pdf\r\n rename CS 173 Discrete Structures/Problem Sets/{Problem Set 0.pdf => ps00.pdf} (100%)\r\n rename CS 173 Discrete Structures/Problem Sets/{Problem Set 1.pdf => ps01.pdf} (100%)\r\n rename CS 173 Discrete Structures/Problem Sets/{Problem Set 2.pdf => ps02.pdf} (100%)\r\n create mode 100644 CS 173 Discrete Structures/Problem Sets/ps03.pdf\r\n create mode 100644 CS 173 Discrete Structures/Quizes/Problems/qz02-01.pdf\r\n create mode 100644 CS 173 Discrete Structures/Quizes/Problems/qz02-02.pdf\r\n create mode 100644 CS 173 Discrete Structures/Quizes/Solutions/qs02-01.pdf\r\n create mode 100644 CS 173 Discrete Structures/Quizes/Solutions/qs02-02.pdf\r\n create mode 100644 CS 173 Discrete Structures/Solution Sets/(written) ps02.pdf\r\n rename CS 173 Discrete Structures/Solution Sets/{(writtent) Problem Set 1.pdf => (writtent) ps01.pdf} (100%)\r\n rename CS 173 Discrete Structures/Solution Sets/{Solution Set 0.pdf => ss00.pdf} (100%)\r\n rename CS 173 Discrete Structures/Solution Sets/{Solution Set 1.pdf => ss01.pdf} (100%)\r\n create mode 100644 CS 173 Discrete Structures/Solution Sets/ss02.pdf\r\n create mode 100644 ECE 110 Intro to Electronics/Homework/(written) HW4.pdf\r\n create mode 100644 ECE 110 Intro to Electronics/Homework/(written) HW5.pdf\r\n create mode 100644 ECE 110 Intro to Electronics/Homework/HW4.pdf\r\n create mode 100644 ECE 110 Intro to Electronics/Homework/HW5.pdf\r\n create mode 100644 Excalidraw/ECE 110/(editable) HW4.md\r\n create mode 100644 Excalidraw/ECE 110/(editable) HW5.md\r\n create mode 100644 MATH 241/Mid Term 1/Midterm WK 1 FA26.pdf\r\n create mode 100644 MATH 241/Mid Term 1/Midterm WK 1 SOL FA26.pdf\r\n create mode 100644 Text Books/CS/The Rust Programming Language.pdf\r\n create mode 100644 Text Books/Math/Introduction to Set Theory.pdf\r\n\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ git push\r\nUploading LFS objects: 100% (23/23), 42 MB | 3.1 MB/s, done.                                                                                                                \r\nEnumerating objects: 129, done.\r\nCounting objects: 100% (129/129), done.\r\nDelta compression using up to 10 threads\r\nCompressing objects: 100% (78/78), done.\r\nWriting objects: 100% (78/78), 5.18 MiB | 1.94 MiB/s, done.\r\nTotal 78 (delta 23), reused 0 (delta 0), pack-reused 0 (from 0)\r\nremote: Resolving deltas: 100% (23/23), completed with 23 local objects.\r\nTo https://github.com/cat-readme-txt/Obsidian-Vault\r\n   28e004d..c88e478  main -> main\r\n\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ git status\r\nOn branch main\r\nYour branch is up to date with 'origin/main'.\r\n\r\nChanges not staged for commit:\r\n  (use \"git add <file>...\" to update what will be committed)\r\n  (use \"git restore <file>...\" to discard changes in working directory)\r\n\u001b[8C\u001b[31mmodified:   .obsidian/workspace.json\r\n\r\n\u001b[0mno changes added to commit (use \"git add\" and/or \"git commit -a\")\r\n\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ ls -a | grep \".*\"\r\n.\r\n..\r\n.DS_Store\r\n.claudian\r\n.git\r\n.gitattributes\r\n.gitignore\r\n.obsidian\r\nC++\r\nCS 173 Discrete Structures\r\nCheck List.md\r\nDr. Pal Physics Project\r\nECE 110 Intro to Electronics\r\nExcalidraw\r\nKevin Zhou Physics\r\nMATH 241\r\nMATH 257 Linear Algebra\r\nMATH 441 Differential Equations\r\nMIT 18.100A Real Analysis\r\nMenu of Contents\r\nOpportunities.md\r\nText Books\r\n\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ cat .gitignore\r\n.DS_Store\r\n\r\n.gitignore\r\n.gitattributes\r\n\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ \u001b[?2004h",
+      "closedAt": 1791152357922
+    },
     {
       "name": "Terminal 1",
       "color": "",
@@ -97,5 +133,8 @@
   "wikiLinkAutocomplete": false,
   "wikiLinkInsertMode": "wikilink",
   "clickableFilePaths": true,
-  "readlineShortcuts": true
+  "readlineShortcuts": true,
+  "keepFocusOnEscape": true,
+  "showUpdateNotice": true,
+  "lastSeenVersion": "1.5.0"
 }

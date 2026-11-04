@@ -1,0 +1,33 @@
+.reading-progress-status {
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+}
+
+.reading-progress-status:hover {
+  color: var(--text-accent);
+}
+
+.reading-progress-status:focus-visible {
+  color: var(--text-accent);
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+}
+
+.reading-bookmark-target {
+  border-left: 3px solid var(--color-yellow);
+  padding-left: calc(var(--size-4-4) - 3px);
+}
+
+.cm-lineNumbers .cm-gutterElement.reading-bookmark-gutter {
+  color: var(--color-yellow);
+  font-weight: var(--font-semibold);
+}
+
+.reading-bookmark-page {
+  outline: 2px solid var(--color-yellow);
+  outline-offset: 2px;
+}
+
+.reading-progress-status.is-hidden {
+  display: none;
+}

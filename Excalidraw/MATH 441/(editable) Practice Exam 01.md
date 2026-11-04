@@ -22,15 +22,15 @@ F8AgZ8Kt: MATH 441/Practice Exam 01.pdf#page=3
 kVKfyt05: MATH 441/Practice Exam 01.pdf#page=5
 
 ## Embedded Files
-ad14064e048b1a5bd442b47de6a40ddd679008be: [[Practice Exam 01.pdf#page=1]]
+ad14064e048b1a5bd442b47de6a40ddd679008be: [[MATH 441 Differential Equations/Exams/Practice Exam #1.pdf#page=1]]
 
-a7027cbd7d8735c768fd1b5db69e879d48238cae: [[Practice Exam 01.pdf#page=2]]
+a7027cbd7d8735c768fd1b5db69e879d48238cae: [[MATH 441 Differential Equations/Exams/Practice Exam #1.pdf#page=2]]
 
-92f4030e5a022d2afd8954d648c0bccdd7bae704: [[Practice Exam 01.pdf#page=3]]
+92f4030e5a022d2afd8954d648c0bccdd7bae704: [[MATH 441 Differential Equations/Exams/Practice Exam #1.pdf#page=3]]
 
-fd9ed9bdbc9e6c9f51d216d57df14ef03688af63: [[Practice Exam 01.pdf#page=4]]
+fd9ed9bdbc9e6c9f51d216d57df14ef03688af63: [[MATH 441 Differential Equations/Exams/Practice Exam #1.pdf#page=4]]
 
-8ddabbb029f439a70b4fe7ab0332ee69a3373d15: [[Practice Exam 01.pdf#page=5]]
+8ddabbb029f439a70b4fe7ab0332ee69a3373d15: [[MATH 441 Differential Equations/Exams/Practice Exam #1.pdf#page=5]]
 
 %%
 ## Drawing

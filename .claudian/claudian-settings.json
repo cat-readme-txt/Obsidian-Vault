@@ -2,7 +2,7 @@
   "userName": "",
   "permissionMode": "yolo",
   "model": "openai-codex/gpt-5.6-sol",
-  "effortLevel": "high",
+  "effortLevel": "max",
   "serviceTier": "default",
   "enableAutoTitleGeneration": false,
   "titleGenerationLocale": "",
@@ -34,7 +34,6 @@
       "titleModelEnvironmentType": "",
       "environmentVariables": "",
       "environmentHash": "",
-      "responseStyle": "Default",
       "modelAliases": {},
       "visibleModels": [
         "haiku",
@@ -42,7 +41,10 @@
         "opus",
         "fable"
       ],
-      "selectedModels": []
+      "selectedModels": [],
+      "outputStyle": null,
+      "promptSuggestions": false,
+      "discoveredOutputStyles": []
     },
     "codex": {
       "enabled": true,
@@ -278,7 +280,8 @@
           ],
           "isDefault": false
         }
-      ]
+      ],
+      "responseVerbosity": "default"
     },
     "grok": {
       "cliPath": "",
@@ -313,17 +316,33 @@
       "preferredThinkingByModel": {},
       "visibleModels": [],
       "selectedModels": []
+    },
+    "deepseek": {
+      "enabled": false,
+      "codeMode": false,
+      "presetPlugins": "",
+      "cliPath": "",
+      "cliPathsByHost": {},
+      "environmentVariables": "",
+      "environmentHash": "",
+      "visibleModels": [],
+      "modelAliases": {},
+      "preferredReasoningByModel": {},
+      "selectedModels": []
     }
   },
   "settingsProvider": "codex",
-  "lastSelectedChatModel": null,
+  "lastSelectedChatModel": {
+    "providerId": "codex",
+    "model": "openai-codex/gpt-5.6-sol"
+  },
   "savedProviderModel": {
     "claude": "haiku",
     "codex": "openai-codex/gpt-5.6-sol"
   },
   "savedProviderEffort": {
     "claude": "high",
-    "codex": "high"
+    "codex": "max"
   },
   "savedProviderServiceTier": {
     "codex": "default"
@@ -333,13 +352,14 @@
     "codex": "yolo"
   },
   "pendingProviderSessionInvalidations": {},
-  "maxWarmAgentProcesses": 5,
   "enableAutoScroll": true,
   "showMessageTimestamps": false,
   "deferMathRenderingDuringStreaming": true,
+  "pluginRenderedFenceLanguages": [],
   "expandFileEditsByDefault": false,
   "chatViewPlacement": "right-sidebar",
   "enableZenMode": true,
+  "zenModePosition": null,
   "enableDualPane": true,
   "dualPaneSide": "right",
   "restoreTabsOnStartup": true,
