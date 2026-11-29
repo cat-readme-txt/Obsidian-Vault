@@ -1,0 +1,69 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.78in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\pdfmapfile{+lm.map}
+\pdfmapfile{+cm.map}
+\pdfmapfile{+cmextra.map}
+\pdfmapfile{+symbols.map}
+\usepackage{amsmath,amssymb}
+\usepackage{microtype}
+\usepackage[table]{xcolor}
+\definecolor{ink}{HTML}{192C42}
+\definecolor{accent}{HTML}{147D92}
+\definecolor{muted}{HTML}{53677A}
+\usepackage{booktabs,longtable,array,calc}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=1.5em}
+\usepackage{titlesec}
+\titleformat{\section}{\Large\sffamily\bfseries\color{ink}}{}{0em}{}
+\titleformat{\subsection}{\large\sffamily\bfseries\color{accent}}{}{0em}{}
+\titleformat{\subsubsection}{\normalsize\sffamily\bfseries\color{ink}}{}{0em}{}
+\titlespacing*{\section}{0pt}{18pt}{8pt}
+\titlespacing*{\subsection}{0pt}{15pt}{7pt}
+\titlespacing*{\subsubsection}{0pt}{12pt}{5pt}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted}CS 173 | Midterm 2 practice}
+\fancyhead[R]{\small\sffamily\color{muted}Fall 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Chapter 2 | Sets, functions, counting, and graphs}
+\fancyfoot[R]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={$title$},pdfauthor={CS 173 practice materials}}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{3em}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\renewcommand{\arraystretch}{1.15}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcommand{\passthrough}[1]{#1}
+\providecommand{\pandocbounded}[1]{#1}
+\widowpenalty=10000
+\clubpenalty=10000
+\begin{document}
+\begin{titlepage}
+\thispagestyle{empty}
+{\sffamily\color{accent}\large DISCRETE STRUCTURES\par}
+\vspace{0.6in}
+{\sffamily\bfseries\color{ink}\Huge $title$\par}
+\vspace{0.22in}
+{\sffamily\color{muted}\LARGE $subtitle$\par}
+\vspace{0.45in}
+{\color{accent}\rule{\textwidth}{1.2pt}}
+\vspace{0.32in}
+{\large $author$\par}
+\vfill
+{\sffamily\Large Sets. Functions. Cardinality. Counting. Graphs.\par}
+\vspace{0.25in}
+{\color{muted}$date$\par}
+\vspace{0.12in}
+{\small Independently prepared practice materials grounded in the supplied fall course sources.\par}
+\end{titlepage}
+\setcounter{page}{2}
+$body$
+\end{document}

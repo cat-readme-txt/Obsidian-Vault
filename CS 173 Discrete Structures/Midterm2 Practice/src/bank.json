@@ -1,0 +1,1862 @@
+[
+  {
+    "id": "M01",
+    "kind": "M",
+    "level": 1,
+    "topic": "LN08 | Empty sets",
+    "prompt": "Which statement holds for every set $A$?",
+    "solution": "**C.** By definition, $\\varnothing\\subseteq A$ means $\\forall x(x\\in\\varnothing\\Rightarrow x\\in A)$. Each antecedent is false, so the implication is true. In contrast, $\\varnothing\\in A$ requires $A$ to contain a particular element; $A=\\varnothing$ refutes it. The same example refutes A and D.",
+    "options": [
+      "$\\varnothing\\in A$",
+      "$A\\in\\varnothing$",
+      "$\\varnothing\\subseteq A$",
+      "$\\{\\varnothing\\}\\subseteq A$"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "M02",
+    "kind": "M",
+    "level": 1,
+    "topic": "LN08 | Nested sets",
+    "prompt": "Let $A=\\{\\varnothing,\\{\\varnothing\\},\\{\\varnothing,\\{\\varnothing\\}\\}\\}$. What is $\\#A$?",
+    "solution": "**C.** The three displayed elements have respectively zero, one, and two elements, so they are distinct. Counting elements of $A$, rather than symbols or elements inside its elements, gives $3$.",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "M03",
+    "kind": "M",
+    "level": 1,
+    "topic": "LN08 | Elementhood",
+    "prompt": "Let $A=\\{\\{0\\},\\{2\\}\\}$. Which statement is true?",
+    "solution": "**B.** The set $\\{0\\}$ is one of the two elements explicitly listed in $A$. The empty set $0$ is not a listed element; $2=\\{0,1\\}$ is neither of the two listed singletons. The set $\\{0,2\\}$ has two elements, so it is not one of those singletons either.",
+    "options": [
+      "$0\\in A$",
+      "$\\{0\\}\\in A$",
+      "$2\\in A$",
+      "$\\{0,2\\}\\in A$"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "M04",
+    "kind": "M",
+    "level": 1,
+    "topic": "LN08 | Unary union",
+    "prompt": "If $\\mathcal A=\\{\\{0,2\\},\\{2,4\\},\\varnothing\\}$, what is $\\bigcup\\mathcal A$?",
+    "solution": "**A.** An object belongs to $\\bigcup\\mathcal A$ exactly when it belongs to at least one member of $\\mathcal A$. The empty member contributes nothing, and duplicate occurrences of $2$ do not create extra elements.",
+    "options": [
+      "$\\{0,2,4\\}$",
+      "$\\{\\{0,2\\},\\{2,4\\}\\}$",
+      "$\\{2\\}$",
+      "$\\varnothing$"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "M05",
+    "kind": "M",
+    "level": 1,
+    "topic": "LN08 | Extensionality",
+    "prompt": "Which axiom directly lets us conclude $A=B$ after proving $\\forall x(x\\in A\\Leftrightarrow x\\in B)$?",
+    "solution": "**B.** Extensionality states that two sets are equal exactly when they have the same elements. Pairing, Union, and Power assert the existence of particular sets; they do not supply this equality criterion.",
+    "options": [
+      "Pairing",
+      "Extensionality",
+      "Union",
+      "Power"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "M06",
+    "kind": "M",
+    "level": 1,
+    "topic": "LN08 | Separation",
+    "prompt": "Which collection is directly guaranteed to be a set by applying Separation to a known set $A$? Here $\\varphi$ is a formula with the displayed free variable, with any other parameters fixed.",
+    "solution": "**D.** Separation filters a previously existing set: $\\{x\\in A\\mid\\varphi(x)\\}$. Unrestricted comprehension does not follow from this axiom. The other choices omit the required ambient bound.",
+    "options": [
+      "$\\{x\\mid\\varphi(x)\\}$ for every formula",
+      "$\\{x\\mid x=x\\}$",
+      "$\\{x\\mid x\\notin x\\}$",
+      "$\\{x\\in A\\mid\\varphi(x)\\}$"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "M07",
+    "kind": "M",
+    "level": 1,
+    "topic": "LN08 | Power sets",
+    "prompt": "What is $\\mathcal P(\\varnothing)$?",
+    "solution": "**B.** The empty set has exactly one subset, namely itself. Thus its power set contains one element, $\\varnothing$, rather than containing no elements.",
+    "options": [
+      "$\\varnothing$",
+      "$\\{\\varnothing\\}$",
+      "$\\{\\{\\varnothing\\}\\}$",
+      "$\\{\\varnothing,\\{\\varnothing\\}\\}$"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "M08",
+    "kind": "M",
+    "level": 1,
+    "topic": "LN09 | Set-theoretic naturals",
+    "prompt": "With $0=\\varnothing$ and $s(x)=x\\cup\\{x\\}$, what is $s(2)$?",
+    "solution": "**A.** Since $2=\\{0,1\\}$, its successor is $2\\cup\\{2\\}=\\{0,1,2\\}=3$. It is essential to add $2$ as one new element.",
+    "options": [
+      "$\\{0,1,2\\}$",
+      "$\\{2\\}$",
+      "$\\{0,1\\}$",
+      "$\\{\\{0,1,2\\}\\}$"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "M09",
+    "kind": "M",
+    "level": 1,
+    "topic": "LN09 | Membership versus inclusion",
+    "prompt": "For the set-theoretic natural numbers, which statement is false?",
+    "solution": "**D.** The number $4$ is $\\{0,1,2,3\\}$, so $2\\in4$ and $2=\\{0,1\\}\\subseteq4$. Every set is a subset of itself. But $4\\notin4$, both by the displayed roster and by Regularity.",
+    "options": [
+      "$2\\in4$",
+      "$2\\subseteq4$",
+      "$4\\subseteq4$",
+      "$4\\in4$"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "M10",
+    "kind": "M",
+    "level": 1,
+    "topic": "LN10 | Functions",
+    "prompt": "Which relation is a function from $\\{0,1\\}$ to $\\{a,b\\}$, where $a\\ne b$?",
+    "solution": "**C.** Each input must occur with exactly one output in the codomain. C gives both inputs the single output $a$, which is allowed. A omits input $1$; B gives $0$ two outputs and omits $1$; D omits $0$.",
+    "options": [
+      "$\\{(0,a)\\}$",
+      "$\\{(0,a),(0,b)\\}$",
+      "$\\{(0,a),(1,a)\\}$",
+      "$\\{(1,b)\\}$"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "M11",
+    "kind": "M",
+    "level": 1,
+    "topic": "LN10 | Range",
+    "prompt": "For every function $f:X\\to Y$, which statement must hold?",
+    "solution": "**A.** Every actual output is an element of the declared codomain, so $\\operatorname{ran}(f)\\subseteq Y$. Equality need not hold unless $f$ is surjective. There is no general requirement that outputs lie in $X$.",
+    "options": [
+      "$\\operatorname{ran}(f)\\subseteq Y$",
+      "$\\operatorname{ran}(f)=Y$",
+      "$Y\\subseteq\\operatorname{ran}(f)$",
+      "$\\operatorname{ran}(f)\\subseteq X$"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "M12",
+    "kind": "M",
+    "level": 1,
+    "topic": "LN10 | Identity",
+    "prompt": "Which equation holds for every function $f:X\\to Y$?",
+    "solution": "**D.** Both displayed compositions are well typed, with domain $X$ and codomain $Y$. At every $x\\in X$, they produce $f(x)$. The alternatives either confuse identity maps on different sets or assert a property not possessed by arbitrary functions.",
+    "options": [
+      "$f=\\operatorname{id}_X$",
+      "$f\\circ f=f$ for every $f$",
+      "$\\operatorname{id}_X=\\operatorname{id}_Y$",
+      "$\\operatorname{id}_Y\\circ f=f=f\\circ\\operatorname{id}_X$"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "M13",
+    "kind": "M",
+    "level": 2,
+    "topic": "LN10 | Ordered pairs",
+    "prompt": "Under $(a,b)=\\{\\{a\\},\\{a,b\\}\\}$, what is $(a,a)$?",
+    "solution": "**B.** Both would-be members become $\\{a\\}$, and a set lists a repeated member only once. Hence $(a,a)=\\{\\{a\\}\\}$.",
+    "options": [
+      "$\\{a\\}$",
+      "$\\{\\{a\\}\\}$",
+      "$\\{\\varnothing,\\{a\\}\\}$",
+      "$\\varnothing$"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "M14",
+    "kind": "M",
+    "level": 2,
+    "topic": "LN10 | Cartesian products",
+    "prompt": "Which identity holds for all sets $A,B,C$?",
+    "solution": "**C.** A pair belongs to the left side exactly when its first coordinate is in $A$ and its second is in $B$ or $C$, which is precisely membership in the right side. Coordinate order prevents the other proposed identities in general.",
+    "options": [
+      "$A\\times B=B\\times A$",
+      "$A\\times\\varnothing=A$",
+      "$A\\times(B\\cup C)=(A\\times B)\\cup(A\\times C)$",
+      "$A\\times B=A\\cup B$"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "M15",
+    "kind": "M",
+    "level": 2,
+    "topic": "LN10 | Empty functions",
+    "prompt": "How many functions $\\varnothing\\to\\varnothing$ exist?",
+    "solution": "**B.** The only subset of $\\varnothing\\times\\varnothing=\\varnothing$ is the empty relation. Its requirement of one output for each input is vacuously satisfied. Thus there is exactly one function; it is also bijective.",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "Infinitely many"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "M16",
+    "kind": "M",
+    "level": 2,
+    "topic": "LN10 | Empty functions",
+    "prompt": "For $B\\ne\\varnothing$, the unique function $f:\\varnothing\\to B$ is:",
+    "solution": "**A.** Injectivity quantifies over pairs of inputs, and there are none, so it holds vacuously. Every $b\\in B$ lacks a preimage, so surjectivity fails.",
+    "options": [
+      "Injective but not surjective",
+      "Surjective but not injective",
+      "Bijective",
+      "Neither injective nor surjective"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "M17",
+    "kind": "M",
+    "level": 2,
+    "topic": "LN10 | Injections",
+    "prompt": "For $\\mathbb N=\\{0,1,2,\\ldots\\}$, classify $f:\\mathbb N\\to\\mathbb N$ given by $f(n)=n^2$.",
+    "solution": "**C.** Squaring is strictly increasing on nonnegative integers, so distinct inputs have distinct squares. The codomain element $2$ is not a square, so $f$ is not surjective.",
+    "options": [
+      "Bijective",
+      "Surjective but not injective",
+      "Injective but not surjective",
+      "Neither"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "M18",
+    "kind": "M",
+    "level": 2,
+    "topic": "LN10 | Floor function",
+    "prompt": "Classify $f:\\mathbb R\\to\\mathbb Z$ given by $f(x)=\\lfloor x\\rfloor$.",
+    "solution": "**D.** Every integer $m$ is hit by the input $m$. However, $\\lfloor0\\rfloor=\\lfloor1/2\\rfloor=0$ although the inputs differ, so injectivity fails.",
+    "options": [
+      "Injective but not surjective",
+      "Bijective",
+      "Neither",
+      "Surjective but not injective"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "M19",
+    "kind": "M",
+    "level": 2,
+    "topic": "LN10 | Typed functions",
+    "prompt": "Let $f:\\mathbb N\\to\\mathbb N$ and $g:\\mathbb N\\to\\mathbb Z$ both send $n$ to $n$. Using the lecture convention that a function includes its declared codomain, which is correct?",
+    "solution": "**B.** Their domains and value rules agree, but their codomains differ, so they are different typed functions. The function $f$ is surjective and $g$ misses every negative integer.",
+    "options": [
+      "$f=g$ because their formulas agree",
+      "$f\\ne g$ because their codomains differ",
+      "$g$ is surjective",
+      "$f$ is not injective"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "M20",
+    "kind": "M",
+    "level": 2,
+    "topic": "LN09 | Algebraic structures",
+    "prompt": "Why is $(\\mathbb N,+)$ not a group?",
+    "solution": "**A.** For example, there is no $n\\in\\mathbb N$ with $1+n=0$. Addition does have an identity, is associative, and is closed on $\\mathbb N$; the missing requirement is an additive inverse for each element.",
+    "options": [
+      "Some elements have no additive inverse in $\\mathbb N$",
+      "Addition has no identity",
+      "Addition is not associative",
+      "Addition is not closed"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "M21",
+    "kind": "M",
+    "level": 2,
+    "topic": "LN09 | Algebraic structures",
+    "prompt": "Which set with the displayed operation is a group?",
+    "solution": "**D.** Nonzero rationals are closed under multiplication, multiplication is associative, $1$ is an identity, and each nonzero rational $q$ has a nonzero rational inverse $1/q$. Zero prevents $\\mathbb Q$ under multiplication from being a group; the other options lack inverses.",
+    "options": [
+      "$(\\mathbb N,+)$",
+      "$(\\mathbb Z,\\cdot)$",
+      "$(\\mathbb Q,\\cdot)$",
+      "$(\\mathbb Q\\setminus\\{0\\},\\cdot)$"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "M22",
+    "kind": "M",
+    "level": 2,
+    "topic": "LN09 | Cancellation",
+    "prompt": "Which extra hypothesis makes $xz=yz\\Rightarrow x=y$ valid for natural numbers?",
+    "solution": "**C.** Multiplicative cancellation requires $z\\ne0$. If $z=0$, both products are zero regardless of $x,y$; for instance, $1\\cdot0=2\\cdot0$ does not imply $1=2$.",
+    "options": [
+      "$x\\ne0$",
+      "$y\\ne0$",
+      "$z\\ne0$",
+      "No extra hypothesis is needed"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "M23",
+    "kind": "M",
+    "level": 2,
+    "topic": "LN10 | Composition",
+    "prompt": "Let $f:\\mathbb Z\\to\\mathbb Z$, $f(n)=n+1$, and $g:\\mathbb Z\\to\\mathbb Z$, $g(n)=2n$. What is $(g\\circ f)(n)$?",
+    "solution": "**B.** Apply $f$ first: $g(f(n))=g(n+1)=2(n+1)=2n+2$. The expression $2n+1$ instead describes $f\\circ g$.",
+    "options": [
+      "$2n+1$",
+      "$2n+2$",
+      "$3n+1$",
+      "$n+2$"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "M24",
+    "kind": "M",
+    "level": 2,
+    "topic": "LN10 | Relative cardinality",
+    "prompt": "What does $|A|\\le |B|$ mean by definition in the notes?",
+    "solution": "**A.** The definition is existence of an injection from $A$ into $B$. Inclusion implies this comparison but is not necessary: distinct singleton sets have the same size without either being a subset of the other.",
+    "options": [
+      "There exists an injection $A\\to B$",
+      "$A\\subseteq B$",
+      "There exists a bijection $A\\to B$",
+      "Every function $A\\to B$ is injective"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "M25",
+    "kind": "M",
+    "level": 3,
+    "topic": "LN10 | Composition implications",
+    "prompt": "If $f:A\\to B$ and $g:B\\to C$ satisfy that $g\\circ f$ is injective, what must follow?",
+    "solution": "**C.** If $f(a)=f(a')$, applying $g$ gives $(g\\circ f)(a)=(g\\circ f)(a')$, so $a=a'$. Thus $f$ is injective. The map $g$ may identify points outside $f(A)$, and neither map need be surjective.",
+    "options": [
+      "$g$ is injective",
+      "$f$ is surjective",
+      "$f$ is injective",
+      "$g$ is surjective"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "M26",
+    "kind": "M",
+    "level": 3,
+    "topic": "LN10 | Composition implications",
+    "prompt": "If $g\\circ f:A\\to C$ is surjective, what must follow?",
+    "solution": "**D.** Every $c\\in C$ equals $g(f(a))$ for some $a$, so $f(a)\\in B$ is a preimage of $c$ under $g$. Hence $g$ is surjective. Surjectivity of $f$ onto all of $B$ is not forced.",
+    "options": [
+      "$f$ is surjective",
+      "$f$ is injective",
+      "$g$ is injective",
+      "$g$ is surjective"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "M27",
+    "kind": "M",
+    "level": 3,
+    "topic": "LN10 | Left inverses",
+    "prompt": "If $g:B\\to A$ and $g\\circ f=\\operatorname{id}_A$, which pair of conclusions follows?",
+    "solution": "**B.** Equal $f$-outputs become equal inputs after applying $g$, so $f$ is injective. Also every $a\\in A$ is $g(f(a))$, so $g$ is surjective. These arguments also work for empty sets when the functions exist.",
+    "options": [
+      "$f$ surjective; $g$ injective",
+      "$f$ injective; $g$ surjective",
+      "Both functions bijective",
+      "Neither property is forced"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "M28",
+    "kind": "M",
+    "level": 3,
+    "topic": "LN10 | Right inverses",
+    "prompt": "If $h:B\\to A$ and $f\\circ h=\\operatorname{id}_B$, which pair of conclusions follows?",
+    "solution": "**A.** Each $b$ has $h(b)$ as an $f$-preimage, so $f$ is surjective. If $h(b)=h(b')$, apply $f$ to obtain $b=b'$, so $h$ is injective.",
+    "options": [
+      "$f$ surjective; $h$ injective",
+      "$f$ injective; $h$ surjective",
+      "Both functions bijective",
+      "Neither property is forced"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "M29",
+    "kind": "M",
+    "level": 3,
+    "topic": "LN10 | Infinite cardinality",
+    "prompt": "Let $E=\\{2n\\mid n\\in\\mathbb N\\}$. Which statement is correct?",
+    "solution": "**D.** The function $n\\mapsto2n$ is an injection onto $E$ and is surjective onto $E$ by its definition, so $|E|=|\\mathbb N|$. Nevertheless, $1\\notin E$, so $E$ is a proper subset. Proper inclusion does not force smaller infinite cardinality.",
+    "options": [
+      "$E=\\mathbb N$",
+      "$|E|<|\\mathbb N|$",
+      "$|E|>|\\mathbb N|$",
+      "$E\\subsetneq\\mathbb N$ and $|E|=|\\mathbb N|$"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "M30",
+    "kind": "M",
+    "level": 3,
+    "topic": "LN10 | Cantor-Schroder-Bernstein",
+    "prompt": "If there are injections $A\\to B$ and $B\\to A$, which conclusion is justified?",
+    "solution": "**B.** Cantor-Schroder-Bernstein gives a bijection between $A$ and $B$. It does not say the sets are equal or finite, and the particular injections supplied need not themselves be surjective.",
+    "options": [
+      "$A=B$",
+      "$|A|=|B|$",
+      "Both sets are finite",
+      "Both given injections are surjective"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "M31",
+    "kind": "M",
+    "level": 3,
+    "topic": "LN11 | Finite sets",
+    "prompt": "Let $A$ be finite and $f:A\\to A$ injective. Which statement must be true?",
+    "solution": "**C.** An injection on a finite set uses $\\#A$ distinct outputs inside a set of that same size, so it hits them all and is bijective. The result fails without finiteness: $n\\mapsto n+1$ on $\\mathbb N$ misses $0$.",
+    "options": [
+      "$f=\\operatorname{id}_A$",
+      "$f$ has a fixed point",
+      "$f$ is bijective",
+      "$A=\\varnothing$"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "M32",
+    "kind": "M",
+    "level": 3,
+    "topic": "LN11 | Characteristic functions",
+    "prompt": "If $X$ is finite with $\\#X=5$, how many functions $X\\to\\{0,1\\}$ are there?",
+    "solution": "**A.** Each of the five inputs independently chooses one of two outputs, giving $2^5=32$. Equivalently, each such function specifies the subset of inputs that map to $1$.",
+    "options": [
+      "$32$",
+      "$10$",
+      "$25$",
+      "$120$"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "M33",
+    "kind": "M",
+    "level": 3,
+    "topic": "LN11 | Counting functions",
+    "prompt": "How many functions are there from a four-element set to a three-element set?",
+    "solution": "**D.** There are three independent output choices for each of four inputs, so the number is $3^4=81$. Repeated outputs are allowed.",
+    "options": [
+      "$12$",
+      "$64$",
+      "$24$",
+      "$81$"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "M34",
+    "kind": "M",
+    "level": 3,
+    "topic": "LN11 | Counting injections",
+    "prompt": "How many injections are there from a three-element set into a five-element set?",
+    "solution": "**B.** The first input has $5$ output choices, the second must avoid that output and has $4$, and the third has $3$. The product is $5\\cdot4\\cdot3=60$.",
+    "options": [
+      "$10$",
+      "$60$",
+      "$125$",
+      "$15$"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "M35",
+    "kind": "M",
+    "level": 3,
+    "topic": "LN11 | Counting surjections",
+    "prompt": "How many surjections are there from a three-element set onto a two-element set?",
+    "solution": "**C.** There are $2^3=8$ functions. Exactly two are not surjective, the two constant functions. Therefore there are $8-2=6$ surjections.",
+    "options": [
+      "$8$",
+      "$4$",
+      "$6$",
+      "$2$"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "M36",
+    "kind": "M",
+    "level": 3,
+    "topic": "LN11 | Pigeonhole principle",
+    "prompt": "Seventeen objects are placed in four boxes. What is the largest integer $t$ such that some box is guaranteed to contain at least $t$ objects?",
+    "solution": "**A.** The generalized pigeonhole principle gives $\\lceil17/4\\rceil=5$. This is sharp because a distribution of $5,4,4,4$ has no box with six objects.",
+    "options": [
+      "$5$",
+      "$4$",
+      "$6$",
+      "$8$"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "M37",
+    "kind": "M",
+    "level": 4,
+    "topic": "LN11 | Iterated power sets",
+    "prompt": "If $\\#A=3$, what is $\\#\\mathcal P(\\mathcal P(A))$?",
+    "solution": "**D.** First $\\#\\mathcal P(A)=2^3=8$. Applying the power-set counting formula again gives $2^8=256$, not $2^{3\\cdot2}$.",
+    "options": [
+      "$6$",
+      "$64$",
+      "$16$",
+      "$256$"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "M38",
+    "kind": "M",
+    "level": 4,
+    "topic": "LN11 | Inclusion-exclusion",
+    "prompt": "In a group of $50$ people, $28$ take course A, $24$ take course B, and $10$ take both. How many take neither?",
+    "solution": "**B.** The union has $28+24-10=42$ people. Its complement in the group therefore has $50-42=8$ people.",
+    "options": [
+      "$2$",
+      "$8$",
+      "$18$",
+      "$12$"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "M39",
+    "kind": "M",
+    "level": 4,
+    "topic": "LN11 | Combinations with restrictions",
+    "prompt": "A committee of four is chosen from ten people. Two specified people must be on it and a third specified person must not be on it. How many committees are possible?",
+    "solution": "**C.** After fixing the two required people and removing the forbidden person, choose the remaining two members from the other seven: $\\binom72=21$. Committee order does not matter.",
+    "options": [
+      "$42$",
+      "$35$",
+      "$21$",
+      "$28$"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "M40",
+    "kind": "M",
+    "level": 4,
+    "topic": "LN11 | Binomial coefficients",
+    "prompt": "What is the coefficient of $x^2$ in $(1+3x)^4$?",
+    "solution": "**A.** Choose the $3x$ term from two of the four factors and the $1$ term from the other two. The coefficient is $\\binom42 3^2=6\\cdot9=54$.",
+    "options": [
+      "$54$",
+      "$36$",
+      "$18$",
+      "$81$"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "M41",
+    "kind": "M",
+    "level": 4,
+    "topic": "LN11 | Binomial identities",
+    "prompt": "For an integer $n\\ge1$, what is $\\sum_{k=0}^{n}(-1)^k\\binom nk$?",
+    "solution": "**B.** The binomial theorem with $x=1,y=-1$ gives $(1-1)^n=0$ when $n\\ge1$. The condition excludes $n=0$, for which the sum is $1$.",
+    "options": [
+      "$1$",
+      "$0$",
+      "$2^n$",
+      "$(-1)^n$"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "M42",
+    "kind": "M",
+    "level": 4,
+    "topic": "LN11 | Proper finite subsets",
+    "prompt": "Let $A\\subseteq B$, where $B$ is finite. Which statement is necessarily true?",
+    "solution": "**D.** A proper subset of a finite set has strictly fewer elements. Thus equal finite cardinalities together with inclusion force equality. Inclusion alone does not imply equal cardinalities.",
+    "options": [
+      "$A=B$",
+      "$|A|=|B|$",
+      "$A\\subsetneq B$",
+      "$\\#A=\\#B$ implies $A=B$"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "M43",
+    "kind": "M",
+    "level": 4,
+    "topic": "PS07 | Path graphs",
+    "prompt": "How many vertices and edges does $P_7$ have under the handout definition?",
+    "solution": "**C.** Its vertices are $0,1,\\ldots,7$, which gives eight vertices. Its edges are $\\{i,i+1\\}$ for $0\\le i<7$, which gives seven edges. The subscript denotes length.",
+    "options": [
+      "7 vertices, 7 edges",
+      "7 vertices, 6 edges",
+      "8 vertices, 7 edges",
+      "8 vertices, 8 edges"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "M44",
+    "kind": "M",
+    "level": 4,
+    "topic": "PS07 | Walks and paths",
+    "prompt": "In the graph with vertices $\\{0,1\\}$ and sole edge $\\{0,1\\}$, the sequence $(0,1,0,1)$ determines:",
+    "solution": "**A.** Each consecutive pair is an edge, so this is a length-three walk. Its vertex map repeats both vertices, so it is not injective and hence is not a path.",
+    "options": [
+      "A walk of length 3 that is not a path",
+      "A path of length 3",
+      "A cycle of length 4",
+      "No walk"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "M45",
+    "kind": "M",
+    "level": 4,
+    "topic": "PS07 | Graph homomorphisms",
+    "prompt": "Let $K_2$ be the graph on $\\{0,1\\}$ with its sole possible edge. Which map is a homomorphism $C_6\\to K_2$?",
+    "solution": "**B.** Alternating $0,1,0,1,0,1$ makes every consecutive cycle edge cross the edge of $K_2$; the closing edge $\\{5,0\\}$ also crosses it. A constant map collapses edges to a singleton, and the other choices have equal outputs on some adjacent vertices.",
+    "options": [
+      "$f(i)=0$ for all $i$",
+      "$f(i)=0$ for even $i$, and $f(i)=1$ for odd $i$",
+      "$f(i)=0$ for $i<3$, and $f(i)=1$ otherwise",
+      "$f(0)=1$ and $f(i)=0$ for $i>0$"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "M46",
+    "kind": "M",
+    "level": 4,
+    "topic": "PS07 | Odd cycles",
+    "prompt": "How many graph homomorphisms $C_5\\to K_2$ exist?",
+    "solution": "**D.** Once the image of vertex $0$ is chosen, adjacency forces the images to alternate. Vertex $4$ then has the same image as $0$, so the closing edge would map to a singleton instead of an edge. Neither starting choice works.",
+    "options": [
+      "$2$",
+      "$5$",
+      "$10$",
+      "$0$"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "M47",
+    "kind": "M",
+    "level": 4,
+    "topic": "PS07 | Loopless graphs",
+    "prompt": "A graph $G$ has at least one edge. Can a constant vertex map from $G$ into a simple loopless graph $H$ be a graph homomorphism?",
+    "solution": "**C.** Both endpoints of an edge of $G$ would map to the same vertex $h$, producing $\\{h\\}$ rather than a two-element edge. Such a set cannot belong to $E(H)$.",
+    "options": [
+      "Always",
+      "Only when $H$ has at least two vertices",
+      "Never",
+      "Only when $G$ has an odd number of vertices"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "M48",
+    "kind": "M",
+    "level": 4,
+    "topic": "PS07 + LN11 | Counting edges",
+    "prompt": "What is the maximum number of edges in a simple loopless graph with six vertices?",
+    "solution": "**A.** Each edge is a distinct two-element subset of the vertex set. There are $\\binom62=15$ such subsets, all of which can occur together in the complete graph.",
+    "options": [
+      "$15$",
+      "$30$",
+      "$36$",
+      "$6$"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "M49",
+    "kind": "M",
+    "level": 5,
+    "topic": "LN10 | Bijective composites",
+    "prompt": "Suppose $g\\circ f:A\\to C$ is bijective. Which is the strongest conclusion that always follows about the separate maps?",
+    "solution": "**B.** The injectivity of the composite forces $f$ to be injective, and its surjectivity forces $g$ to be surjective. For a counterexample to the stronger alternatives, take $A=C=\\{0\\}$, $B=\\{0,1\\}$, $f(0)=0$, and $g(0)=g(1)=0$. The composite is bijective while $f$ is not onto $B$ and $g$ is not injective.",
+    "options": [
+      "Both $f$ and $g$ are bijective",
+      "$f$ is injective and $g$ is surjective",
+      "$f$ is surjective and $g$ is injective",
+      "Both $f$ and $g$ are injective"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "M50",
+    "kind": "M",
+    "level": 5,
+    "topic": "LN10 | Empty-set exception",
+    "prompt": "Which injection has no left inverse?",
+    "solution": "**D.** The unique map $\\varnothing\\to\\{0\\}$ is injective, but a left inverse would have to be a function $\\{0\\}\\to\\varnothing$, which cannot exist. The identity maps have themselves as inverses, and the last nonempty-domain injection admits a left inverse by assigning unused codomain points arbitrarily to $0$.",
+    "options": [
+      "$\\operatorname{id}_{\\varnothing}$",
+      "$\\operatorname{id}_{\\{0\\}}$",
+      "$f:\\{0\\}\\to\\{0,1\\}$ with $f(0)=0$",
+      "The unique function $\\varnothing\\to\\{0\\}$"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "M51",
+    "kind": "M",
+    "level": 5,
+    "topic": "LN10 + PS06 | Choice",
+    "prompt": "For a surjection $f:A\\to B$, a right inverse is constructed by choosing one input from each nonempty fiber. Which theorem in the homework justifies all those choices at once for an arbitrary family of fibers?",
+    "solution": "**A.** The theorem on choice functions chooses one member from each nonempty fiber $f^{-1}(\\{b\\})$. Those choices define $h(b)$ with $f(h(b))=b$. Extensionality proves equality once membership is known; it does not perform these simultaneous choices.",
+    "options": [
+      "Existence of choice functions",
+      "Extensionality alone",
+      "Pascal\\'s recurrence",
+      "The finite pigeonhole principle alone"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "M52",
+    "kind": "M",
+    "level": 5,
+    "topic": "LN08 | Power sets of unions",
+    "prompt": "For arbitrary sets $A,B$, when does $\\mathcal P(A\\cup B)=\\mathcal P(A)\\cup\\mathcal P(B)$ hold?",
+    "solution": "**C.** If one set contains the other, both sides reduce to the larger power set. If neither contains the other, choose $a\\in A\\setminus B$ and $b\\in B\\setminus A$. Then $\\{a,b\\}$ is a subset of $A\\cup B$ but is a subset of neither $A$ nor $B$, refuting equality.",
+    "options": [
+      "For all $A,B$",
+      "Exactly when $A\\cap B=\\varnothing$",
+      "Exactly when $A\\subseteq B$ or $B\\subseteq A$",
+      "Exactly when $A=B$"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "M53",
+    "kind": "M",
+    "level": 5,
+    "topic": "LN08 | Power sets of intersections",
+    "prompt": "Which identity holds for every pair of sets $A,B$?",
+    "solution": "**B.** An arbitrary set $S$ belongs to $\\mathcal P(A\\cap B)$ iff $S\\subseteq A\\cap B$, iff $S\\subseteq A$ and $S\\subseteq B$, iff $S\\in\\mathcal P(A)\\cap\\mathcal P(B)$. The other equalities fail, for example for suitable disjoint singleton sets.",
+    "options": [
+      "$\\mathcal P(A\\cup B)=\\mathcal P(A)\\cup\\mathcal P(B)$",
+      "$\\mathcal P(A\\cap B)=\\mathcal P(A)\\cap\\mathcal P(B)$",
+      "$\\mathcal P(A\\setminus B)=\\mathcal P(A)\\setminus\\mathcal P(B)$",
+      "$\\mathcal P(A\\triangle B)=\\mathcal P(A)\\triangle\\mathcal P(B)$"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "M54",
+    "kind": "M",
+    "level": 5,
+    "topic": "PS06 + LN11 | Counting right inverses",
+    "prompt": "A surjection $f:A\\to\\{0,1,2\\}$ has fibers of sizes $2,3,4$, respectively. How many right inverses does $f$ have?",
+    "solution": "**D.** A right inverse independently selects one preimage of each of the three outputs. The number of choices is $2\\cdot3\\cdot4=24$. Every such selection is automatically injective because different fibers are disjoint.",
+    "options": [
+      "$9$",
+      "$12$",
+      "$4^3$",
+      "$24$"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "M55",
+    "kind": "M",
+    "level": 5,
+    "topic": "PS06 + LN11 | Counting left inverses",
+    "prompt": "An injection $f:A\\to B$ has $\\#A=2$ and $\\#B=5$. How many left inverses $g:B\\to A$ does it have?",
+    "solution": "**C.** On the two points of $f(A)$, $g$ is forced by $g(f(a))=a$. Each of the other three points of $B$ may independently be sent to either of the two elements of $A$. Thus there are $2^3=8$ left inverses.",
+    "options": [
+      "$2$",
+      "$10$",
+      "$8$",
+      "$32$"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "M56",
+    "kind": "M",
+    "level": 5,
+    "topic": "LN11 | Permutations preserving a subset",
+    "prompt": "Let $S\\subseteq X$, $\\#X=7$, and $\\#S=3$. How many permutations $p:X\\to X$ satisfy $p(S)=S$?",
+    "solution": "**A.** Choose a permutation of $S$ in $3!$ ways and a permutation of its four-element complement in $4!$ ways. These choices are independent and uniquely determine $p$, giving $3!4!=144$.",
+    "options": [
+      "$144$",
+      "$35$",
+      "$5040$",
+      "$24$"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "M57",
+    "kind": "M",
+    "level": 5,
+    "topic": "LN11 | Infinite discrete sets",
+    "prompt": "Which statement is necessarily true?",
+    "solution": "**D.** If an infinite subset $S$ of $\\mathbb N$ were bounded above by $u\\in\\mathbb N$, it would be contained in the finite set $\\{0,\\ldots,u\\}$, a contradiction. Infinite real sets can be bounded, and infinite integer sets need not be bounded below.",
+    "options": [
+      "Every infinite subset of $\\mathbb R$ is unbounded",
+      "Every infinite subset of $\\mathbb Z$ is unbounded above",
+      "Every bounded subset of $\\mathbb R$ is finite",
+      "Every infinite subset of $\\mathbb N$ is unbounded above"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "M58",
+    "kind": "M",
+    "level": 5,
+    "topic": "LN09 | Regularity",
+    "prompt": "Which configuration is forbidden by Regularity?",
+    "solution": "**B.** In a three-cycle of membership, each element of $\\{a,b,c\\}$ contains another member of that set, so it has no element disjoint from the set, contradicting Regularity. The other options occur among small well-founded sets; for example $a=0,b=1,c=2$ realizes C and D, and $a=0,b=1$ realizes A.",
+    "options": [
+      "$a\\in b$ and $a\\subseteq b$",
+      "$a\\in b$, $b\\in c$, and $c\\in a$",
+      "$a\\in c$ and $b\\in c$",
+      "$a\\subseteq b$ and $b\\subseteq c$"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "M59",
+    "kind": "M",
+    "level": 5,
+    "topic": "LN10 | Cardinal comparison versus equality",
+    "prompt": "On the collection of sets, define $A\\mathrel{R}B$ iff $|A|\\le|B|$. Why is $R$ not antisymmetric with respect to equality of sets?",
+    "solution": "**C.** Take $A=\\{0\\}$ and $B=\\{1\\}$. There are injections both ways, but $A\\ne B$. Cantor-Schroder-Bernstein gives equality of cardinalities, not equality of sets. Reflexivity and transitivity of cardinal comparison still hold.",
+    "options": [
+      "Some set has no identity injection",
+      "Injections do not compose",
+      "Distinct sets can have equal cardinality",
+      "Cantor-Schroder-Bernstein fails for finite sets"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "M60",
+    "kind": "M",
+    "level": 5,
+    "topic": "PS06 + LN11 | Injective choice functions",
+    "prompt": "Let $\\mathcal A=\\{\\{0,1\\},\\{1,2\\},\\{0,2\\}\\}$. How many injective choice functions $\\tau:\\mathcal A\\to\\{0,1,2\\}$ exist, where $\\tau(S)\\in S$ for each $S\\in\\mathcal A$?",
+    "solution": "**A.** List outputs in the order $\\{0,1\\},\\{1,2\\},\\{0,2\\}$. If the first output is $0$, distinctness forces the remaining outputs to be $1,2$. If the first output is $1$, distinctness forces the remaining outputs to be $2,0$. Thus the only injective choices are $(0,1,2)$ and $(1,2,0)$. Without injectivity there would instead be $2^3=8$ choice functions.",
+    "options": [
+      "$2$",
+      "$6$",
+      "$8$",
+      "$3$"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "F01",
+    "kind": "F",
+    "level": 1,
+    "topic": "LN08 | Set operations",
+    "prompt": "Let $A=\\{0,1,3,5\\}$ and $B=\\{1,2,3,4\\}$. Compute $A\\cup B$, $A\\cap B$, $A\\setminus B$, $B\\setminus A$, and $A\\triangle B$.",
+    "solution": "The union keeps every element occurring in either roster; the intersection keeps only the common elements. Removing the common elements from each side gives the two differences:\n$$A\\cup B=\\{0,1,2,3,4,5\\},\\qquad A\\cap B=\\{1,3\\},$$\n$$A\\setminus B=\\{0,5\\},\\qquad B\\setminus A=\\{2,4\\}.$$\nThe symmetric difference keeps elements belonging to exactly one set, so\n$$A\\triangle B=(A\\setminus B)\\cup(B\\setminus A)=\\{0,2,4,5\\}.$$"
+  },
+  {
+    "id": "F02",
+    "kind": "F",
+    "level": 1,
+    "topic": "LN08 | Families of sets",
+    "prompt": "Let $\\mathcal A=\\{\\{0,1,2\\},\\{1,2,3\\},\\{2,4\\}\\}$. Compute $\\bigcup\\mathcal A$ and $\\bigcap\\mathcal A$. Then compute the union and intersection of $\\mathcal A\\cup\\{\\varnothing\\}$.",
+    "solution": "Taking elements that occur anywhere gives $\\bigcup\\mathcal A=\\{0,1,2,3,4\\}$. Only $2$ occurs in all three members, so $\\bigcap\\mathcal A=\\{2\\}$. Adding an empty member contributes no new element to the union, which stays $\\{0,1,2,3,4\\}$. It makes the intersection empty, because no element belongs to that empty member."
+  },
+  {
+    "id": "F03",
+    "kind": "F",
+    "level": 1,
+    "topic": "LN08 | Power sets",
+    "prompt": "List $\\mathcal P(\\{0,2\\})$. Also compute $\\#\\mathcal P(\\{0,2\\})$ and $\\#\\mathcal P(\\mathcal P(\\{0,2\\}))$.",
+    "solution": "A two-element set has the empty subset, two singleton subsets, and itself:\n$$\\mathcal P(\\{0,2\\})=\\{\\varnothing,\\{0\\},\\{2\\},\\{0,2\\}\\}.$$\nThus its power set has $4$ elements. A power set of a four-element set has $2^4=16$ elements, so the second requested cardinality is $16$."
+  },
+  {
+    "id": "F04",
+    "kind": "F",
+    "level": 1,
+    "topic": "LN09 | Natural numbers as sets",
+    "prompt": "Write $0,1,2,3$ entirely using braces and $\\varnothing$, with no numeral inside any brace. Then evaluate $\\bigcup3$.",
+    "solution": "Repeatedly apply $s(x)=x\\cup\\{x\\}$:\n$$0=\\varnothing,\\qquad1=\\{\\varnothing\\},\\qquad2=\\{\\varnothing,\\{\\varnothing\\}\\},$$\n$$3=\\{\\varnothing,\\{\\varnothing\\},\\{\\varnothing,\\{\\varnothing\\}\\}\\}.$$\nSince $3=\\{0,1,2\\}$, its union is $0\\cup1\\cup2=\\{0,1\\}=2$. The operation removes one level of set brackets, rather than computing an arithmetical sum."
+  },
+  {
+    "id": "F05",
+    "kind": "F",
+    "level": 1,
+    "topic": "LN09 | Successor of an arbitrary set",
+    "prompt": "Let $x=\\{\\{\\varnothing\\}\\}$. Compute $s(x)$ and $\\#s(x)$. Is $x$ a natural number in the set-theoretic encoding? Give a short explanation.",
+    "solution": "Here $x=\\{1\\}$, so\n$$s(x)=x\\cup\\{x\\}=\\{1,\\{1\\}\\}=\\{\\{\\varnothing\\},\\{\\{\\varnothing\\}\\}\\}.$$\nThe two members are different, so $\\#s(x)=2$. The set $x$ is not a natural number: it contains $1$ but not $0$, whereas every natural number containing $1$ is an initial segment and also contains $0$. Being a set with one element does not make it the particular natural number $1$."
+  },
+  {
+    "id": "F06",
+    "kind": "F",
+    "level": 1,
+    "topic": "LN10 | Cartesian products",
+    "prompt": "(a) Let $A=\\{0,1\\}$ and $B=\\{2,3,4\\}$. List $A\\times B$ and compute $\\#(A\\times B)$. Is $(2,0)$ in $A\\times B$? (b) For the encoded pair $p=(0,2)$, compute $\\bigcap p$, $\\bigcup p$, $\\bigcup\\bigcap p$, and $\\bigcup((\\bigcup p)\\setminus(\\bigcap p))$.",
+    "solution": "Choose the first coordinate from $A$ and the second from $B$:\n$$A\\times B=\\{(0,2),(0,3),(0,4),(1,2),(1,3),(1,4)\\}.$$\nThere are $2\\cdot3=6$ pairs. The pair $(2,0)$ is not included: $2\\notin A$ and $0\\notin B$, so it violates both coordinate requirements.\n\n(b) Since $p=\\{\\{0\\},\\{0,2\\}\\}$, the intersection is $\\{0\\}$ and the union is $\\{0,2\\}$. Thus $\\bigcup\\bigcap p=\\bigcup\\{0\\}=0$, while $\\bigcup((\\bigcup p)\\setminus(\\bigcap p))=\\bigcup\\{2\\}=2$. These operations recover the two coordinates; recall that $0$ is itself the empty set."
+  },
+  {
+    "id": "F07",
+    "kind": "F",
+    "level": 1,
+    "topic": "LN10 | Testing function definitions",
+    "prompt": "Let $A=\\{0,1,2\\}$ and $B=\\{a,b\\}$, where $a\\ne b$. Decide which of the following relations are functions $A\\to B$, and state the failed requirement for each that is not:\n$$R_1=\\{(0,a),(1,b)\\},\\quad R_2=\\{(0,a),(1,a),(2,b)\\},$$\n$$R_3=\\{(0,a),(0,b),(1,a),(2,b)\\}.$$",
+    "solution": "Only $R_2$ is a function $A\\to B$: all three inputs occur, each with one output. The relation $R_1$ fails existence of an output for input $2$. The relation $R_3$ fails uniqueness for input $0$, which has the two different outputs $a$ and $b$. Reusing an output for different inputs, as $R_2$ does, is allowed."
+  },
+  {
+    "id": "F08",
+    "kind": "F",
+    "level": 1,
+    "topic": "LN10 | Range and fibers",
+    "prompt": "A function $f:\\{0,1,2,3,4\\}\\to\\{a,b,c,d\\}$ has values $a,c,a,c,b$ in input order. Find its range, the set of preimages of $c$, and the set of preimages of $d$. Classify injectivity and surjectivity.",
+    "solution": "The actual outputs are $a,b,c$, so $\\operatorname{ran}(f)=\\{a,b,c\\}$. The fiber over $c$ is $\\{1,3\\}$, while the fiber over $d$ is $\\varnothing$. Repetition, for example $f(0)=f(2)$, shows that $f$ is not injective. The missing output $d$ shows that it is not surjective onto its declared codomain."
+  },
+  {
+    "id": "F09",
+    "kind": "F",
+    "level": 1,
+    "topic": "LN10 | Composition tables",
+    "prompt": "Let $f:\\{0,1,2\\}\\to\\{a,b,c\\}$ satisfy $f(0)=b,f(1)=a,f(2)=c$. Let $g:\\{a,b,c\\}\\to\\{u,v\\}$ satisfy $g(a)=v,g(b)=u,g(c)=v$. List $g\\circ f$ as ordered pairs and state its domain and codomain.",
+    "solution": "Following each input through $f$ and then $g$ gives $0\\mapsto b\\mapsto u$, $1\\mapsto a\\mapsto v$, and $2\\mapsto c\\mapsto v$. Thus\n$$g\\circ f=\\{(0,u),(1,v),(2,v)\\}:\\{0,1,2\\}\\to\\{u,v\\}.$$\nThe domain comes from $f$ and the codomain from $g$."
+  },
+  {
+    "id": "F10",
+    "kind": "F",
+    "level": 1,
+    "topic": "LN10 | Inverse tables",
+    "prompt": "Let $f:\\{0,1,2\\}\\to\\{a,b,c\\}$ have $f(0)=c,f(1)=a,f(2)=b$. Write the inverse as a typed function and as a set of ordered pairs. Compute $(f^{-1}\\circ f)(2)$.",
+    "solution": "Each output occurs exactly once, so reversing each input-output pair gives\n$$f^{-1}:\\{a,b,c\\}\\to\\{0,1,2\\},\\qquad f^{-1}=\\{(a,1),(b,2),(c,0)\\}.$$\nSince $f(2)=b$ and $f^{-1}(b)=2$, the composition evaluated at $2$ is $2$, as required for $\\operatorname{id}_{\\{0,1,2\\}}$."
+  },
+  {
+    "id": "F11",
+    "kind": "F",
+    "level": 1,
+    "topic": "LN10 | Floor, ceiling, absolute value",
+    "prompt": "Evaluate $\\lfloor-7/3\\rfloor$, $\\lceil-7/3\\rceil$, $\\lfloor7/3\\rfloor$, $\\lceil7/3\\rceil$, and $|-7/3|$.",
+    "solution": "Since $-3<-7/3<-2$, the greatest integer below it is $-3$ and the least integer above it is $-2$. Since $2<7/3<3$, the positive floor and ceiling are $2$ and $3$. Absolute value removes the negative sign. In order, the results are\n$$-3,\\quad-2,\\quad2,\\quad3,\\quad7/3.$$"
+  },
+  {
+    "id": "F12",
+    "kind": "F",
+    "level": 1,
+    "topic": "LN09 | Algebraic structures",
+    "prompt": "For each structure, state whether it is a monoid and whether it is a group: $(\\mathbb N,+)$, $(\\mathbb Z,+)$, $(\\mathbb Z,\\cdot)$, and $(\\mathbb Q\\setminus\\{0\\},\\cdot)$. Give a short reason for each group decision. Also classify $\\mathbb N,\\mathbb Z,\\mathbb Q,\\mathbb R$ under their usual addition and multiplication as a semiring, ring, or field, and explain why zero has no multiplicative inverse.",
+    "solution": "All four are monoids: their operations are closed and associative, with identity $0$ for addition and $1$ for multiplication. Their group status is:\n\n| Structure | Group? | Reason |\n|---|---|---|\n| $(\\mathbb N,+)$ | No | $1$ has no additive inverse in $\\mathbb N$. |\n| $(\\mathbb Z,+)$ | Yes | Each $z$ has the inverse $-z$. |\n| $(\\mathbb Z,\\cdot)$ | No | $2$ has no integer multiplicative inverse; $0$ also has none. |\n| $(\\mathbb Q\\setminus\\{0\\},\\cdot)$ | Yes | Each $q$ has inverse $1/q$ in this set. |\n\nWith their usual addition and multiplication, $\\mathbb N$ is a commutative semiring, $\\mathbb Z$ is a commutative ring, and $\\mathbb Q$ and $\\mathbb R$ are fields. Passing from the naturals to the integers supplies additive inverses; passing to the rationals supplies multiplicative inverses for nonzero elements. Zero cannot have a multiplicative inverse, because $0\\cdot y=0\\ne1$ for every $y$."
+  },
+  {
+    "id": "F13",
+    "kind": "F",
+    "level": 2,
+    "topic": "LN08 | Translating definitions",
+    "prompt": "Rewrite the following using quantifiers, $\\in$, $=$, and logical connectives, without $\\subseteq$, $\\cap$, or $\\setminus$: (a) $A\\subseteq B$; (b) $A\\cap B=\\varnothing$; (c) $A\\setminus B\\ne\\varnothing$.",
+    "solution": "Expand each operation by its membership condition:\n\n(a) $\\forall x(x\\in A\\Rightarrow x\\in B)$.\n\n(b) $\\forall x\\neg(x\\in A\\land x\\in B)$, or equivalently $\\neg\\exists x(x\\in A\\land x\\in B)$.\n\n(c) $\\exists x(x\\in A\\land x\\notin B)$.\n\nThe first two are universal requirements; the last asks for one witness in $A$ outside $B$."
+  },
+  {
+    "id": "F14",
+    "kind": "F",
+    "level": 2,
+    "topic": "LN10 | Negating injectivity",
+    "prompt": "For $f:X\\to Y$, write a quantified formula for \"$f$ is not injective.\" Then give witnesses for $f:\\mathbb Z\\to\\mathbb N$, $f(n)=n^2$.",
+    "solution": "Negating the universal injectivity condition gives\n$$\\exists x\\in X\\ \\exists x'\\in X\\ (x\\ne x'\\land f(x)=f(x')).$$\nFor the displayed squaring function, take $x=1$ and $x'=-1$. They are distinct integers but both have output $1$."
+  },
+  {
+    "id": "F15",
+    "kind": "F",
+    "level": 2,
+    "topic": "LN10 | Negating surjectivity",
+    "prompt": "For $f:X\\to Y$, write a quantified formula for \"$f$ is not surjective.\" Then give a missing output for $f:\\mathbb Z\\to\\mathbb Z$, $f(n)=2n+1$.",
+    "solution": "Negating $\\forall y\\in Y\\ \\exists x\\in X\\ (f(x)=y)$ yields\n$$\\exists y\\in Y\\ \\forall x\\in X\\ (f(x)\\ne y).$$\nChoose $y=0$: solving $2n+1=0$ would require $n=-1/2$, which is not an integer. Thus $0$ is a codomain element with no preimage."
+  },
+  {
+    "id": "F16",
+    "kind": "F",
+    "level": 2,
+    "topic": "LN10 | Unique existence",
+    "prompt": "Expand $(\\forall x\\in X)(\\exists!y\\in Y)((x,y)\\in f)$ without the $\\exists!$ symbol. Explain in one sentence what the two parts inside the expansion do.",
+    "solution": "One expansion is\n$$\\forall x\\bigl(x\\in X\\Rightarrow\\exists y\\bigl[y\\in Y\\land(x,y)\\in f\\ \\land\\ \\forall z((z\\in Y\\land(x,z)\\in f)\\Rightarrow z=y)\\bigr]\\bigr).$$\nThe existential clause supplies an output for each input, and the universal clause says that every candidate output equals that one, establishing uniqueness. For the full definition of $f:X\\to Y$, also require $f\\subseteq X\\times Y$."
+  },
+  {
+    "id": "F17",
+    "kind": "F",
+    "level": 2,
+    "topic": "LN08 | Separation templates",
+    "prompt": "For each desired set, give a known ambient set and a filtering property that constructs it by Separation: $A\\cap B$, $A\\setminus B$, and $A\\triangle B$. You may assume $A\\cup B$ exists.",
+    "solution": "Use the following bounded comprehensions:\n$$A\\cap B=\\{x\\in A\\mid x\\in B\\},\\qquad A\\setminus B=\\{x\\in A\\mid x\\notin B\\},$$\n$$A\\triangle B=\\{x\\in A\\cup B\\mid\\neg(x\\in A\\land x\\in B)\\}.$$\nThe first two filter $A$. The last filters $A\\cup B$, keeping exactly the elements that do not lie in both sets. Each displayed ambient set is already known to exist."
+  },
+  {
+    "id": "F18",
+    "kind": "F",
+    "level": 2,
+    "topic": "LN08 | Axiom-based constructions",
+    "prompt": "Given arbitrary sets $a,b,c$, describe a sequence of Pairing and Union applications that constructs $\\{a,b,c\\}$. Do not use a general finite-set existence theorem.",
+    "solution": "Pairing first constructs $p=\\{a,b\\}$ and $r=\\{c,c\\}=\\{c\\}$. Pairing again constructs $t=\\{p,r\\}$. The Union axiom then constructs\n$$\\bigcup t=p\\cup r=\\{a,b,c\\}.$$\nThis recipe works even if some of $a,b,c$ coincide, because repeated entries do not alter a set."
+  },
+  {
+    "id": "F19",
+    "kind": "F",
+    "level": 2,
+    "topic": "LN08 + LN09 + LN10 | Comprehension pitfalls",
+    "prompt": "A student writes: \"By Separation, $R=\\{x\\mid x\\notin x\\}$ is a set.\" Identify the missing ingredient. For an actual set $A$, what does $R_A=\\{x\\in A\\mid x\\notin x\\}$ equal when Regularity is available? Finally, contrast Separation with Replacement: what kind of collection does Replacement guarantee, and what uniqueness requirement does it impose?",
+    "solution": "The unbounded expression has no previously existing ambient set from which Separation can filter elements. Separation therefore does not justify that assertion. The bounded expression $R_A$ is legitimate. Regularity implies $x\\notin x$ for every set $x$, so its filtering condition removes nothing: $R_A=A$.\n\nSeparation keeps selected members of an existing ambient set. Replacement instead collects the outputs of a definable rule on an existing domain $X$, provided every input in $X$ has exactly one output in the universe. Formally, if $(\\forall x\\in X)\\exists!y\\,\\varphi(x,y)$, it gives a set $Y=\\{y\\mid\\exists x\\in X\\,\\varphi(x,y)\\}$. Its outputs need not have been supplied inside a preselected output set."
+  },
+  {
+    "id": "F20",
+    "kind": "F",
+    "level": 2,
+    "topic": "LN10 | Bounds and extrema",
+    "prompt": "For each set below, give its real infimum and supremum and say whether it has a minimum and a maximum: $S=(0,1)$, $T=\\{1/n\\mid n\\in\\mathbb N,\\ n\\ge1\\}$, and $U=\\{z\\in\\mathbb Z\\mid-3\\le z\\le4\\}$.",
+    "solution": "For $S$, the endpoints are bounds but are absent; for $T$, its values approach $0$ without reaching it and its largest value is $1$; $U$ contains both endpoints.\n\n| Set | Infimum | Supremum | Minimum | Maximum |\n|---|---|---|---|---|\n| $S$ | $0$ | $1$ | None | None |\n| $T$ | $0$ | $1$ | None | $1$ |\n| $U$ | $-3$ | $4$ | $-3$ | $4$ |\n\nAn extremum must belong to the set; a supremum or infimum need not."
+  },
+  {
+    "id": "F21",
+    "kind": "F",
+    "level": 2,
+    "topic": "LN10 | Infinite-set counterexamples",
+    "prompt": "Give (a) an injective function $\\mathbb N\\to\\mathbb N$ that is not surjective, and (b) a surjective function $\\mathbb N\\to\\mathbb N$ that is not injective. State a missing output in (a) and a collision in (b).",
+    "solution": "(a) Take $f(n)=n+1$. Distinct inputs give distinct outputs, and output $0$ is missing.\n\n(b) Take $g(n)=\\lfloor n/2\\rfloor$. Every $k\\in\\mathbb N$ is hit by $2k$, but $g(0)=g(1)=0$ gives a collision. Infinite sets therefore allow either one of injectivity and surjectivity without the other for a self-map."
+  },
+  {
+    "id": "F22",
+    "kind": "F",
+    "level": 2,
+    "topic": "LN11 | Counting functions",
+    "prompt": "How many functions are there from $\\{0,1,2,3,4\\}$ to $\\{a,b,c\\}$? How many satisfy $f(0)=a$ and $f(1)=b$?",
+    "solution": "With no restrictions, each of five inputs has three output choices, giving $3^5=243$. With two outputs fixed, only the other three inputs are free, each with three choices, so the count is $3^3=27$. Repeated output values are allowed in both counts."
+  },
+  {
+    "id": "F23",
+    "kind": "F",
+    "level": 2,
+    "topic": "LN11 | Counting injections",
+    "prompt": "How many injections exist from a four-element set into a six-element set? How many bijections exist between these sets?",
+    "solution": "For the four inputs in a fixed order, choose distinct outputs in $6,5,4,3$ ways. Thus the number of injections is\n$$6\\cdot5\\cdot4\\cdot3=360.$$\nThere are no bijections: four distinct outputs cannot cover a six-element codomain."
+  },
+  {
+    "id": "F24",
+    "kind": "F",
+    "level": 2,
+    "topic": "LN11 | Counting onto maps",
+    "prompt": "Count the surjections from a four-element set onto $\\{0,1\\}$. Then count those surjections satisfying $f(a)=0$ for one fixed domain element $a$.",
+    "solution": "There are $2^4=16$ functions in all; remove the two constant functions to get $14$ surjections. If $f(a)=0$ is fixed, the remaining three inputs have $2^3=8$ assignments. The only one that is not onto sends all of them to $0$. Hence the restricted count is $8-1=7$."
+  },
+  {
+    "id": "F25",
+    "kind": "F",
+    "level": 3,
+    "topic": "LN10 | Composite inverses",
+    "prompt": "Let $f,g:\\mathbb R\\to\\mathbb R$ satisfy $f(x)=3x-2$ and $g(x)=x^3$. Find $h=g\\circ f$ and a formula for $h^{-1}$, including domain and codomain.",
+    "solution": "First apply the affine map and then cube:\n$$h(x)=(3x-2)^3,\\qquad h:\\mathbb R\\to\\mathbb R.$$\nSolve $y=(3x-2)^3$ for $x$: take the real cube root, add $2$, and divide by $3$. Therefore\n$$h^{-1}(y)=\\frac{\\sqrt[3]{y}+2}{3},\\qquad h^{-1}:\\mathbb R\\to\\mathbb R.$$\nThese operations are defined for every real $y$ and undo the operations of $h$ in reverse order."
+  },
+  {
+    "id": "F26",
+    "kind": "F",
+    "level": 3,
+    "topic": "PS06 | All left inverses",
+    "prompt": "Let $f:\\{0,1\\}\\to\\{a,b,c\\}$ satisfy $f(0)=b$ and $f(1)=a$. List every left inverse $g:\\{a,b,c\\}\\to\\{0,1\\}$.",
+    "solution": "The equation $g\\circ f=\\operatorname{id}_{\\{0,1\\}}$ forces $g(b)=0$ and $g(a)=1$. The value at $c$, which is outside the range of $f$, is free. Consequently there are exactly two left inverses:\n$$g_0=\\{(a,1),(b,0),(c,0)\\},\\qquad g_1=\\{(a,1),(b,0),(c,1)\\}.$$\nEach satisfies both forced equalities, so each really is a left inverse."
+  },
+  {
+    "id": "F27",
+    "kind": "F",
+    "level": 3,
+    "topic": "PS06 | All right inverses",
+    "prompt": "Let $f:\\{0,1,2,3\\}\\to\\{a,b\\}$ have $f(0)=f(1)=a$ and $f(2)=f(3)=b$. List every right inverse $h:\\{a,b\\}\\to\\{0,1,2,3\\}$.",
+    "solution": "The equation $f\\circ h=\\operatorname{id}_{\\{a,b\\}}$ requires $h(a)\\in\\{0,1\\}$ and $h(b)\\in\\{2,3\\}$. Choosing independently gives four functions:\n$$\\{(a,0),(b,2)\\},\\quad\\{(a,0),(b,3)\\},$$\n$$\\{(a,1),(b,2)\\},\\quad\\{(a,1),(b,3)\\}.$$\nEach chosen value lies in the correct fiber, which verifies the right-inverse equation."
+  },
+  {
+    "id": "F28",
+    "kind": "F",
+    "level": 3,
+    "topic": "LN10 | Compatibility",
+    "prompt": "Let $A,B,C$ be pairwise distinct sets, and let $f:A\\to B$, $g:B\\to C$, and $h:C\\to B$. Under the lecture rule requiring exact equality of intermediate domain and codomain, list all well-typed compositions of two maps chosen from $f,g,h$, allowing a map to be repeated. Give their domains and codomains.",
+    "solution": "A composite $v\\circ u$ is allowed exactly when the codomain of $u$ equals the domain of $v$. The complete list is\n$$g\\circ f:A\\to C,\\qquad h\\circ g:B\\to B,\\qquad g\\circ h:C\\to C.$$\nNo map has codomain $A$, so no composition can have $f$ as its outer map. The distinctness assumptions eliminate all remaining potential matches, including self-compositions."
+  },
+  {
+    "id": "F29",
+    "kind": "F",
+    "level": 3,
+    "topic": "PS05 | Empty and singleton universal properties",
+    "prompt": "Find sets $I,T$ such that there is exactly one function $I\\to Y$ for every set $Y$, and exactly one function $X\\to T$ for every set $X$. Give the actual function in each case, including when the other set is empty. A short explanation is sufficient.",
+    "solution": "Take $I=\\varnothing$. For every $Y$, the empty relation is the only function $\\varnothing\\to Y$, because there are no inputs or possible ordered pairs.\n\nTake any singleton $T=\\{t\\}$. For every $X$, the only possible function is $x\\mapsto t$, with graph $\\{(x,t)\\mid x\\in X\\}$. If $X=\\varnothing$, this is again the empty relation. A nonempty $I$ could not map to $Y=\\varnothing$, and a target $T$ with zero or multiple elements would give zero or multiple functions from a singleton."
+  },
+  {
+    "id": "F30",
+    "kind": "F",
+    "level": 3,
+    "topic": "LN11 | Restricted subsets",
+    "prompt": "Let $X$ have eight elements. Fix disjoint subsets $R,F\\subseteq X$ with $\\#R=2$ and $\\#F=3$. Count (a) all $S\\subseteq X$ with $R\\subseteq S$ and $S\\cap F=\\varnothing$; (b) those such $S$ with $\\#S=4$.",
+    "solution": "The two required elements are fixed in, the three forbidden elements are fixed out, and the remaining $8-2-3=3$ elements are free. Thus (a) has $2^3=8$ choices. In (b), the subset already contains two elements, so exactly two of the three free elements must be selected. The count is $\\binom32=3$."
+  },
+  {
+    "id": "F31",
+    "kind": "F",
+    "level": 3,
+    "topic": "LN11 | Three-set inclusion-exclusion",
+    "prompt": "In a universe of $80$ people, sets $A,B,C$ have sizes $35,30,28$. The pairwise intersection sizes are $\\#(A\\cap B)=12$, $\\#(A\\cap C)=10$, and $\\#(B\\cap C)=9$. Exactly $4$ people belong to all three. How many belong to at least one set, and how many to none?",
+    "solution": "Use inclusion-exclusion, where each pairwise intersection includes the triple intersection:\n$$\\#(A\\cup B\\cup C)=35+30+28-12-10-9+4=66.$$\nThe triple intersection is added back because the earlier additions and subtractions give its members total weight zero. The number outside all three sets is $80-66=14$."
+  },
+  {
+    "id": "F32",
+    "kind": "F",
+    "level": 3,
+    "topic": "LN11 | Exactly-one and exactly-two counts",
+    "prompt": "Using the data in F31, compute the numbers of people belonging to exactly two sets and to exactly one set.",
+    "solution": "First remove the triple intersection from each pairwise intersection. The three exactly-two regions have sizes $12-4=8$, $10-4=6$, and $9-4=5$, so their total is $19$. The union has $66$ members, of whom $19$ are in exactly two sets and $4$ are in all three. Thus the exactly-one count is $66-19-4=43$. As a cross-check, the sum of individual sizes is $93=43+2\\cdot19+3\\cdot4$."
+  },
+  {
+    "id": "F33",
+    "kind": "F",
+    "level": 3,
+    "topic": "LN11 | Binary strings",
+    "prompt": "How many binary strings of length eight (a) contain exactly three ones, and (b) contain at least one one? Interpret a string as a function from an eight-element position set to $\\{0,1\\}$.",
+    "solution": "(a) Choose the three positions containing ones; all other positions are then zeros. This gives $\\binom83=56$ strings.\n\n(b) There are $2^8=256$ functions in all. Exactly one is the all-zero string, so $256-1=255$ strings contain at least one one."
+  },
+  {
+    "id": "F34",
+    "kind": "F",
+    "level": 3,
+    "topic": "LN11 | Permutations with a block",
+    "prompt": "Six distinct books, including books A and B, are placed in a row. Count arrangements in which A and B are adjacent. Then count arrangements in which A is immediately to the left of B.",
+    "solution": "Treat the adjacent pair as one block. The block and the four other books make five distinct objects, with $5!$ orders. Within the block there are two orders, AB or BA, so adjacency gives $2\\cdot5!=240$. If A must immediately precede B, only AB is allowed inside the block, leaving $5!=120$ arrangements."
+  },
+  {
+    "id": "F35",
+    "kind": "F",
+    "level": 3,
+    "topic": "LN11 | Generalized pigeonhole principle",
+    "prompt": "What is the smallest number of people needed to guarantee that at least six share a birth month? Assume twelve possible months. Explain why one fewer person does not suffice.",
+    "solution": "With at most five people in each of twelve months, the total can be $12\\cdot5=60$. One additional person forces some month to have at least six, so the threshold is $61$. The guarantee fails for $60$ people: put exactly five in each month. Equivalently, $\\lceil61/12\\rceil=6$."
+  },
+  {
+    "id": "F36",
+    "kind": "F",
+    "level": 3,
+    "topic": "LN11 | Pairing pigeonholes",
+    "prompt": "What is the smallest number of distinct integers selected from $\\{1,2,\\ldots,40\\}$ that guarantees two selected integers sum to $41$? Describe the pigeonholes and an example showing sharpness.",
+    "solution": "Partition the set into twenty pairs $\\{1,40\\},\\{2,39\\},\\ldots,\\{20,21\\}$. Selecting $21$ numbers forces both members of some pair to be selected, giving sum $41$. Selecting only $20$ need not work: $\\{1,2,\\ldots,20\\}$ has no pair with sum $41$. Thus the exact threshold is $21$."
+  },
+  {
+    "id": "F37",
+    "kind": "F",
+    "level": 4,
+    "topic": "LN11 | Combinations with spacing",
+    "prompt": "How many three-element subsets of $\\{1,2,\\ldots,9\\}$ contain no consecutive integers? Describe a transformation that turns this into an ordinary combination count.",
+    "solution": "Write the subset uniquely as $a_1<a_2<a_3$, with $a_{i+1}\\ge a_i+2$. Set $b_1=a_1$, $b_2=a_2-1$, and $b_3=a_3-2$. Then $1\\le b_1<b_2<b_3\\le7$. Conversely, from such a triple recover $(a_1,a_2,a_3)=(b_1,b_2+1,b_3+2)$, so no choices are lost or repeated. The count is therefore $\\binom73=35$."
+  },
+  {
+    "id": "F38",
+    "kind": "F",
+    "level": 4,
+    "topic": "LN11 | Surjections by inclusion-exclusion",
+    "prompt": "Count the surjections from a five-element set onto a three-element set. Explain each term in your calculation.",
+    "solution": "Start with all $3^5$ functions. For each of the three codomain elements, there are $2^5$ functions omitting it, so subtract $3\\cdot2^5$. A function omitting two specified elements has only one available output, and has been subtracted twice; add these $\\binom32 1^5$ cases back. Omitting all three is impossible for a nonempty domain. The result is\n$$3^5-3\\cdot2^5+3\\cdot1^5=243-96+3=150.$$"
+  },
+  {
+    "id": "F39",
+    "kind": "F",
+    "level": 4,
+    "topic": "LN11 | Preserving versus fixing a subset",
+    "prompt": "Let $X$ have eight elements and $S\\subseteq X$ have three elements. Count permutations $p:X\\to X$ satisfying (a) $p(S)=S$; (b) $p(s)=s$ for every $s\\in S$.",
+    "solution": "(a) Setwise preservation allows any permutation inside $S$ and independently any permutation of its five-element complement, giving $3!5!=720$.\n\n(b) Pointwise fixing leaves no choice on $S$, while the complement can still be permuted arbitrarily. The count is $5!=120$. The distinction is whether the three points may move among themselves."
+  },
+  {
+    "id": "F40",
+    "kind": "F",
+    "level": 4,
+    "topic": "LN11 | Binomial theorem with signs",
+    "prompt": "Find the coefficient of $x^3$ in $(2x-3)^5$ and the constant term of this polynomial.",
+    "solution": "To obtain $x^3$, choose $2x$ in three factors and $-3$ in the other two. Its coefficient is\n$$\\binom53 2^3(-3)^2=10\\cdot8\\cdot9=720.$$\nThe constant term chooses $-3$ from every factor and is $(-3)^5=-243$. Keeping the sign inside the power prevents a sign error."
+  },
+  {
+    "id": "F41",
+    "kind": "F",
+    "level": 4,
+    "topic": "LN11 | Counting divisibility unions",
+    "prompt": "How many integers in $\\{1,2,\\ldots,180\\}$ are divisible by at least one of $2,3,5$? How many by none of them?",
+    "solution": "The separate counts are $90,60,36$. Pairwise intersections are multiples of $6,10,15$, with counts $30,18,12$, and the triple intersection consists of multiples of $30$, with count $6$. Hence\n$$90+60+36-30-18-12+6=132$$\nintegers are divisible by at least one. The complement has $180-132=48$ integers. Each floor division is exact for this endpoint."
+  },
+  {
+    "id": "F42",
+    "kind": "F",
+    "level": 4,
+    "topic": "LN11 | Boundedness and finiteness",
+    "prompt": "Classify each set as finite or infinite, and say whether it is bounded above and below in $\\mathbb R$: $\\{n\\in\\mathbb N\\mid n\\le12\\}$, $\\mathbb Z_{\\le0}$, and $\\{1/n\\mid n\\ge1\\}$. Explain briefly why the bounded-discrete-set corollary does not make the last set finite.",
+    "solution": "The first set has $13$ members and is bounded below by $0$ and above by $12$. The nonpositive integers are infinite and bounded above by $0$, but have no lower bound. The reciprocals are infinite and bounded below by $0$ and above by $1$.\n\nThe corollary applies to a bounded subset of $\\mathbb Z$ (or an above-bounded subset of $\\mathbb N$). The reciprocal set is not a subset of either discrete number set; infinitely many distinct real values can fit inside a bounded interval."
+  },
+  {
+    "id": "F43",
+    "kind": "F",
+    "level": 4,
+    "topic": "LN10 | Explicit infinite bijections",
+    "prompt": "Give an explicit bijection $b:\\mathbb Z\\to\\mathbb N$ that sends $0,1,-1,2,-2,3,-3$ to $0,1,2,3,4,5,6$, respectively. Give its inverse formula and use it to find the preimage of $17$. Does this explicit construction require the Dichotomy axiom? State what that axiom asserts.",
+    "solution": "The required formula is\n$$b(z)=\\begin{cases}2z-1&z>0,\\\\-2z&z\\le0.\\end{cases}$$\nPositive integers supply the odd natural outputs; nonpositive integers supply the even ones, including zero. Thus\n$$b^{-1}(n)=\\begin{cases}(n+1)/2&n\\text{ odd},\\\\-n/2&n\\text{ even}.\\end{cases}$$\nThese two rules undo each other on both parity classes. Since $17$ is odd, its preimage is $9$.\n\nThis explicit construction does not require Dichotomy. That axiom says any two sets have comparable cardinalities: $|A|\\le|B|$ or $|B|\\le|A|$, meaning an injection exists in at least one direction. Comparability alone does not assert equal cardinality or supply a particular bijection."
+  },
+  {
+    "id": "F44",
+    "kind": "F",
+    "level": 4,
+    "topic": "LN10 + LN11 | Idempotent maps",
+    "prompt": "A function $p:X\\to X$ is called idempotent when $p\\circ p=p$. Count the idempotent functions on a three-element set $X$. Hint: classify them by the size of their range.",
+    "solution": "If $y=p(x)$ is in the range, then $p(y)=p(p(x))=p(x)=y$; every range element is fixed. Conversely, choose a nonempty range $R$, fix each point of $R$, and send each remaining point to any member of $R$. This gives all idempotents exactly once. For a three-element set, the count is\n$$\\binom31 1^2+\\binom32 2^1+\\binom33 3^0=3+6+1=10.$$\nThe range cannot be empty because the domain is nonempty."
+  },
+  {
+    "id": "F45",
+    "kind": "F",
+    "level": 4,
+    "topic": "PS07 | Walk, path, circuit, cycle",
+    "prompt": "Let $G$ have vertex set $\\{0,1,2,3\\}$ and edges $\\{0,1\\},\\{1,2\\},\\{2,0\\},\\{2,3\\}$. For each sequence, decide whether it gives a walk; if so, give its length and say whether it is a path: $(0,1,2,3)$, $(0,2,0,1)$, $(0,3)$. Also classify the map $C_3\\to G$ taking $i$ to $i$ for $i=0,1,2$.",
+    "solution": "The first sequence uses three edges and has no repeated vertex, so it is a length-three path and hence a walk. The second also uses three valid edges, so it is a length-three walk, but vertex $0$ repeats and it is not a path. The third fails because $\\{0,3\\}$ is not an edge.\n\nThe $C_3$ map preserves the three edges $\\{0,1\\},\\{1,2\\},\\{2,0\\}$ and is injective. It is therefore a cycle of length three and, in particular, a circuit."
+  },
+  {
+    "id": "F46",
+    "kind": "F",
+    "level": 4,
+    "topic": "PS07 | Constructing a graph map",
+    "prompt": "Give a graph homomorphism $f:P_4\\to P_2$ whose image contains every vertex of $P_2$. List its five values in order. Is it a monomorphism?",
+    "solution": "Use the vertex sequence $(0,1,2,1,0)$, so $f(0)=0,f(1)=1,f(2)=2,f(3)=1,f(4)=0$. Each consecutive pair is either $\\{0,1\\}$ or $\\{1,2\\}$, an edge of $P_2$, and all three target vertices occur. It is not a monomorphism because $f(0)=f(4)$ and $f(1)=f(3)$ repeat values. Thus it is a surjective vertex homomorphism but not a path in $P_2$."
+  },
+  {
+    "id": "F47",
+    "kind": "F",
+    "level": 4,
+    "topic": "PS07 | Counting cycle homomorphisms",
+    "prompt": "How many graph homomorphisms $C_4\\to K_2$ are there? How many of them are monomorphisms?",
+    "solution": "Choose the image of vertex $0$ in two ways. Every later image is forced to alternate, and the closing edge works because the cycle length is even. The two value lists are $(0,1,0,1)$ and $(1,0,1,0)$. Thus there are two homomorphisms. Neither is injective: four source vertices cannot inject into two target vertices. The monomorphism count is zero."
+  },
+  {
+    "id": "F48",
+    "kind": "F",
+    "level": 4,
+    "topic": "PS07 + LN11 | Counting paths",
+    "prompt": "Let $K_5$ be the complete graph on five vertices, and fix a starting vertex $v$. How many paths of length three start at $v$? Count vertex maps $P_3\\hookrightarrow K_5$, so different vertex sequences are counted separately.",
+    "solution": "A path must use four distinct vertices. Starting at $v$, choose the next vertex in $4$ ways, the next in $3$, and the last in $2$. Completeness guarantees all consecutive pairs are edges. The count is $4\\cdot3\\cdot2=24$. There is no division by reversal because the starting vertex is fixed and the question counts maps."
+  },
+  {
+    "id": "F49",
+    "kind": "F",
+    "level": 5,
+    "topic": "PS07 | Cofinite subsets",
+    "prompt": "Give two different explicit infinite families of distinct cofinite subsets of $\\mathbb N$: one whose complements are singletons and one whose complements have sizes $0,1,2,\\ldots$. State the complement of the $n$th member of each family.",
+    "solution": "For the first family, use $A_n=\\mathbb N\\setminus\\{n\\}$ for $n\\in\\mathbb N$, so $\\mathbb N\\setminus A_n=\\{n\\}$. Distinct indices omit different points.\n\nFor the second, use $B_n=\\{m\\in\\mathbb N\\mid m\\ge n\\}$, so $\\mathbb N\\setminus B_n=\\{0,1,\\ldots,n-1\\}=n$. At $n=0$, this complement is empty. The complements have different finite sizes, so the family members are distinct and cofinite."
+  },
+  {
+    "id": "F50",
+    "kind": "F",
+    "level": 5,
+    "topic": "LN10 + LN11 | Relations versus functions",
+    "prompt": "For a two-element set $X$, count (a) all relations $R\\subseteq X\\times X$, (b) all functions $X\\to X$, (c) all injections $X\\to X$, and (d) all surjections $X\\to X$. Explain why the counts differ.",
+    "solution": "The product $X\\times X$ has four pairs, so an arbitrary relation chooses any subset of those pairs: $2^4=16$. A function independently picks one output per input, giving $2^2=4$. Injections must use two distinct outputs, giving $2!=2$. On a finite two-element set, surjections are exactly the bijections, so there are also $2$ surjections. General relations need not supply exactly one output per input, which explains their larger count."
+  },
+  {
+    "id": "F51",
+    "kind": "F",
+    "level": 5,
+    "topic": "LN11 | Recovering a cardinality",
+    "prompt": "A finite set $X$ satisfies $\\#\\mathcal P(\\mathcal P(X))=65536$. Find $\\#X$ and the number of permutations of $X$.",
+    "solution": "Let $n=\\#X$. The equation is $2^{2^n}=65536=2^{16}$, so $2^n=16=2^4$ and $n=4$. Therefore $X$ has $4!=24$ permutations. There are two successive power-set operations, so two exponent comparisons are needed."
+  },
+  {
+    "id": "F52",
+    "kind": "F",
+    "level": 5,
+    "topic": "LN11 | Partitions into three blocks",
+    "prompt": "How many partitions of a six-element set into exactly three nonempty blocks are there? First count onto functions to three labeled outputs, then account for the fact that the blocks of a partition have no labels.",
+    "solution": "An onto function to $\\{0,1,2\\}$ assigns each element to one of three nonempty labeled fibers. Inclusion-exclusion gives\n$$3^6-3\\cdot2^6+3\\cdot1^6=729-192+3=540.$$\nEach partition into three nonempty blocks produces exactly $3!=6$ such functions by labeling its three distinct blocks. Thus the desired count is $540/6=90$. Nonemptiness is what ensures three actual blocks exist to label."
+  },
+  {
+    "id": "F53",
+    "kind": "F",
+    "level": 5,
+    "topic": "LN10 | Counterexamples for composites",
+    "prompt": "Construct explicit functions on finite nonempty sets showing that a bijective composite $g\\circ f:A\\to C$ need not make $f$ surjective or $g$ injective. Then give a separate example showing $g\\circ f\\ne f\\circ g$ even when both are well typed.",
+    "solution": "For the first request, take $A=C=\\{0\\}$, $B=\\{0,1\\}$, $f(0)=0$, and $g(0)=g(1)=0$. Then $g\\circ f$ is the identity on a singleton, but $f$ misses $1$ and $g$ identifies its two inputs.\n\nFor noncommutativity, use maps on $\\{0,1\\}$: let $u$ swap $0$ and $1$, and let $v$ be constantly $0$. The composite $u\\circ v$ is constantly $1$, while $v\\circ u$ is constantly $0$. Their domains and codomains agree but their values do not."
+  },
+  {
+    "id": "F54",
+    "kind": "F",
+    "level": 5,
+    "topic": "LN09 | Finding a Regularity witness",
+    "prompt": "Let $X=\\{1,2,\\{2\\}\\}$, using the set-theoretic natural numbers. Find every $y\\in X$ for which $X\\cap y=\\varnothing$. Show the three intersections explicitly.",
+    "solution": "Recall $1=\\{0\\}$ and $2=\\{0,1\\}$. None of the three elements of $X$ is $0$, but $1$ and $2$ are elements of $X$. Consequently\n$$X\\cap1=\\varnothing,\\qquad X\\cap2=\\{1\\},\\qquad X\\cap\\{2\\}=\\{2\\}.$$\nOnly $y=1$ is disjoint from $X$, so it is the unique Regularity witness in this example. An element being a member of $X$ does not by itself mean it intersects $X$."
+  },
+  {
+    "id": "F55",
+    "kind": "F",
+    "level": 5,
+    "topic": "LN10 | Repairing a definition",
+    "prompt": "A proposed definition is $\\lceil r\\rceil=\\sup\\{m\\in\\mathbb Z\\mid r\\le m\\}$. Identify the problem and give a corrected definition using $\\inf$. Evaluate it at $r=-5/2$.",
+    "solution": "The integer set $\\{m\\in\\mathbb Z\\mid r\\le m\\}$ is unbounded above, so it has no real supremum. The desired value is its least member, not an upper bound. The corrected formula is\n$$\\lceil r\\rceil=\\inf\\{m\\in\\mathbb Z\\mid r\\le m\\}.$$\nFor $r=-5/2$, the admissible integers are $-2,-1,0,1,\\ldots$, whose least member is $-2$."
+  },
+  {
+    "id": "F56",
+    "kind": "F",
+    "level": 5,
+    "topic": "PS07 | Deleting a repeated segment",
+    "prompt": "A walk has value sequence $(a,b,c,d,b,e,f)$, with $a,b,c,d,e,f$ distinct. Delete the segment between the two occurrences of $b$ using indices $i=1,j=4$. Give the new sequence, its length, the index map $q$, and the shortened walk's endpoints.",
+    "solution": "The original walk has length $k=6$. The repeated indices differ by $j-i=3$, so the new length is $\\ell=k-j+i=3$. Keep the first $b$ and jump to the point after its repeated occurrence, obtaining $(a,b,e,f)$. The new index map is\n$$q:\\{0,1,2,3\\}\\to\\{0,1,\\ldots,6\\},\\qquad q(0)=0,\\ q(1)=1,\\ q(2)=5,\\ q(3)=6.$$\nAlthough $q$ jumps from $1$ to $5$, the new edge is valid: writing $w$ for the old walk, $w(1)=w(4)=b$, and the old edge from index $4$ to index $5$ joins $b$ to $e$. The endpoints stay $a$ and $f$."
+  },
+  {
+    "id": "F57",
+    "kind": "F",
+    "level": 5,
+    "topic": "PS07 + LN11 | Counting graph homomorphisms",
+    "prompt": "Count graph homomorphisms (a) $K_3\\to K_4$ and (b) $P_3\\to K_3$. In (b), also count monomorphisms. The graph $K_m$ is complete and loopless on $m$ vertices.",
+    "solution": "(a) Every two vertices of $K_3$ are adjacent, so their images must be different. Choose three distinct vertices of $K_4$ in order: $4\\cdot3\\cdot2=24$ homomorphisms.\n\n(b) The four vertices of $P_3$ are ordered along the path. Choose the first image in $3$ ways; each subsequent image may be either target vertex different from the preceding image. This gives $3\\cdot2^3=24$ homomorphisms. There are no monomorphisms, because four distinct source vertices cannot inject into three target vertices."
+  },
+  {
+    "id": "F58",
+    "kind": "F",
+    "level": 5,
+    "topic": "PS07 + LN11 | Counting labeled graphs",
+    "prompt": "On one fixed six-element vertex set, count (a) simple graphs with exactly five edges; (b) such graphs that contain three specified distinct edges and avoid two other specified distinct edges. Assume all five specified edges are distinct possible edges.",
+    "solution": "There are $\\binom62=15$ possible edges. For (a), choose any five, giving $\\binom{15}{5}=3003$ graphs. For (b), three edges are already included and two are forbidden, leaving $15-3-2=10$ undecided edges. Choose two of those to reach five edges in total, giving $\\binom{10}{2}=45$. The vertices are fixed and labeled, so no quotient by graph symmetries is taken."
+  },
+  {
+    "id": "F59",
+    "kind": "F",
+    "level": 5,
+    "topic": "PS07 | A family of path and cycle maps",
+    "prompt": "For $n\\in\\mathbb N$, give the number of homomorphisms $P_n\\to K_2$ and the number that are monomorphisms. For $n\\ge3$, give the number of homomorphisms $C_n\\to K_2$ as a function of the parity of $n$.",
+    "solution": "There are two homomorphisms $P_n\\to K_2$ for every $n\\ge0$: choose the image of $0$, and every subsequent value must alternate. For $n=0$ and $n=1$, both maps are injective. For $n\\ge2$, the domain has at least three vertices, so no map into two vertices is injective.\n\nFor a cycle, the same alternating rule must also preserve the closing edge. That works for even $n$ and fails for odd $n$. Thus the cycle homomorphism count is $2$ for even $n$ and $0$ for odd $n$."
+  },
+  {
+    "id": "F60",
+    "kind": "F",
+    "level": 5,
+    "topic": "LN11 + PS07 | Sharp triple threshold",
+    "prompt": "Let\n$$S=\\{1,2,3,4,5,6,7,8,15,19,23,27\\}.$$\nFind the smallest integer $t$ such that every $t$-element subset of $S$ contains three distinct elements summing to $30$. Give a partition useful for the guarantee and a subset of size $t-1$ showing sharpness. A concise counting explanation suffices.",
+    "solution": "Partition $S$ into the four disjoint triples\n$$\\{1,2,27\\},\\quad\\{3,4,23\\},\\quad\\{5,6,19\\},\\quad\\{7,8,15\\}.$$\nEvery triple sums to $30$. A subset avoiding all four complete triples can contain at most two elements per triple, hence at most $8$ elements. Thus every $9$-element subset contains a complete triple and works. For sharpness, the subset $\\{1,2,3,4,5,6,7,8\\}$ has size $8$ and its largest three-element sum is $8+7+6=21<30$. Therefore $t=9$."
+  },
+  {
+    "id": "P01",
+    "kind": "P",
+    "level": 1,
+    "topic": "LN08 | Uniqueness and extensionality",
+    "prompt": "Prove that if $E$ and $F$ are empty sets, then $E=F$. Use Extensionality and the definition of emptiness.",
+    "solution": "Let $E,F$ be empty. For an arbitrary set $x$, both statements $x\\in E$ and $x\\in F$ are false by the definition of emptiness. Therefore $x\\in E\\Leftrightarrow x\\in F$. Since $x$ was arbitrary, $\\forall x(x\\in E\\Leftrightarrow x\\in F)$. The Axiom of Extensionality now gives $E=F$."
+  },
+  {
+    "id": "P02",
+    "kind": "P",
+    "level": 1,
+    "topic": "LN08 | The subset partial order",
+    "prompt": "Using the definition of $\\subseteq$ and Extensionality, prove reflexivity, antisymmetry, and transitivity of the subset relation.",
+    "solution": "**Reflexivity.** Let $A$ be arbitrary. For every $x$, the implication $x\\in A\\Rightarrow x\\in A$ holds. Hence $A\\subseteq A$ by the subset definition.\n\n**Antisymmetry.** Suppose $A\\subseteq B$ and $B\\subseteq A$. For every $x$, the first inclusion gives $x\\in A\\Rightarrow x\\in B$, and the second gives the reverse implication. Thus the sets have the same elements, so $A=B$ by Extensionality.\n\n**Transitivity.** Suppose $A\\subseteq B$ and $B\\subseteq C$. Let $x\\in A$. The first inclusion gives $x\\in B$ and the second gives $x\\in C$. Since $x$ was arbitrary, $A\\subseteq C$. These are precisely the three required properties."
+  },
+  {
+    "id": "P03",
+    "kind": "P",
+    "level": 1,
+    "topic": "LN08 | Distributivity",
+    "prompt": "Prove $A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)$ for arbitrary sets $A,B,C$.",
+    "solution": "Let $x$ be arbitrary. By the definitions of intersection and union and by propositional distributivity,\n$$\\begin{aligned}\nx\\in A\\cap(B\\cup C)\n&\\Leftrightarrow x\\in A\\land(x\\in B\\lor x\\in C)\\\\\n&\\Leftrightarrow(x\\in A\\land x\\in B)\\lor(x\\in A\\land x\\in C)\\\\\n&\\Leftrightarrow x\\in(A\\cap B)\\cup(A\\cap C).\n\\end{aligned}$$\nThe two sets have exactly the same elements, so they are equal by Extensionality."
+  },
+  {
+    "id": "P04",
+    "kind": "P",
+    "level": 1,
+    "topic": "LN08 | Difference and inclusion",
+    "prompt": "Prove $A\\setminus B=\\varnothing$ if and only if $A\\subseteq B$.",
+    "solution": "Suppose $A\\setminus B=\\varnothing$. Let $x\\in A$. If $x\\notin B$, the difference definition would give $x\\in A\\setminus B=\\varnothing$, a contradiction. Thus $x\\in B$, and $A\\subseteq B$.\n\nConversely, suppose $A\\subseteq B$. Any $x\\in A\\setminus B$ would satisfy both $x\\in A$ and $x\\notin B$. The inclusion gives $x\\in B$, a contradiction. Hence $A\\setminus B$ has no elements and equals $\\varnothing$ by uniqueness of the empty set. Both implications establish the equivalence."
+  },
+  {
+    "id": "P05",
+    "kind": "P",
+    "level": 1,
+    "topic": "LN08 | Symmetric difference",
+    "prompt": "Prove $A\\triangle B=\\varnothing$ if and only if $A=B$. You may use $A\\triangle B=(A\\setminus B)\\cup(B\\setminus A)$.",
+    "solution": "Suppose $A\\triangle B=\\varnothing$. If $x\\in A$ but $x\\notin B$, then $x\\in A\\setminus B\\subseteq A\\triangle B$, a contradiction. Therefore $A\\subseteq B$. Interchanging $A$ and $B$ gives $B\\subseteq A$. Antisymmetry of inclusion, equivalently Extensionality, yields $A=B$.\n\nConversely, if $A=B$, neither $A\\setminus B$ nor $B\\setminus A$ has an element. Their union is empty, and the allowed identity gives $A\\triangle B=\\varnothing$."
+  },
+  {
+    "id": "P06",
+    "kind": "P",
+    "level": 1,
+    "topic": "LN08 | Power sets and intersections",
+    "prompt": "Prove $\\mathcal P(A\\cap B)=\\mathcal P(A)\\cap\\mathcal P(B)$.",
+    "solution": "For an arbitrary set $S$, expand the definitions:\n$$\\begin{aligned}\nS\\in\\mathcal P(A\\cap B)\n&\\Leftrightarrow S\\subseteq A\\cap B\\\\\n&\\Leftrightarrow(\\forall x\\in S)(x\\in A\\land x\\in B)\\\\\n&\\Leftrightarrow S\\subseteq A\\land S\\subseteq B\\\\\n&\\Leftrightarrow S\\in\\mathcal P(A)\\cap\\mathcal P(B).\n\\end{aligned}$$\nThe equivalence for every $S$ proves equality by Extensionality."
+  },
+  {
+    "id": "P07",
+    "kind": "P",
+    "level": 1,
+    "topic": "LN08 | Detecting inclusion with power sets",
+    "prompt": "Prove $A\\subseteq B$ if and only if $\\mathcal P(A)\\subseteq\\mathcal P(B)$.",
+    "solution": "If $A\\subseteq B$ and $S\\in\\mathcal P(A)$, then $S\\subseteq A$. Transitivity gives $S\\subseteq B$, so $S\\in\\mathcal P(B)$. This proves inclusion of power sets.\n\nConversely, suppose $\\mathcal P(A)\\subseteq\\mathcal P(B)$. Reflexivity gives $A\\subseteq A$, so $A\\in\\mathcal P(A)$. The assumed inclusion gives $A\\in\\mathcal P(B)$, which means $A\\subseteq B$."
+  },
+  {
+    "id": "P08",
+    "kind": "P",
+    "level": 1,
+    "topic": "LN08 | Unions and intersections of power sets",
+    "prompt": "Prove $\\bigcup\\mathcal P(A)=A$ and $\\bigcap\\mathcal P(A)=\\varnothing$ for every set $A$.",
+    "solution": "If $x\\in\\bigcup\\mathcal P(A)$, some $S\\in\\mathcal P(A)$ contains $x$. Since $S\\subseteq A$, we have $x\\in A$. Conversely, if $x\\in A$, the set $A$ itself is a member of $\\mathcal P(A)$ and contains $x$, so $x\\in\\bigcup\\mathcal P(A)$. Extensionality gives the first equality.\n\nFor the second, $\\varnothing\\subseteq A$, so $\\varnothing\\in\\mathcal P(A)$. An element of $\\bigcap\\mathcal P(A)$ would belong to every member of $\\mathcal P(A)$, in particular to $\\varnothing$, which is impossible. Thus the intersection is empty. This intersection is legitimate even for $A=\\varnothing$, because $\\mathcal P(A)$ is always a nonempty family."
+  },
+  {
+    "id": "P09",
+    "kind": "P",
+    "level": 1,
+    "topic": "LN10 | Cartesian product distributivity",
+    "prompt": "Prove $A\\times(B\\cup C)=(A\\times B)\\cup(A\\times C)$ using the Cartesian-product definition and the characteristic property of ordered pairs.",
+    "solution": "Let $p$ be any object. If $p\\in A\\times(B\\cup C)$, the product definition supplies $a\\in A$ and $b\\in B\\cup C$ with $p=(a,b)$. Either $b\\in B$ or $b\\in C$, so $p\\in A\\times B$ or $p\\in A\\times C$. Thus $p$ is in the right side.\n\nConversely, if $p$ belongs to the right side, it belongs to one of the two products. In either case it is an ordered pair $(a,b)$ with $a\\in A$ and $b\\in B\\cup C$, so it belongs to the left side. Extensionality gives equality. The coordinate property ensures the same ordered-pair interpretation throughout; arbitrary non-pairs belong to neither side."
+  },
+  {
+    "id": "P10",
+    "kind": "P",
+    "level": 1,
+    "topic": "LN10 + PS06 | Composing injections",
+    "prompt": "Let $f:A\\to B$ and $g:B\\to C$ be injective. Prove $g\\circ f:A\\to C$ is injective.",
+    "solution": "Let $a,a'\\in A$ and suppose $(g\\circ f)(a)=(g\\circ f)(a')$. By the composition definition, $g(f(a))=g(f(a'))$. The values $f(a),f(a')$ lie in $B$, so injectivity of $g$ gives $f(a)=f(a')$. Injectivity of $f$ then gives $a=a'$. This is precisely the equal-output formulation of injectivity for $g\\circ f$."
+  },
+  {
+    "id": "P11",
+    "kind": "P",
+    "level": 1,
+    "topic": "LN10 + PS06 | Composing surjections",
+    "prompt": "Let $f:A\\to B$ and $g:B\\to C$ be surjective. Prove $g\\circ f:A\\to C$ is surjective.",
+    "solution": "Let $c\\in C$ be arbitrary. Surjectivity of $g$ supplies $b\\in B$ such that $g(b)=c$. Surjectivity of $f$ supplies $a\\in A$ such that $f(a)=b$. Hence\n$$(g\\circ f)(a)=g(f(a))=g(b)=c.$$\nThus every codomain element has a preimage under the composite, proving surjectivity. When $C$ is empty, the same universal condition holds vacuously."
+  },
+  {
+    "id": "P12",
+    "kind": "P",
+    "level": 1,
+    "topic": "LN10 + PS06 | Consequences of a left inverse",
+    "prompt": "Let $f:A\\to B$ and $g:B\\to A$ satisfy $g\\circ f=\\operatorname{id}_A$. Prove $f$ is injective and $g$ is surjective. Do not assume either property in advance.",
+    "solution": "For injectivity, let $a,a'\\in A$ with $f(a)=f(a')$. Applying $g$ and using the assumed identity gives\n$$a=g(f(a))=g(f(a'))=a'.$$\nThus $f$ is injective.\n\nFor surjectivity of $g$, let $a\\in A$. The point $f(a)\\in B$ satisfies $g(f(a))=a$, so $a$ has a preimage. Since every element of $A$ is hit, $g$ is surjective. These arguments apply without any nonemptiness hypothesis, provided the two displayed functions exist."
+  },
+  {
+    "id": "P13",
+    "kind": "P",
+    "level": 2,
+    "topic": "LN08 | Restricted axioms: binary union",
+    "prompt": "Prove that $A\\cup B$ exists for arbitrary sets $A,B$. Allowed: Pairing, the unary Union axiom, Extensionality, and the definitions of roster notation and unions. Do not invoke the binary-union existence theorem.",
+    "solution": "By Pairing there is a set $p=\\{A,B\\}$. The Union axiom gives a set $U=\\bigcup p$. For an arbitrary $x$,\n$$\\begin{aligned}\nx\\in U\n&\\Leftrightarrow\\exists T(T\\in\\{A,B\\}\\land x\\in T)\\\\\n&\\Leftrightarrow x\\in A\\lor x\\in B\\\\\n&\\Leftrightarrow x\\in A\\cup B.\n\\end{aligned}$$\nThe middle equivalence uses that a member of the pair is $A$ or $B$, and conversely either choice supplies a witness. Extensionality gives $U=A\\cup B$. Since $U$ exists by the axioms, so does $A\\cup B$."
+  },
+  {
+    "id": "P14",
+    "kind": "P",
+    "level": 2,
+    "topic": "LN08 | Restricted axioms: intersections and differences",
+    "prompt": "Prove existence of $A\\cap B$ and $A\\setminus B$ using Separation and Extensionality. Do not invoke a theorem already asserting their existence.",
+    "solution": "Apply Separation to the known set $A$ with the property $x\\in B$. It produces a set $I$ satisfying\n$$x\\in I\\Leftrightarrow x\\in A\\land x\\in B.$$\nThe right side is exactly the membership definition of $A\\cap B$, so Extensionality identifies $I$ with that intersection.\n\nApply Separation again to $A$, now with property $x\\notin B$. It gives a set $D$ with $x\\in D\\Leftrightarrow x\\in A\\land x\\notin B$. This is the defining condition for $A\\setminus B$, so Extensionality gives $D=A\\setminus B$. Both desired sets have therefore been constructed from an existing ambient set."
+  },
+  {
+    "id": "P15",
+    "kind": "P",
+    "level": 2,
+    "topic": "LN09 | Regularity and self-membership",
+    "prompt": "Prove that $x\\notin x$ for every set $x$. Use Regularity and Pairing, without assuming this conclusion as a known theorem.",
+    "solution": "Let $x$ be arbitrary. Towards a contradiction, suppose $x\\in x$. Pairing constructs the nonempty singleton $S=\\{x\\}$. By Regularity, some $y\\in S$ satisfies $S\\cap y=\\varnothing$. Singleton membership forces $y=x$, so $S\\cap x=\\varnothing$.\n\nHowever, $x\\in S$ by roster notation and $x\\in x$ by the contradiction hypothesis. Thus $x\\in S\\cap x$, contradicting its emptiness. Therefore $x\\notin x$. Since $x$ was arbitrary, the conclusion holds for every set."
+  },
+  {
+    "id": "P16",
+    "kind": "P",
+    "level": 2,
+    "topic": "LN09 | No three-cycles of membership",
+    "prompt": "Prove that there do not exist sets $a,b,c$ with $a\\in b$, $b\\in c$, and $c\\in a$. Use Regularity. You may assume finite sets exist; do not assume $a,b,c$ are distinct.",
+    "solution": "Suppose, towards a contradiction, that such $a,b,c$ exist. Let $S=\\{a,b,c\\}$, a nonempty set. Regularity supplies $y\\in S$ with $S\\cap y=\\varnothing$. Roster notation gives three exhaustive possibilities. If $y=a$, then $c\\in S\\cap a$. If $y=b$, then $a\\in S\\cap b$. If $y=c$, then $b\\in S\\cap c$. In every case $S\\cap y$ has an element, contradicting its required emptiness. The case analysis remains valid if some of the named sets coincide. Hence no such configuration exists."
+  },
+  {
+    "id": "P17",
+    "kind": "P",
+    "level": 2,
+    "topic": "LN09 + PS04 | Injectivity of successor",
+    "prompt": "Assume no two sets can contain each other: $\\neg(a\\in b\\land b\\in a)$ for all $a,b$. Prove that $s(x)=x\\cup\\{x\\}$ is injective on all sets.",
+    "solution": "Let $x,y$ satisfy $s(x)=s(y)$. Since $x\\in\\{x\\}\\subseteq s(x)$, we obtain $x\\in y\\cup\\{y\\}$, so either $x\\in y$ or $x=y$. Similarly, $y\\in s(y)=s(x)$ gives either $y\\in x$ or $y=x$.\n\nIf $x\\ne y$, both equality alternatives are excluded; therefore $x\\in y$ and $y\\in x$. This contradicts the assumed no-two-cycle theorem. Thus $x=y$. Equal successor values have equal inputs, which is injectivity."
+  },
+  {
+    "id": "P18",
+    "kind": "P",
+    "level": 2,
+    "topic": "LN09 | Uniqueness of the least inductive set",
+    "prompt": "Call $I$ inductive when $\\varnothing\\in I$ and $x\\in I\\Rightarrow s(x)\\in I$. Suppose $N$ and $N'$ are inductive and each is a subset of every inductive set. Prove $N=N'$.",
+    "solution": "Because $N'$ is inductive and $N$ is contained in every inductive set, $N\\subseteq N'$. Because $N$ is inductive and $N'$ has the same leastness property, $N'\\subseteq N$. Antisymmetry of inclusion, proved from Extensionality, gives $N=N'$. The induction-closure clauses ensure the leastness condition can be applied in both directions."
+  },
+  {
+    "id": "P19",
+    "kind": "P",
+    "level": 2,
+    "topic": "LN09 | Deriving induction from Infinity",
+    "prompt": "Suppose $\\mathbb N$ is inductive and is contained in every inductive set, as in the lecture's Infinity axiom. Given a formula $\\varphi$ with $\\varphi(0)$ and $(\\forall n\\in\\mathbb N)(\\varphi(n)\\Rightarrow\\varphi(s(n)))$, prove $(\\forall n\\in\\mathbb N)\\varphi(n)$. Use Separation and leastness; do not assume induction itself.",
+    "solution": "By Separation, the set $S=\\{n\\in\\mathbb N\\mid\\varphi(n)\\}$ exists. Since $0\\in\\mathbb N$ and $\\varphi(0)$, we have $0\\in S$.\n\nLet $n\\in S$. Then $n\\in\\mathbb N$ and $\\varphi(n)$. The assumed implication gives $\\varphi(s(n))$, and inductivity of $\\mathbb N$ gives $s(n)\\in\\mathbb N$. Hence $s(n)\\in S$. Thus $S$ is inductive.\n\nLeastness now gives $\\mathbb N\\subseteq S$. Therefore every $n\\in\\mathbb N$ belongs to $S$ and satisfies $\\varphi(n)$ by its defining property. This establishes induction without using it in the argument."
+  },
+  {
+    "id": "P20",
+    "kind": "P",
+    "level": 2,
+    "topic": "LN09 + PS04 | Transitive natural numbers",
+    "prompt": "A set $X$ is $\\in$-transitive when $y\\in X$ and $z\\in y$ imply $z\\in X$. Prove by weak induction that every set-theoretic natural number is $\\in$-transitive.",
+    "solution": "We induct on $n\\in\\mathbb N$.\n\n**Base.** The condition for $n=0=\\varnothing$ holds vacuously, since no $y$ belongs to $0$.\n\n**Step.** Let $k\\in\\mathbb N$ and assume $k$ is $\\in$-transitive. Let $y\\in s(k)=k\\cup\\{k\\}$ and $z\\in y$. If $y\\in k$, the induction hypothesis gives $z\\in k$, hence $z\\in s(k)$. Otherwise roster and union definitions give $y=k$, so $z\\in y$ directly gives $z\\in k\\subseteq s(k)$. These cases exhaust $y\\in k\\cup\\{k\\}$. Thus $s(k)$ is $\\in$-transitive.\n\nBy weak induction, all $n\\in\\mathbb N$ have the stated property."
+  },
+  {
+    "id": "P21",
+    "kind": "P",
+    "level": 2,
+    "topic": "LN08 + PS04 | Existence of finite sets",
+    "prompt": "Prove by induction that for every $n\\in\\mathbb N$ and every list of $n$ sets $x_1,\\ldots,x_n$, the roster set $\\{x_1,\\ldots,x_n\\}$ exists. Allowed: existence of $\\varnothing$, Pairing, binary-union existence, and Extensionality.",
+    "solution": "Let the induction statement quantify over every list of the indicated length.\n\n**Base.** A list of length $0$ has no entries, so its roster set is $\\varnothing$, which exists by assumption.\n\n**Step.** Assume every $k$-term list has an existing roster set. Given any $(k+1)$-term list, the hypothesis constructs $A=\\{x_1,\\ldots,x_k\\}$. Pairing constructs the singleton $\\{x_{k+1}\\}$, and binary-union existence constructs $A\\cup\\{x_{k+1}\\}$. An arbitrary $z$ belongs to this union iff it equals one of $x_1,\\ldots,x_k$ or equals $x_{k+1}$. This is exactly the roster definition for $\\{x_1,\\ldots,x_{k+1}\\}$, so Extensionality identifies the sets.\n\nWeak induction proves the result. The entries need not be distinct: repeated entries do not change the membership equivalence."
+  },
+  {
+    "id": "P22",
+    "kind": "P",
+    "level": 2,
+    "topic": "LN10 + PS05 | Characteristic property of ordered pairs",
+    "prompt": "For $(a,b)=\\{\\{a\\},\\{a,b\\}\\}$, prove $(a,b)=(c,d)$ if and only if $a=c$ and $b=d$. Do not take the characteristic property of ordered pairs for granted.",
+    "solution": "First observe directly from roster notation that\n$$\\bigcap(a,b)=\\{a\\},\\qquad\\bigcup(a,b)=\\{a,b\\}.$$\nIndeed, belonging to every member of the pair means belonging to both $\\{a\\}$ and $\\{a,b\\}$, which means equality to $a$; belonging to at least one member means equality to $a$ or $b$. These observations remain true when $a=b$.\n\nNow assume $(a,b)=(c,d)$. Equal intersections give $\\{a\\}=\\{c\\}$, whence $a=c$ by singleton membership. Equal unions then give $\\{a,b\\}=\\{a,d\\}$. If $b=a$, the left set is $\\{a\\}$; membership of $d$ in the right set forces $d=a=b$. If $b\\ne a$, membership of $b$ in $\\{a,d\\}$ forces $b=d$. Thus both coordinates agree in every case.\n\nConversely, if $a=c$ and $b=d$, substituting those equalities into the defining expression gives $(a,b)=(c,d)$."
+  },
+  {
+    "id": "P23",
+    "kind": "P",
+    "level": 2,
+    "topic": "LN10 + PS05 | Restricted axioms: product existence",
+    "prompt": "Prove that $A\\times B$ exists. You may use binary-union existence, Power, Separation, Extensionality, and the ordered-pair definition. Exhibit the ambient set to which you apply Separation.",
+    "solution": "Let $U=A\\cup B$, which exists by assumption. Apply Power twice to obtain the ambient set $\\mathcal P(\\mathcal P(U))$. If $a\\in A$ and $b\\in B$, then $\\{a\\}\\subseteq U$ and $\\{a,b\\}\\subseteq U$. Hence both sets are members of $\\mathcal P(U)$, so\n$$(a,b)=\\{\\{a\\},\\{a,b\\}\\}\\subseteq\\mathcal P(U).$$\nThus every such ordered pair belongs to $\\mathcal P(\\mathcal P(U))$.\n\nSeparation now constructs\n$$P=\\{p\\in\\mathcal P(\\mathcal P(U))\\mid\\exists a\\in A\\ \\exists b\\in B\\ (p=(a,b))\\}.$$\nEvery $p\\in P$ satisfies the Cartesian-product membership definition. Conversely, every $p\\in A\\times B$ has the displayed coordinates and lies in the ambient set by the preceding argument, so belongs to $P$. Extensionality gives $P=A\\times B$, establishing its existence."
+  },
+  {
+    "id": "P24",
+    "kind": "P",
+    "level": 2,
+    "topic": "LN10 | Existence of a function collection",
+    "prompt": "Prove that the collection of all functions $A\\to B$, with fixed domain and codomain, is a set. You may assume $A\\times B$ exists, and may use Power and Separation.",
+    "solution": "Power constructs $\\mathcal P(A\\times B)$. Every function graph from $A$ to $B$ is a subset of $A\\times B$, so belongs to this existing ambient set. Apply Separation using the function condition:\n$$\\mathcal F=\\{R\\in\\mathcal P(A\\times B)\\mid(\\forall a\\in A)(\\exists!b\\in B)((a,b)\\in R)\\}.$$\nEach member $R$ is already a subset of the product and supplies exactly one output in $B$ for every input in $A$, so it is a function $A\\to B$. Conversely, every function with these fixed types satisfies the filter and lies in the power set, so is in $\\mathcal F$. Therefore $\\mathcal F$ is precisely the desired collection, and Separation proves it is a set. Fixing both types avoids ambiguity about a graph's declared codomain."
+  },
+  {
+    "id": "P25",
+    "kind": "P",
+    "level": 3,
+    "topic": "LN10 + PS06 | Constructing a left inverse",
+    "prompt": "Let $A,B$ be nonempty sets and $f:A\\to B$ injective. Prove that $f$ has a left inverse $g:B\\to A$. Make the definition on points outside the range explicit.",
+    "solution": "Choose one fixed $a_0\\in A$, possible because $A\\ne\\varnothing$. Define\n$$g(b)=\\begin{cases}a&\\text{if }b=f(a)\\text{ for some }a\\in A,\\\\a_0&\\text{if }b\\notin\\operatorname{ran}(f).\\end{cases}$$\nThe first case specifies exactly one $a$: existence follows from being in the range, and uniqueness follows from injectivity of $f$. The two cases are disjoint and cover $B$, and both values lie in $A$. Thus $g:B\\to A$ is well defined.\n\nFor every $a\\in A$, its image $f(a)$ falls in the first case, so $g(f(a))=a$. Both $g\\circ f$ and $\\operatorname{id}_A$ have domain and codomain $A$ and agree at every input. Hence $g\\circ f=\\operatorname{id}_A$, as required. The nonemptiness of $A$ is used exactly to choose $a_0$."
+  },
+  {
+    "id": "P26",
+    "kind": "P",
+    "level": 3,
+    "topic": "LN10 + PS06 | Constructing a right inverse",
+    "prompt": "Let $A,B$ be nonempty sets and $f:A\\to B$ surjective. Prove that $f$ has a right inverse $h:B\\to A$. You may use the theorem on existence of choice functions; identify the family to which it applies.",
+    "solution": "For each $b\\in B$, let $F_b=\\{a\\in A\\mid f(a)=b\\}$. Every fiber is a set by Separation and is nonempty by surjectivity. The family\n$$\\mathcal F=\\{S\\in\\mathcal P(A)\\mid\\exists b\\in B\\ (S=F_b)\\}$$\nis a set by Power and Separation. It is nonempty because $B$ is nonempty. The choice-function theorem therefore supplies $\\tau:\\mathcal F\\to\\bigcup\\mathcal F$ with $\\tau(S)\\in S$ for every $S\\in\\mathcal F$.\n\nDefine $h:B\\to A$ by $h(b)=\\tau(F_b)$. This lies in $F_b\\subseteq A$, so $f(h(b))=b$. The composite $f\\circ h$ and $\\operatorname{id}_B$ have the same domain and codomain $B$ and agree everywhere. Thus $f\\circ h=\\operatorname{id}_B$. Choosing separately for an arbitrary family is the exact step justified by the permitted choice theorem."
+  },
+  {
+    "id": "P27",
+    "kind": "P",
+    "level": 3,
+    "topic": "LN10 | Left and right inverses coincide",
+    "prompt": "Suppose $f:A\\to B$, $g:B\\to A$, and $h:B\\to A$ satisfy $g\\circ f=\\operatorname{id}_A$ and $f\\circ h=\\operatorname{id}_B$. Prove $g=h$, and deduce uniqueness of a two-sided inverse.",
+    "solution": "All of the following composites have domain $B$ and codomain $A$. Using the identity laws, the two assumed inverse equations, and associativity of composition,\n$$\\begin{aligned}\ng&=g\\circ\\operatorname{id}_B\\\\\n&=g\\circ(f\\circ h)\\\\\n&=(g\\circ f)\\circ h\\\\\n&=\\operatorname{id}_A\\circ h=h.\n\\end{aligned}$$\nSince the functions coincide, this one function satisfies both inverse equations. If $u$ and $v$ were two two-sided inverses of $f$, use $u$ as a left inverse and $v$ as a right inverse in the same argument to obtain $u=v$. Thus a two-sided inverse is unique."
+  },
+  {
+    "id": "P28",
+    "kind": "P",
+    "level": 3,
+    "topic": "LN10 | Inverse of a composite",
+    "prompt": "For bijections $f:A\\to B$ and $g:B\\to C$, prove $(g\\circ f)^{-1}=f^{-1}\\circ g^{-1}$. Explicitly verify both inverse equations and the function types.",
+    "solution": "The proposed inverse $t=f^{-1}\\circ g^{-1}$ has type $C\\to A$, opposite to $g\\circ f:A\\to C$. Associativity and the inverse equations for $f,g$ give\n$$\\begin{aligned}\nt\\circ(g\\circ f)\n&=f^{-1}\\circ(g^{-1}\\circ g)\\circ f\\\\\n&=f^{-1}\\circ\\operatorname{id}_B\\circ f=\\operatorname{id}_A,\n\\end{aligned}$$\nand\n$$\\begin{aligned}\n(g\\circ f)\\circ t\n&=g\\circ(f\\circ f^{-1})\\circ g^{-1}\\\\\n&=g\\circ\\operatorname{id}_B\\circ g^{-1}=\\operatorname{id}_C.\n\\end{aligned}$$\nThese are equalities of typed functions: each first composite is $A\\to A$ and each second composite is $C\\to C$. Thus $t$ is a two-sided inverse of $g\\circ f$. By uniqueness of a two-sided inverse, $t=(g\\circ f)^{-1}$."
+  },
+  {
+    "id": "P29",
+    "kind": "P",
+    "level": 3,
+    "topic": "LN10 | Recovering injectivity of an outer map",
+    "prompt": "Let $f:A\\to B$ be surjective. If $g\\circ f:A\\to C$ is injective, prove $g:B\\to C$ is injective.",
+    "solution": "Let $b,b'\\in B$ and suppose $g(b)=g(b')$. Since $f$ is surjective, choose $a,a'\\in A$ with $f(a)=b$ and $f(a')=b'$. Then\n$$(g\\circ f)(a)=g(b)=g(b')=(g\\circ f)(a').$$\nInjectivity of the composite gives $a=a'$. Applying $f$ yields $b=f(a)=f(a')=b'$. This proves injectivity of $g$. Surjectivity of $f$ ensures that the argument tests every input of $g$, including those that might otherwise be outside $f(A)$."
+  },
+  {
+    "id": "P30",
+    "kind": "P",
+    "level": 3,
+    "topic": "LN10 | Recovering surjectivity of an inner map",
+    "prompt": "Let $g:B\\to C$ be injective. If $g\\circ f:A\\to C$ is surjective, prove $f:A\\to B$ is surjective.",
+    "solution": "Let $b\\in B$. Its image $g(b)$ is in $C$. By surjectivity of $g\\circ f$, there is $a\\in A$ such that $g(f(a))=g(b)$. Since $f(a)$ and $b$ both lie in $B$ and $g$ is injective, $f(a)=b$. Thus the arbitrary point $b$ has a preimage under $f$, which is surjectivity."
+  },
+  {
+    "id": "P31",
+    "kind": "P",
+    "level": 3,
+    "topic": "LN10 | Cancellation characterizes injections",
+    "prompt": "Prove that $f:A\\to B$ is injective if and only if the following property holds: for every set $T$ and functions $u,v:T\\to A$, the equation $f\\circ u=f\\circ v$ implies $u=v$.",
+    "solution": "Suppose $f$ is injective and $f\\circ u=f\\circ v$. For every $t\\in T$, equality of the composites gives $f(u(t))=f(v(t))$, so injectivity gives $u(t)=v(t)$. Since $u,v$ both have domain $T$ and codomain $A$, pointwise agreement proves $u=v$.\n\nConversely, assume the cancellation property. Let $a,a'\\in A$ with $f(a)=f(a')$. On a singleton $T=\\{t\\}$ define $u(t)=a$ and $v(t)=a'$. Their composites with $f$ have equal values and the same domain and codomain, so $f\\circ u=f\\circ v$. Cancellation gives $u=v$ and hence $a=a'$. This is injectivity. If $A$ is empty, injectivity holds vacuously, and the forward argument still establishes cancellation."
+  },
+  {
+    "id": "P32",
+    "kind": "P",
+    "level": 3,
+    "topic": "LN10 | Cancellation characterizes surjections",
+    "prompt": "Prove that $f:A\\to B$ is surjective if and only if the following property holds: for every set $T$ and functions $u,v:B\\to T$, the equation $u\\circ f=v\\circ f$ implies $u=v$.",
+    "solution": "Suppose $f$ is surjective and $u\\circ f=v\\circ f$. Given $b\\in B$, choose $a\\in A$ with $f(a)=b$. Then\n$$u(b)=u(f(a))=v(f(a))=v(b).$$\nThus $u$ and $v$ agree everywhere and have the same types, so they are equal.\n\nFor the converse, argue by contrapositive. Suppose $f$ is not surjective, and choose $b_0\\in B\\setminus\\operatorname{ran}(f)$. Let $T=\\{0,1\\}$, let $u$ be constantly $0$, and define $v(b)=1$ when $b=b_0$ and $v(b)=0$ otherwise. These are different functions because they disagree at $b_0$. Nevertheless, $f(a)\\ne b_0$ for every $a\\in A$, so $u(f(a))=v(f(a))=0$ for every input. Hence $u\\circ f=v\\circ f$, contradicting cancellation. The cancellation property therefore implies surjectivity."
+  },
+  {
+    "id": "P33",
+    "kind": "P",
+    "level": 3,
+    "topic": "LN10 | A copy inside the codomain",
+    "prompt": "Prove that $|A|\\le|B|$ implies there is a subset $C\\subseteq B$ with $|A|=|C|$. Construct $C$ and the bijection.",
+    "solution": "The cardinal inequality supplies an injection $f:A\\to B$. By Separation on $B$, the range\n$$C=\\{b\\in B\\mid\\exists a\\in A\\ (f(a)=b)\\}$$\nexists and is a subset of $B$. Define $\\bar f:A\\to C$ by the same rule $\\bar f(a)=f(a)$. Each value is in $C$, so this new declared codomain is valid. Equal outputs of $\\bar f$ are equal outputs of $f$, and therefore have equal inputs; hence $\\bar f$ is injective. Each $c\\in C$ has a preimage by the defining condition of $C$, so $\\bar f$ is surjective. It is a bijection, and the definition of equal cardinality gives $|A|=|C|$."
+  },
+  {
+    "id": "P34",
+    "kind": "P",
+    "level": 3,
+    "topic": "LN10 | Transitivity of cardinal comparison",
+    "prompt": "Using the definition in terms of injections, prove that $|A|\\le|B|$ and $|B|\\le|C|$ imply $|A|\\le|C|$. Do not use numerical subtraction of cardinalities.",
+    "solution": "The assumptions provide injections $f:A\\to B$ and $g:B\\to C$. These functions are compatible, so $g\\circ f:A\\to C$ exists. To check injectivity, if $g(f(a))=g(f(a'))$, injectivity of $g$ gives $f(a)=f(a')$, and injectivity of $f$ gives $a=a'$. Thus an injection $A\\to C$ exists, which is exactly the definition of $|A|\\le|C|$. No finite-set hypothesis is needed."
+  },
+  {
+    "id": "P35",
+    "kind": "P",
+    "level": 3,
+    "topic": "LN11 | Infinitude of the naturals",
+    "prompt": "Prove $\\mathbb N$ is infinite. You may use the characterization that every finite set is bijective with some $n=\\{0,\\ldots,n-1\\}$ and elementary facts about finite sums of natural numbers. Do not cite infinitude of $\\mathbb N$ itself.",
+    "solution": "Suppose, towards a contradiction, that $\\mathbb N$ is finite. Then there is a bijection $f:n\\to\\mathbb N$ for some $n\\in\\mathbb N$. If $n=0$, its empty domain cannot map onto the nonempty set $\\mathbb N$, already a contradiction. Thus $n\\ge1$.\n\nForm the natural number $S=\\sum_{i=0}^{n-1}f(i)$. Since every summand is nonnegative, $f(i)\\le S$ for every $i\\in n$. But $S+1\\in\\mathbb N$, so surjectivity supplies $k\\in n$ with $f(k)=S+1$. This contradicts $f(k)\\le S$, since $S<S+1$.\n\nTherefore no such finite representation exists, and $\\mathbb N$ is infinite."
+  },
+  {
+    "id": "P36",
+    "kind": "P",
+    "level": 3,
+    "topic": "LN11 + PS07 | Cofinite sets and infinitude",
+    "prompt": "Prove (a) every cofinite subset of $\\mathbb N$ is infinite; and (b) there are infinitely many cofinite subsets of $\\mathbb N$. You may use infinitude of $\\mathbb N$ and finiteness of unions of two finite sets.",
+    "solution": "**(a)** Let $Y\\subseteq\\mathbb N$ be cofinite, so $\\mathbb N\\setminus Y$ is finite. If $Y$ were finite as well, then $\\mathbb N=Y\\cup(\\mathbb N\\setminus Y)$ would be a union of two finite sets, hence finite. This contradicts infinitude of $\\mathbb N$. Therefore $Y$ is infinite.\n\n**(b)** Let $\\mathcal C=\\{Y\\in\\mathcal P(\\mathbb N)\\mid\\mathbb N\\setminus Y\\text{ is finite}\\}$, which is a set by Separation. Define $F:\\mathbb N\\to\\mathcal C$ by $F(n)=\\mathbb N\\setminus\\{n\\}$. Each value is cofinite because its complement is the finite singleton $\\{n\\}$. If $n\\ne m$, then $n\\notin F(n)$ but $n\\in F(m)$, so $F(n)\\ne F(m)$. Thus $F$ is injective. If $\\mathcal C$ were finite, composing this injection with an injection from $\\mathcal C$ into a finite initial segment would make $\\mathbb N$ finite by definition. This is impossible, so $\\mathcal C$ is infinite."
+  },
+  {
+    "id": "P37",
+    "kind": "P",
+    "level": 4,
+    "topic": "LN11 | Generalized pigeonhole principle",
+    "prompt": "Let $A,B$ be finite sets with $B\\ne\\varnothing$ and $f:A\\to B$. Prove that some $b\\in B$ has at least $\\lceil\\#A/\\#B\\rceil$ preimages. You may use the sum rule for a finite disjoint partition, but not the generalized pigeonhole principle itself.",
+    "solution": "Let $m=\\#A$, $n=\\#B>0$, and $t=\\lceil m/n\\rceil$. For each $b\\in B$, let $F_b=\\{a\\in A\\mid f(a)=b\\}$. These fibers are pairwise disjoint and their union is $A$, because a function supplies exactly one output per input. Thus\n$$m=\\sum_{b\\in B}\\#F_b.$$\nSuppose no fiber has at least $t$ members. Since fiber sizes are integers, every $\\#F_b\\le t-1$. Summing gives $m\\le n(t-1)$. However, $t-1<m/n$ by the definition of ceiling; multiplying by positive $n$ gives $n(t-1)<m$. The two inequalities contradict one another. Therefore some fiber has size at least $t$. This reasoning also covers $m=0$: the conclusion then asks only for a fiber of size at least zero, and $B$ has an element."
+  },
+  {
+    "id": "P38",
+    "kind": "P",
+    "level": 4,
+    "topic": "LN11 | Finite self-maps",
+    "prompt": "For a finite set $A$ and $f:A\\to A$, prove that injectivity and surjectivity are equivalent. You may use the finite pigeonhole principle: there is no injection from a larger finite set into a smaller one, and no surjection from a smaller finite set onto a larger one.",
+    "solution": "If $A=\\varnothing$, its only self-map is both injective and surjective, so suppose $\\#A=n\\ge1$.\n\nSuppose $f$ is injective but not onto. Choose $b\\in A\\setminus\\operatorname{ran}(f)$. The same value rule gives an injection $A\\to A\\setminus\\{b\\}$, from a set of size $n$ into one of size $n-1$, contradicting the allowed pigeonhole principle. Thus injectivity implies surjectivity.\n\nConversely, suppose $f$ is surjective but not injective. Choose distinct $a,a'\\in A$ with $f(a)=f(a')$. Restrict $f$ to $A\\setminus\\{a\\}$. It remains surjective: if a desired output was hit by $a$, it is still hit by $a'$, and all other preimages remain available. This is a surjection from a set of size $n-1$ onto a set of size $n$, again impossible. Thus surjectivity implies injectivity."
+  },
+  {
+    "id": "P39",
+    "kind": "P",
+    "level": 4,
+    "topic": "LN11 | Inclusion-exclusion from a partition",
+    "prompt": "For finite sets $A,B$, prove $\\#(A\\cup B)=\\#A+\\#B-\\#(A\\cap B)$. Use a disjoint partition and the sum rule, rather than citing inclusion-exclusion.",
+    "solution": "The sets $A\\setminus B$, $A\\cap B$, and $B\\setminus A$ are pairwise disjoint, and their union is $A\\cup B$, by the definitions of difference, intersection, and union. Set their sizes to $r,s,t$, respectively. The disjoint sum rule yields\n$$\\#(A\\cup B)=r+s+t.$$\nAlso $A=(A\\setminus B)\\cup(A\\cap B)$ and $B=(A\\cap B)\\cup(B\\setminus A)$ are disjoint decompositions. Hence $\\#A=r+s$, $\\#B=s+t$, and $\\#(A\\cap B)=s$. Substitution gives\n$$\\#A+\\#B-\\#(A\\cap B)=(r+s)+(s+t)-s=r+s+t=\\#(A\\cup B).$$"
+  },
+  {
+    "id": "P40",
+    "kind": "P",
+    "level": 4,
+    "topic": "LN11 | Power-set size by induction",
+    "prompt": "Prove by induction that a set with $n$ elements has exactly $2^n$ subsets. Do not cite the formula for the number of functions or power sets.",
+    "solution": "**Base.** A set of size zero is empty. Its only subset is $\\varnothing$, so it has $1=2^0$ subsets.\n\n**Step.** Assume every $n$-element set has $2^n$ subsets. Let $X$ have $n+1$ elements, choose $a\\in X$, and put $Y=X\\setminus\\{a\\}$, which has $n$ elements. Partition the subsets of $X$ according to whether they contain $a$.\n\nThe subsets omitting $a$ are exactly the subsets of $Y$, so there are $2^n$. The subsets containing $a$ correspond bijectively to subsets $S\\subseteq Y$ by $S\\mapsto S\\cup\\{a\\}$, with inverse $T\\mapsto T\\setminus\\{a\\}$. There are therefore another $2^n$. The two classes are disjoint and exhaust the subsets, giving $2^n+2^n=2^{n+1}$ subsets.\n\nWeak induction establishes the formula for every $n\\in\\mathbb N$."
+  },
+  {
+    "id": "P41",
+    "kind": "P",
+    "level": 4,
+    "topic": "LN11 | Pascal recurrence",
+    "prompt": "For $n\\ge0$ and $1\\le k\\le n+1$, give a combinatorial proof of\n$$\\binom{n+1}{k}=\\binom nk+\\binom n{k-1}.$$\nUse the convention that a binomial coefficient is zero when its lower index exceeds its upper index.",
+    "solution": "Let $X$ be an $(n+1)$-element set and fix $a\\in X$. Partition its $k$-element subsets into those omitting $a$ and those containing $a$.\n\nA subset in the first class is simply a $k$-element subset of the $n$-element set $X\\setminus\\{a\\}$, so that class has $\\binom nk$ members. Removing $a$ gives a bijection from the second class to the $(k-1)$-element subsets of $X\\setminus\\{a\\}$, so it has $\\binom n{k-1}$ members. The two classes are disjoint and exhaust all $k$-element subsets, whose count is $\\binom{n+1}{k}$. The sum rule proves the recurrence, including the endpoint $k=n+1$."
+  },
+  {
+    "id": "P42",
+    "kind": "P",
+    "level": 4,
+    "topic": "LN11 | Complement symmetry",
+    "prompt": "Give a bijective proof that $\\binom nk=\\binom n{n-k}$ for $0\\le k\\le n$.",
+    "solution": "Fix an $n$-element set $X$. For each $k$-element subset $S$, define $c(S)=X\\setminus S$. This has $n-k$ elements by the finite difference formula. Taking the complement again gives $c(c(S))=S$.\n\nThus complementation has itself as inverse, interpreted between the collection of $k$-element subsets and the collection of $(n-k)$-element subsets. It is a bijection between these collections. Their cardinalities are respectively $\\binom nk$ and $\\binom n{n-k}$, so these numbers agree."
+  },
+  {
+    "id": "P43",
+    "kind": "P",
+    "level": 4,
+    "topic": "LN11 | Summing binomial coefficients",
+    "prompt": "Prove $\\sum_{k=0}^{n}\\binom nk=2^n$ by counting subsets. Do not substitute into the binomial theorem.",
+    "solution": "Let $X$ have $n$ elements, and for each $0\\le k\\le n$ let $\\mathcal S_k=\\{S\\subseteq X\\mid\\#S=k\\}$. Every subset has exactly one possible size in this range, so these families are pairwise disjoint and partition $\\mathcal P(X)$. The definition of binomial coefficients gives $\\#\\mathcal S_k=\\binom nk$. Therefore the sum rule gives\n$$\\sum_{k=0}^{n}\\binom nk=\\sum_{k=0}^{n}\\#\\mathcal S_k=\\#\\mathcal P(X)=2^n,$$\nwhere the final equality is the power-set size theorem, which may be established independently by P40."
+  },
+  {
+    "id": "P44",
+    "kind": "P",
+    "level": 4,
+    "topic": "LN11 | A weighted binomial identity",
+    "prompt": "For $n\\ge1$, prove\n$$\\sum_{k=0}^{n}k\\binom nk=n2^{n-1}$$\nby counting pairs $(x,S)$ where $S\\subseteq X$, $x\\in S$, and $\\#X=n$.",
+    "solution": "Let $\\mathcal D=\\{(x,S)\\mid S\\subseteq X\\land x\\in S\\}$. First count by the size $k$ of $S$. There are $\\binom nk$ choices of $S$ with that size and $k$ choices of $x$ inside it, giving\n$$\\#\\mathcal D=\\sum_{k=0}^{n}k\\binom nk.$$\nAlternatively, choose $x$ first in $n$ ways. A subset containing this fixed $x$ is determined by an arbitrary subset of the remaining $n-1$ elements. There are $2^{n-1}$ such choices. Hence $\\#\\mathcal D=n2^{n-1}$. Both calculations count the same finite set, so the stated identity follows. The assumption $n\\ge1$ makes the second exponent a nonnegative integer."
+  },
+  {
+    "id": "P45",
+    "kind": "P",
+    "level": 4,
+    "topic": "LN11 | Subsets as characteristic functions",
+    "prompt": "For any set $X$, prove there is a bijection between $\\mathcal P(X)$ and the set of functions $X\\to\\{0,1\\}$. Give the map and establish both injectivity and surjectivity.",
+    "solution": "Let $\\mathcal F$ be the set of functions $X\\to\\{0,1\\}$. For $S\\subseteq X$, define its characteristic function by\n$$\\chi_S(x)=\\begin{cases}1&x\\in S,\\\\0&x\\notin S.\\end{cases}$$\nThis assigns exactly one codomain value to every $x\\in X$, so define $\\Phi:\\mathcal P(X)\\to\\mathcal F$ by $\\Phi(S)=\\chi_S$.\n\nIf $\\Phi(S)=\\Phi(T)$, then for every $x\\in X$, $x\\in S$ iff $\\chi_S(x)=1$ iff $\\chi_T(x)=1$ iff $x\\in T$. As both subsets lie inside $X$, this proves $S=T$ by Extensionality, so $\\Phi$ is injective.\n\nGiven $f\\in\\mathcal F$, Separation constructs $S=\\{x\\in X\\mid f(x)=1\\}$. If $x\\in S$, then $f(x)=1=\\chi_S(x)$. If $x\\notin S$, then $f(x)\\ne1$ and its codomain is $\\{0,1\\}$, so $f(x)=0=\\chi_S(x)$. Thus $f=\\chi_S$ as typed functions, proving surjectivity. Hence $\\Phi$ is a bijection."
+  },
+  {
+    "id": "P46",
+    "kind": "P",
+    "level": 4,
+    "topic": "LN11 | Deriving the combination formula",
+    "prompt": "Prove $\\binom nk=n!/[k!(n-k)!]$ for $0\\le k\\le n$ by counting permutations according to the set of their first $k$ entries. You may use the count $n!$ for permutations.",
+    "solution": "Fix an $n$-element set $X$. A permutation can be written as an ordered list of all elements of $X$, each appearing exactly once. Partition these lists according to the $k$-element set $S$ appearing in their first $k$ positions.\n\nThere are $\\binom nk$ choices for $S$. For a fixed choice, the first $k$ entries can be ordered in $k!$ ways, and the remaining $n-k$ entries can independently be ordered in $(n-k)!$ ways. These choices determine a unique permutation and recover uniquely from it. Therefore\n$$n!=\\binom nk\\,k!(n-k)!.$$\nThe two factorials are positive, including when one is $0!=1$, so division gives the desired formula."
+  },
+  {
+    "id": "P47",
+    "kind": "P",
+    "level": 4,
+    "topic": "LN08 + LN11 | Cofinite closure",
+    "prompt": "Let $Y,Z$ be cofinite subsets of an arbitrary set $X$. Prove that both $Y\\cap Z$ and $Y\\cup Z$ are cofinite in $X$. You may use finiteness of a finite union and of a subset of a finite set.",
+    "solution": "Cofiniteness means that $X\\setminus Y$ and $X\\setminus Z$ are finite. By the membership definitions and De Morgan's laws,\n$$X\\setminus(Y\\cap Z)=(X\\setminus Y)\\cup(X\\setminus Z).$$\nThe right side is a union of two finite sets, so it is finite. Thus $Y\\cap Z$ is cofinite.\n\nSimilarly,\n$$X\\setminus(Y\\cup Z)=(X\\setminus Y)\\cap(X\\setminus Z)\\subseteq X\\setminus Y.$$\nIt is a subset of a finite set and therefore finite. Hence $Y\\cup Z$ is cofinite as well. Each resulting set is a subset of $X$, as required by the cofinite definition."
+  },
+  {
+    "id": "P48",
+    "kind": "P",
+    "level": 4,
+    "topic": "LN11 + PS07 | A general triple pigeonhole argument",
+    "prompt": "Let $X$ be partitioned into $m\\ge1$ disjoint three-element blocks. Prove that every subset $Y\\subseteq X$ with $\\#Y\\ge2m+1$ contains an entire block. Show that the bound $2m+1$ cannot be lowered in this general statement.",
+    "solution": "Write the blocks as $T_1,\\ldots,T_m$. Since they partition $X$, the intersections $Y\\cap T_i$ are disjoint and their union is $Y$. Suppose no block is entirely contained in $Y$. Each block has three elements, so $\\#(Y\\cap T_i)\\le2$ for every $i$. The disjoint sum rule then gives\n$$\\#Y=\\sum_{i=1}^{m}\\#(Y\\cap T_i)\\le\\sum_{i=1}^{m}2=2m,$$\ncontradicting $\\#Y\\ge2m+1$. Thus a full block is present.\n\nFor sharpness, choose exactly two elements from each of the finitely many blocks and let $Y$ be their union. The blocks are disjoint, so $\\#Y=2m$, yet no block is fully contained in $Y$. Hence $2m$ does not suffice in general."
+  },
+  {
+    "id": "P49",
+    "kind": "P",
+    "level": 5,
+    "topic": "PS07 | Reversing walks and paths",
+    "prompt": "Let $f:P_k\\to G$ be a walk from $v$ to $w$. Define $r(i)=f(k-i)$ for $0\\le i\\le k$. Prove that $r$ is a walk from $w$ to $v$. Prove also that $r$ is a path whenever $f$ is a path.",
+    "solution": "For $0\\le i<k$, the pair of original indices $k-i-1,k-i$ is consecutive in $P_k$. Since $f$ is a graph homomorphism,\n$$\\{r(i),r(i+1)\\}=\\{f(k-i),f(k-i-1)\\}\\in E(G).$$\nThus $r$ preserves every edge of $P_k$ and is a walk. Its endpoints are $r(0)=f(k)=w$ and $r(k)=f(0)=v$.\n\nIf $f$ is a path and $r(i)=r(j)$, injectivity of $f$ gives $k-i=k-j$, hence $i=j$. Thus $r$ is injective and therefore a graph monomorphism, which is the definition of a path. When $k=0$, the edge condition is vacuous and the same endpoint and injectivity arguments remain valid."
+  },
+  {
+    "id": "P50",
+    "kind": "P",
+    "level": 5,
+    "topic": "PS07 | Composing graph maps",
+    "prompt": "Prove that the composite of graph homomorphisms $f:G\\to H$ and $h:H\\to K$ is a graph homomorphism. Deduce that applying $h$ to a walk in $H$ gives a walk in $K$, and that applying an injective $h$ to a path gives a path.",
+    "solution": "The composite vertex function has type $V(G)\\to V(K)$. If $\\{u,v\\}\\in E(G)$, preservation by $f$ gives $\\{f(u),f(v)\\}\\in E(H)$. Preservation by $h$ then gives\n$$\\{h(f(u)),h(f(v))\\}\\in E(K).$$\nThis is precisely the homomorphism condition for $h\\circ f$.\n\nA walk $w:P_k\\to H$ is a homomorphism, so the first result applied to $h\\circ w$ makes it a walk in $K$. If $w$ is a path and $h$ is injective, equality $h(w(i))=h(w(j))$ first gives $w(i)=w(j)$ and then $i=j$. Thus $h\\circ w$ is also injective, making it a path. Its endpoints are the $h$-images of the original endpoints."
+  },
+  {
+    "id": "P51",
+    "kind": "P",
+    "level": 5,
+    "topic": "PS07 | Adjacent vertices cannot collapse",
+    "prompt": "Let $f:G\\to H$ be a homomorphism between simple loopless graphs. Prove adjacent vertices of $G$ have different images. Deduce that if every two distinct vertices of $G$ are adjacent, then $f$ is injective.",
+    "solution": "Let $u,v$ be adjacent in $G$. The homomorphism condition gives $\\{f(u),f(v)\\}\\in E(H)$. Every edge of $H$ is a two-element set. If $f(u)=f(v)$, its image set would be a singleton, contradicting that requirement. Hence adjacent vertices have different images.\n\nNow suppose every two distinct vertices of $G$ are adjacent. Given $u\\ne v$, the first conclusion gives $f(u)\\ne f(v)$. This is the distinct-input formulation of injectivity. It also shows why a homomorphism from a complete graph into a smaller complete graph is impossible."
+  },
+  {
+    "id": "P52",
+    "kind": "P",
+    "level": 5,
+    "topic": "PS07 | Cycle parity",
+    "prompt": "For $n\\ge3$, prove that a homomorphism $C_n\\to K_2$ exists if and only if $n$ is even. Here $K_2$ has vertices $0,1$ and the single edge $\\{0,1\\}$.",
+    "solution": "Suppose $f:C_n\\to K_2$ is a homomorphism. The images of adjacent vertices must differ, so once $f(0)$ is fixed, induction along the edges $\\{i,i+1\\}$ forces $f(i)=f(0)$ at even $i$ and the other target vertex at odd $i$. If $n$ were odd, then $n-1$ would be even, giving $f(n-1)=f(0)$. The closing edge $\\{n-1,0\\}$ would collapse to a singleton, contradicting the homomorphism condition. Hence $n$ is even.\n\nConversely, if $n$ is even, define $f(i)=0$ for even $i$ and $f(i)=1$ for odd $i$. Every edge $\\{i,i+1\\}$ has one even and one odd endpoint. The closing edge also does, because $n-1$ is odd and $0$ is even. Every edge therefore maps to $\\{0,1\\}$, so this is a homomorphism."
+  },
+  {
+    "id": "P53",
+    "kind": "P",
+    "level": 5,
+    "topic": "PS07 | Strong induction: every walk contains a path",
+    "prompt": "Prove that for every graph $G$ and vertices $v,w\\in V(G)$, existence of a walk from $v$ to $w$ implies existence of a path from $v$ to $w$. Use strong induction on the walk length. If you delete a repeated segment, define the new vertex map and justify its edge condition and endpoints.",
+    "solution": "We prove by strong induction on $k$ that every length-$k$ walk, in every graph and with any endpoints, can be replaced by a path with the same endpoints.\n\n**Base $k=0$.** The vertex set of $P_0$ is a singleton. Every function on a singleton is injective, so every length-zero walk is already a path.\n\n**Step.** Let $k>0$ and assume the statement for every length less than $k$. Let $f:P_k\\to G$ be a walk from $v$ to $w$. If $f$ is injective, it is a path. Otherwise choose indices $0\\le i<j\\le k$ with $f(i)=f(j)$. Put\n$$\\ell=k-(j-i)=k-j+i.$$\nSince $j>i$ and $j\\le k$, we have $0\\le i\\le\\ell<k$. Define\n$$q:\\{0,\\ldots,\\ell\\}\\to\\{0,\\ldots,k\\},\\qquad\nq(t)=\\begin{cases}t&t\\le i,\\\\t+j-i&t>i,\\end{cases}$$\nand set $p(t)=f(q(t))$. The bounds on $\\ell$ show $q$ takes values in the old index set.\n\nWe check that $p$ is a walk. For an edge $\\{t,t+1\\}$ of $P_\\ell$, there are three cases. If $t<i$, its images are $f(t),f(t+1)$, an old walk edge. If $t=i<\\ell$, its images are $f(i),f(j+1)$; these form an edge because $f(i)=f(j)$ and $\\{f(j),f(j+1)\\}$ is an old walk edge. If $t>i$, the old indices $q(t)$ and $q(t+1)$ are consecutive, so their images again form an edge. These cases exhaust all $t<\\ell$.\n\nFor endpoints, $p(0)=f(0)=v$. If $\\ell>i$, then $q(\\ell)=k$, so $p(\\ell)=f(k)=w$. If $\\ell=i$, then $j=k$, and $p(\\ell)=f(i)=f(j)=f(k)=w$. Thus $p$ is a length-$\\ell$ walk with the desired endpoints, including when the deleted segment reaches the old endpoint.\n\nSince $\\ell<k$, the strong induction hypothesis supplies a path from $v$ to $w$. This completes the step and proves the statement for all walk lengths. Notice that $q$ itself need not be a graph homomorphism; the edge check is for $p=f\\circ q$."
+  },
+  {
+    "id": "P54",
+    "kind": "P",
+    "level": 5,
+    "topic": "PS07 + LN11 | A path-length bound",
+    "prompt": "Let $G$ have $n\\ge1$ vertices. Prove that if a walk from $v$ to $w$ exists, then a path from $v$ to $w$ of length at most $n-1$ exists. Also prove a walk of minimum possible length between these endpoints is already a path. You may use P53 and its repeated-segment deletion construction.",
+    "solution": "By P53, a path $p:P_\\ell\\hookrightarrow G$ exists. It is an injective map from $\\ell+1$ vertices into the $n$ vertices of $G$. The finite pigeonhole principle gives $\\ell+1\\le n$, so $\\ell\\le n-1$.\n\nNow take a walk of minimum length between $v$ and $w$; such a minimum exists because the set of available lengths is a nonempty subset of $\\mathbb N$. If its vertex map repeated a value at indices $i<j$, the deletion construction verified in P53 would remove $j-i>0$ edges and give a strictly shorter walk with the same endpoints. This contradicts minimality. The minimum-length walk is therefore injective, hence a path. When $v=w$, a length-zero walk exists and the corresponding singleton path satisfies the same bound."
+  },
+  {
+    "id": "P55",
+    "kind": "P",
+    "level": 5,
+    "topic": "PS07 + LN11 | Edge injection induced by a monomorphism",
+    "prompt": "Suppose $h:G\\hookrightarrow H$ is an injective graph homomorphism. Prove that $\\psi:E(G)\\to E(H)$ defined by $\\psi(\\{u,v\\})=\\{h(u),h(v)\\}$ is well defined and injective. Deduce bounds on the numbers of vertices and edges.",
+    "solution": "Because $h$ is a homomorphism, the image of every edge of $G$ is an edge of $H$. Changing the order used to name $u,v$ does not change the unordered image set, so $\\psi$ is well defined.\n\nSuppose $\\psi(e)=\\psi(e')$ for $e,e'\\in E(G)$. Let $u\\in e$. Then $h(u)\\in\\psi(e')$, so some $u'\\in e'$ satisfies $h(u)=h(u')$. Injectivity of $h$ gives $u=u'$, proving $e\\subseteq e'$. Interchanging $e,e'$ gives the reverse inclusion, hence $e=e'$ by Extensionality. Thus $\\psi$ is injective.\n\nThe vertex injection $h$ and edge injection $\\psi$, together with the finite pigeonhole principle, imply\n$$\\#V(G)\\le\\#V(H),\\qquad\\#E(G)\\le\\#E(H).$$\nBoth graphs are finite under the handout definition, so these are inequalities of natural numbers."
+  },
+  {
+    "id": "P56",
+    "kind": "P",
+    "level": 5,
+    "topic": "PS07 + LN11 | Counting all labeled graphs",
+    "prompt": "Fix a vertex set $V$ with $\\#V=n$. Prove that the maximum number of edges of a simple graph on $V$ is $\\binom n2$, and that the number of distinct such graphs is $2^{\\binom n2}$. Graphs are counted on the fixed vertex set, rather than up to relabeling.",
+    "solution": "Let $\\mathcal E=\\{S\\subseteq V\\mid\\#S=2\\}$. By the definition of binomial coefficients, $\\#\\mathcal E=\\binom n2$. The graph definition requires its edge set to be a subset of $\\mathcal E$, so no graph can have more than $\\binom n2$ edges. The bound is achieved by the graph with edge set $\\mathcal E$, which includes every possible edge.\n\nFor the count, assigning a graph on this fixed vertex set is exactly the same as choosing its edge subset $E\\subseteq\\mathcal E$. Every such choice gives a valid simple graph, and different choices give different graphs. Thus the collection of graphs is in bijection with $\\mathcal P(\\mathcal E)$ and has $2^{\\#\\mathcal E}=2^{\\binom n2}$ members. This also covers $n=0,1$, when there is one graph and it has no edges."
+  },
+  {
+    "id": "P57",
+    "kind": "P",
+    "level": 5,
+    "topic": "PS07 + LN11 | Repeated degrees",
+    "prompt": "For a vertex $v$ in a simple graph $G$, define $\\deg(v)$ to be the number of vertices adjacent to $v$. Prove that a graph with $n\\ge2$ vertices has two distinct vertices of the same degree.",
+    "solution": "Every degree is an integer between $0$ and $n-1$, because there are no loops. A degree-$0$ vertex and a degree-$(n-1)$ vertex cannot coexist: the latter would have to be adjacent to every other vertex, including the isolated one, a contradiction.\n\nIf there is no degree-$(n-1)$ vertex, all $n$ degrees lie in the $n-1$ possible values $0,1,\\ldots,n-2$. If there is such a vertex, then no degree is $0$, and all degrees lie in the $n-1$ values $1,2,\\ldots,n-1$. In either case the degree function maps $n$ vertices into only $n-1$ possible values. The pigeonhole principle gives distinct vertices with the same degree."
+  },
+  {
+    "id": "P58",
+    "kind": "P",
+    "level": 5,
+    "topic": "LN08 + LN10 | Stretch: a diagonal argument",
+    "prompt": "Using only power sets, Separation, and the definitions of injection and surjection, prove $|A|<|\\mathcal P(A)|$ for every set $A$. This is an advanced synthesis problem, rather than a theorem stated in the uploaded notes. Do not cite Cantor's theorem.",
+    "solution": "Define $i:A\\to\\mathcal P(A)$ by $i(a)=\\{a\\}$. Since $a\\in A$, the singleton is a subset of $A$, so the map is well typed. If $\\{a\\}=\\{a'\\}$, singleton membership gives $a=a'$. Thus $i$ is injective and $|A|\\le|\\mathcal P(A)|$.\n\nSuppose, towards a contradiction, that a surjection $s:A\\to\\mathcal P(A)$ exists. Separation constructs\n$$D=\\{a\\in A\\mid a\\notin s(a)\\}.$$\nAs $D\\subseteq A$, we have $D\\in\\mathcal P(A)$. Surjectivity supplies $d\\in A$ with $s(d)=D$. By the defining condition of $D$,\n$$d\\in D\\quad\\Leftrightarrow\\quad d\\notin s(d)\\quad\\Leftrightarrow\\quad d\\notin D,$$\nwhich is impossible in classical logic. Therefore no such surjection exists, and in particular no bijection exists. Together with the injection, this is exactly $|A|<|\\mathcal P(A)|$. The bounded definition of $D$ is legitimate; no unrestricted comprehension is used."
+  },
+  {
+    "id": "P59",
+    "kind": "P",
+    "level": 5,
+    "topic": "LN10 | Stretch: an infinite product",
+    "prompt": "Prove $|\\mathbb N\\times\\mathbb N|=|\\mathbb N|$ by giving injections both ways and applying Cantor-Schroder-Bernstein. You may use ordinary integer arithmetic, parity, and exponent laws. A useful candidate is $(a,b)\\mapsto2^a(2b+1)$.",
+    "solution": "The map $j:\\mathbb N\\to\\mathbb N\\times\\mathbb N$ given by $j(n)=(n,0)$ is injective by the characteristic property of ordered pairs.\n\nIn the other direction define $e:\\mathbb N\\times\\mathbb N\\to\\mathbb N$ by $e(a,b)=2^a(2b+1)$. Its values are positive natural numbers, hence in the declared codomain. Suppose\n$$2^a(2b+1)=2^{a'}(2b'+1).$$\nIf $a<a'$, cancel the nonzero factor $2^a$ and use the exponent laws to obtain $2b+1=2^{a'-a}(2b'+1)$. The left side is odd, while the right side is even because $a'-a\\ge1$, a contradiction. If $a'<a$, interchange the two pairs and apply the same argument to get a contradiction. Thus $a=a'$. Cancel $2^a$, then cancel the added $1$ and the nonzero factor $2$ to get $b=b'$. Therefore $e$ is injective.\n\nThere are injections in both directions, so Cantor-Schroder-Bernstein yields $|\\mathbb N\\times\\mathbb N|=|\\mathbb N|$. It is not necessary that the particular map $e$ be onto all of $\\mathbb N$."
+  },
+  {
+    "id": "P60",
+    "kind": "P",
+    "level": 5,
+    "topic": "LN10 | Stretch: splitting an idempotent",
+    "prompt": "Let $p:X\\to X$ satisfy $p\\circ p=p$, and put $R=\\operatorname{ran}(p)$. Prove that $p$ factors as $X\\xrightarrow{r}R\\xrightarrow{i}X$ with $r\\circ i=\\operatorname{id}_R$ and $i\\circ r=p$, where $i$ is inclusion. Deduce that if $p$ is injective or surjective, then $p=\\operatorname{id}_X$.",
+    "solution": "Define $r:X\\to R$ by $r(x)=p(x)$ and $i:R\\to X$ by $i(y)=y$. Both are well defined: every $p(x)$ is in its range, and $R\\subseteq X$.\n\nIf $y\\in R$, choose $x\\in X$ with $p(x)=y$. Idempotence gives\n$$p(y)=p(p(x))=p(x)=y.$$\nTherefore $(r\\circ i)(y)=p(y)=y$ for every $y\\in R$. Both functions have domain and codomain $R$, so $r\\circ i=\\operatorname{id}_R$. Also $(i\\circ r)(x)=i(p(x))=p(x)$ for every $x\\in X$; both sides have type $X\\to X$, so $i\\circ r=p$.\n\nIf $p$ is injective, the equality $p(p(x))=p(x)$ compares the outputs at inputs $p(x)$ and $x$, so injectivity gives $p(x)=x$ for all $x$. If $p$ is surjective, every $y\\in X$ lies in $R$ and the earlier fixed-point calculation gives $p(y)=y$ for all $y$. In either case $p$ agrees everywhere with $\\operatorname{id}_X$ and has the same domain and codomain, hence equals it. Empty $X$ causes no exception."
+  }
+]

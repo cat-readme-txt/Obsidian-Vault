@@ -1,0 +1,1437 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.78in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\pdfmapfile{+lm.map}
+\pdfmapfile{+cm.map}
+\pdfmapfile{+cmextra.map}
+\pdfmapfile{+symbols.map}
+\usepackage{amsmath,amssymb}
+\usepackage{microtype}
+\usepackage[table]{xcolor}
+\definecolor{ink}{HTML}{192C42}
+\definecolor{accent}{HTML}{147D92}
+\definecolor{muted}{HTML}{53677A}
+\usepackage{booktabs,longtable,array,calc}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=1.5em}
+\usepackage{titlesec}
+\titleformat{\section}{\Large\sffamily\bfseries\color{ink}}{}{0em}{}
+\titleformat{\subsection}{\large\sffamily\bfseries\color{accent}}{}{0em}{}
+\titleformat{\subsubsection}{\normalsize\sffamily\bfseries\color{ink}}{}{0em}{}
+\titlespacing*{\section}{0pt}{18pt}{8pt}
+\titlespacing*{\subsection}{0pt}{15pt}{7pt}
+\titlespacing*{\subsubsection}{0pt}{12pt}{5pt}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted}CS 173 | Midterm 2 practice}
+\fancyhead[R]{\small\sffamily\color{muted}Fall 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Chapter 2 | Sets, functions, counting, and graphs}
+\fancyfoot[R]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={CS
+173 Midterm 2},pdfauthor={CS 173 practice materials}}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{3em}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\renewcommand{\arraystretch}{1.15}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcommand{\passthrough}[1]{#1}
+\providecommand{\pandocbounded}[1]{#1}
+\widowpenalty=10000
+\clubpenalty=10000
+\begin{document}
+\begin{titlepage}
+\thispagestyle{empty}
+{\sffamily\color{accent}\large DISCRETE STRUCTURES\par}
+\vspace{0.6in}
+{\sffamily\bfseries\color{ink}\Huge CS 173 Midterm 2\par}
+\vspace{0.22in}
+{\sffamily\color{muted}\LARGE Six mixed practice exams \textbar{}
+questions only\par}
+\vspace{0.45in}
+{\color{accent}\rule{\textwidth}{1.2pt}}
+\vspace{0.32in}
+{\large CS 173 \textbar{} Discrete Structures \textbar{} Fall 2026\par}
+\vfill
+{\sffamily\Large Sets. Functions. Cardinality. Counting. Graphs.\par}
+\vspace{0.25in}
+{\color{muted}Practice bank prepared November 15, 2026\par}
+\vspace{0.12in}
+{\small Independently prepared practice materials grounded in the supplied fall course sources.\par}
+\end{titlepage}
+\setcounter{page}{2}
+\newpage
+
+\section{Instructions}\label{instructions}
+
+Each paper contains 10 multiple-choice questions, 2 non-proof responses,
+and 3 proofs, matching the first practice midterm's section structure.
+Questions are drawn from the 180-question bank and retain their IDs for
+lookup in the worked-solutions booklet. Select exactly one option for
+each multiple-choice question. Use separate paper if more space is
+needed.
+
+The papers cover Fall 2026 LN08-LN11 plus the uploaded PS07 graph
+definitions. P58-P60 are additional stretch exercises and are not
+included in these papers. An optional study budget is 75 minutes per
+paper; the official duration and marks have not been assumed. For a
+100-point practice score, assign 2 points per M question, 10 per F
+question, and 20 per P question.
+
+All mathematical conventions and source qualifications in the full bank
+apply here: \(\mathbb N\) includes zero, functions include declared
+types, and graphs are finite, simple, undirected, and loopless. The
+missing LN12 note is not assumed.
+
+\newpage
+
+\section{Practice paper 1}\label{practice-paper-1}
+
+Name: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date:
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+\subsection{Multiple choice}\label{multiple-choice}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M01 \textbar{} Level 1 \textbar{} LN08 \textbar{} Empty
+sets}\label{m01-level-1-ln08-empty-sets}
+
+Which statement holds for every set \(A\)?
+
+\textbf{A.} \(\varnothing\in A\)\\
+\textbf{B.} \(A\in\varnothing\)\\
+\textbf{C.} \(\varnothing\subseteq A\)\\
+\textbf{D.} \(\{\varnothing\}\subseteq A\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M02 \textbar{} Level 1 \textbar{} LN08 \textbar{} Nested
+sets}\label{m02-level-1-ln08-nested-sets}
+
+Let
+\(A=\{\varnothing,\{\varnothing\},\{\varnothing,\{\varnothing\}\}\}\).
+What is \(\#A\)?
+
+\textbf{A.} \(1\)\\
+\textbf{B.} \(2\)\\
+\textbf{C.} \(3\)\\
+\textbf{D.} \(4\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M13 \textbar{} Level 2 \textbar{} LN10 \textbar{} Ordered
+pairs}\label{m13-level-2-ln10-ordered-pairs}
+
+Under \((a,b)=\{\{a\},\{a,b\}\}\), what is \((a,a)\)?
+
+\textbf{A.} \(\{a\}\)\\
+\textbf{B.} \(\{\{a\}\}\)\\
+\textbf{C.} \(\{\varnothing,\{a\}\}\)\\
+\textbf{D.} \(\varnothing\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M14 \textbar{} Level 2 \textbar{} LN10 \textbar{}
+Cartesian products}\label{m14-level-2-ln10-cartesian-products}
+
+Which identity holds for all sets \(A,B,C\)?
+
+\textbf{A.} \(A\times B=B\times A\)\\
+\textbf{B.} \(A\times\varnothing=A\)\\
+\textbf{C.} \(A\times(B\cup C)=(A\times B)\cup(A\times C)\)\\
+\textbf{D.} \(A\times B=A\cup B\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M25 \textbar{} Level 3 \textbar{} LN10 \textbar{}
+Composition
+implications}\label{m25-level-3-ln10-composition-implications}
+
+If \(f:A\to B\) and \(g:B\to C\) satisfy that \(g\circ f\) is injective,
+what must follow?
+
+\textbf{A.} \(g\) is injective\\
+\textbf{B.} \(f\) is surjective\\
+\textbf{C.} \(f\) is injective\\
+\textbf{D.} \(g\) is surjective
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M26 \textbar{} Level 3 \textbar{} LN10 \textbar{}
+Composition
+implications}\label{m26-level-3-ln10-composition-implications}
+
+If \(g\circ f:A\to C\) is surjective, what must follow?
+
+\textbf{A.} \(f\) is surjective\\
+\textbf{B.} \(f\) is injective\\
+\textbf{C.} \(g\) is injective\\
+\textbf{D.} \(g\) is surjective
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M37 \textbar{} Level 4 \textbar{} LN11 \textbar{}
+Iterated power sets}\label{m37-level-4-ln11-iterated-power-sets}
+
+If \(\#A=3\), what is \(\#\mathcal P(\mathcal P(A))\)?
+
+\textbf{A.} \(6\)\\
+\textbf{B.} \(64\)\\
+\textbf{C.} \(16\)\\
+\textbf{D.} \(256\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M38 \textbar{} Level 4 \textbar{} LN11 \textbar{}
+Inclusion-exclusion}\label{m38-level-4-ln11-inclusion-exclusion}
+
+In a group of \(50\) people, \(28\) take course A, \(24\) take course B,
+and \(10\) take both. How many take neither?
+
+\textbf{A.} \(2\)\\
+\textbf{B.} \(8\)\\
+\textbf{C.} \(18\)\\
+\textbf{D.} \(12\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M49 \textbar{} Level 5 \textbar{} LN10 \textbar{}
+Bijective composites}\label{m49-level-5-ln10-bijective-composites}
+
+Suppose \(g\circ f:A\to C\) is bijective. Which is the strongest
+conclusion that always follows about the separate maps?
+
+\textbf{A.} Both \(f\) and \(g\) are bijective\\
+\textbf{B.} \(f\) is injective and \(g\) is surjective\\
+\textbf{C.} \(f\) is surjective and \(g\) is injective\\
+\textbf{D.} Both \(f\) and \(g\) are injective
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M50 \textbar{} Level 5 \textbar{} LN10 \textbar{}
+Empty-set exception}\label{m50-level-5-ln10-empty-set-exception}
+
+Which injection has no left inverse?
+
+\textbf{A.} \(\operatorname{id}_{\varnothing}\)\\
+\textbf{B.} \(\operatorname{id}_{\{0\}}\)\\
+\textbf{C.} \(f:\{0\}\to\{0,1\}\) with \(f(0)=0\)\\
+\textbf{D.} The unique function \(\varnothing\to\{0\}\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\newpage
+
+\subsection{Free response}\label{free-response}
+
+\subsubsection{F04 \textbar{} Level 1 \textbar{} LN09 \textbar{} Natural
+numbers as sets}\label{f04-level-1-ln09-natural-numbers-as-sets}
+
+Write \(0,1,2,3\) entirely using braces and \(\varnothing\), with no
+numeral inside any brace. Then evaluate \(\bigcup3\).
+
+\vspace{1.1in}
+
+\subsubsection{F22 \textbar{} Level 2 \textbar{} LN11 \textbar{}
+Counting functions}\label{f22-level-2-ln11-counting-functions}
+
+How many functions are there from \(\{0,1,2,3,4\}\) to \(\{a,b,c\}\)?
+How many satisfy \(f(0)=a\) and \(f(1)=b\)?
+
+\vspace{1.1in}
+
+\newpage
+
+\subsection{Proof}\label{proof}
+
+\subsubsection{P03 \textbar{} Level 1 \textbar{} LN08 \textbar{}
+Distributivity}\label{p03-level-1-ln08-distributivity}
+
+Prove \(A\cap(B\cup C)=(A\cap B)\cup(A\cap C)\) for arbitrary sets
+\(A,B,C\).
+
+\vfill
+
+\newpage
+
+\subsection{Proof}\label{proof-1}
+
+\subsubsection{P20 \textbar{} Level 2 \textbar{} LN09 + PS04 \textbar{}
+Transitive natural
+numbers}\label{p20-level-2-ln09-ps04-transitive-natural-numbers}
+
+A set \(X\) is \(\in\)-transitive when \(y\in X\) and \(z\in y\) imply
+\(z\in X\). Prove by weak induction that every set-theoretic natural
+number is \(\in\)-transitive.
+
+\vfill
+
+\newpage
+
+\subsection{Proof}\label{proof-2}
+
+\subsubsection{P13 \textbar{} Level 2 \textbar{} LN08 \textbar{}
+Restricted axioms: binary
+union}\label{p13-level-2-ln08-restricted-axioms-binary-union}
+
+Prove that \(A\cup B\) exists for arbitrary sets \(A,B\). Allowed:
+Pairing, the unary Union axiom, Extensionality, and the definitions of
+roster notation and unions. Do not invoke the binary-union existence
+theorem.
+
+\vfill
+
+\newpage
+
+\section{Practice paper 2}\label{practice-paper-2}
+
+Name: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date:
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+\subsection{Multiple choice}\label{multiple-choice-1}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M03 \textbar{} Level 1 \textbar{} LN08 \textbar{}
+Elementhood}\label{m03-level-1-ln08-elementhood}
+
+Let \(A=\{\{0\},\{2\}\}\). Which statement is true?
+
+\textbf{A.} \(0\in A\)\\
+\textbf{B.} \(\{0\}\in A\)\\
+\textbf{C.} \(2\in A\)\\
+\textbf{D.} \(\{0,2\}\in A\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M04 \textbar{} Level 1 \textbar{} LN08 \textbar{} Unary
+union}\label{m04-level-1-ln08-unary-union}
+
+If \(\mathcal A=\{\{0,2\},\{2,4\},\varnothing\}\), what is
+\(\bigcup\mathcal A\)?
+
+\textbf{A.} \(\{0,2,4\}\)\\
+\textbf{B.} \(\{\{0,2\},\{2,4\}\}\)\\
+\textbf{C.} \(\{2\}\)\\
+\textbf{D.} \(\varnothing\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M15 \textbar{} Level 2 \textbar{} LN10 \textbar{} Empty
+functions}\label{m15-level-2-ln10-empty-functions}
+
+How many functions \(\varnothing\to\varnothing\) exist?
+
+\textbf{A.} \(0\)\\
+\textbf{B.} \(1\)\\
+\textbf{C.} \(2\)\\
+\textbf{D.} Infinitely many
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M16 \textbar{} Level 2 \textbar{} LN10 \textbar{} Empty
+functions}\label{m16-level-2-ln10-empty-functions}
+
+For \(B\ne\varnothing\), the unique function \(f:\varnothing\to B\) is:
+
+\textbf{A.} Injective but not surjective\\
+\textbf{B.} Surjective but not injective\\
+\textbf{C.} Bijective\\
+\textbf{D.} Neither injective nor surjective
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M27 \textbar{} Level 3 \textbar{} LN10 \textbar{} Left
+inverses}\label{m27-level-3-ln10-left-inverses}
+
+If \(g:B\to A\) and \(g\circ f=\operatorname{id}_A\), which pair of
+conclusions follows?
+
+\textbf{A.} \(f\) surjective; \(g\) injective\\
+\textbf{B.} \(f\) injective; \(g\) surjective\\
+\textbf{C.} Both functions bijective\\
+\textbf{D.} Neither property is forced
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M28 \textbar{} Level 3 \textbar{} LN10 \textbar{} Right
+inverses}\label{m28-level-3-ln10-right-inverses}
+
+If \(h:B\to A\) and \(f\circ h=\operatorname{id}_B\), which pair of
+conclusions follows?
+
+\textbf{A.} \(f\) surjective; \(h\) injective\\
+\textbf{B.} \(f\) injective; \(h\) surjective\\
+\textbf{C.} Both functions bijective\\
+\textbf{D.} Neither property is forced
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M39 \textbar{} Level 4 \textbar{} LN11 \textbar{}
+Combinations with
+restrictions}\label{m39-level-4-ln11-combinations-with-restrictions}
+
+A committee of four is chosen from ten people. Two specified people must
+be on it and a third specified person must not be on it. How many
+committees are possible?
+
+\textbf{A.} \(42\)\\
+\textbf{B.} \(35\)\\
+\textbf{C.} \(21\)\\
+\textbf{D.} \(28\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M40 \textbar{} Level 4 \textbar{} LN11 \textbar{}
+Binomial coefficients}\label{m40-level-4-ln11-binomial-coefficients}
+
+What is the coefficient of \(x^2\) in \((1+3x)^4\)?
+
+\textbf{A.} \(54\)\\
+\textbf{B.} \(36\)\\
+\textbf{C.} \(18\)\\
+\textbf{D.} \(81\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M51 \textbar{} Level 5 \textbar{} LN10 + PS06 \textbar{}
+Choice}\label{m51-level-5-ln10-ps06-choice}
+
+For a surjection \(f:A\to B\), a right inverse is constructed by
+choosing one input from each nonempty fiber. Which theorem in the
+homework justifies all those choices at once for an arbitrary family of
+fibers?
+
+\textbf{A.} Existence of choice functions\\
+\textbf{B.} Extensionality alone\\
+\textbf{C.} Pascal\textquotesingle s recurrence\\
+\textbf{D.} The finite pigeonhole principle alone
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M52 \textbar{} Level 5 \textbar{} LN08 \textbar{} Power
+sets of unions}\label{m52-level-5-ln08-power-sets-of-unions}
+
+For arbitrary sets \(A,B\), when does
+\(\mathcal P(A\cup B)=\mathcal P(A)\cup\mathcal P(B)\) hold?
+
+\textbf{A.} For all \(A,B\)\\
+\textbf{B.} Exactly when \(A\cap B=\varnothing\)\\
+\textbf{C.} Exactly when \(A\subseteq B\) or \(B\subseteq A\)\\
+\textbf{D.} Exactly when \(A=B\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\newpage
+
+\subsection{Free response}\label{free-response-1}
+
+\subsubsection{F09 \textbar{} Level 1 \textbar{} LN10 \textbar{}
+Composition tables}\label{f09-level-1-ln10-composition-tables}
+
+Let \(f:\{0,1,2\}\to\{a,b,c\}\) satisfy \(f(0)=b,f(1)=a,f(2)=c\). Let
+\(g:\{a,b,c\}\to\{u,v\}\) satisfy \(g(a)=v,g(b)=u,g(c)=v\). List
+\(g\circ f\) as ordered pairs and state its domain and codomain.
+
+\vspace{1.1in}
+
+\subsubsection{F31 \textbar{} Level 3 \textbar{} LN11 \textbar{}
+Three-set
+inclusion-exclusion}\label{f31-level-3-ln11-three-set-inclusion-exclusion}
+
+In a universe of \(80\) people, sets \(A,B,C\) have sizes \(35,30,28\).
+The pairwise intersection sizes are \(\#(A\cap B)=12\),
+\(\#(A\cap C)=10\), and \(\#(B\cap C)=9\). Exactly \(4\) people belong
+to all three. How many belong to at least one set, and how many to none?
+
+\vspace{1.1in}
+
+\newpage
+
+\subsection{Proof}\label{proof-3}
+
+\subsubsection{P10 \textbar{} Level 1 \textbar{} LN10 + PS06 \textbar{}
+Composing injections}\label{p10-level-1-ln10-ps06-composing-injections}
+
+Let \(f:A\to B\) and \(g:B\to C\) be injective. Prove
+\(g\circ f:A\to C\) is injective.
+
+\vfill
+
+\newpage
+
+\subsection{Proof}\label{proof-4}
+
+\subsubsection{P21 \textbar{} Level 2 \textbar{} LN08 + PS04 \textbar{}
+Existence of finite
+sets}\label{p21-level-2-ln08-ps04-existence-of-finite-sets}
+
+Prove by induction that for every \(n\in\mathbb N\) and every list of
+\(n\) sets \(x_1,\ldots,x_n\), the roster set \(\{x_1,\ldots,x_n\}\)
+exists. Allowed: existence of \(\varnothing\), Pairing, binary-union
+existence, and Extensionality.
+
+\vfill
+
+\newpage
+
+\subsection{Proof}\label{proof-5}
+
+\subsubsection{P23 \textbar{} Level 2 \textbar{} LN10 + PS05 \textbar{}
+Restricted axioms: product
+existence}\label{p23-level-2-ln10-ps05-restricted-axioms-product-existence}
+
+Prove that \(A\times B\) exists. You may use binary-union existence,
+Power, Separation, Extensionality, and the ordered-pair definition.
+Exhibit the ambient set to which you apply Separation.
+
+\vfill
+
+\newpage
+
+\section{Practice paper 3}\label{practice-paper-3}
+
+Name: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date:
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+\subsection{Multiple choice}\label{multiple-choice-2}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M05 \textbar{} Level 1 \textbar{} LN08 \textbar{}
+Extensionality}\label{m05-level-1-ln08-extensionality}
+
+Which axiom directly lets us conclude \(A=B\) after proving
+\(\forall x(x\in A\Leftrightarrow x\in B)\)?
+
+\textbf{A.} Pairing\\
+\textbf{B.} Extensionality\\
+\textbf{C.} Union\\
+\textbf{D.} Power
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M06 \textbar{} Level 1 \textbar{} LN08 \textbar{}
+Separation}\label{m06-level-1-ln08-separation}
+
+Which collection is directly guaranteed to be a set by applying
+Separation to a known set \(A\)? Here \(\varphi\) is a formula with the
+displayed free variable, with any other parameters fixed.
+
+\textbf{A.} \(\{x\mid\varphi(x)\}\) for every formula\\
+\textbf{B.} \(\{x\mid x=x\}\)\\
+\textbf{C.} \(\{x\mid x\notin x\}\)\\
+\textbf{D.} \(\{x\in A\mid\varphi(x)\}\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M17 \textbar{} Level 2 \textbar{} LN10 \textbar{}
+Injections}\label{m17-level-2-ln10-injections}
+
+For \(\mathbb N=\{0,1,2,\ldots\}\), classify \(f:\mathbb N\to\mathbb N\)
+given by \(f(n)=n^2\).
+
+\textbf{A.} Bijective\\
+\textbf{B.} Surjective but not injective\\
+\textbf{C.} Injective but not surjective\\
+\textbf{D.} Neither
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M18 \textbar{} Level 2 \textbar{} LN10 \textbar{} Floor
+function}\label{m18-level-2-ln10-floor-function}
+
+Classify \(f:\mathbb R\to\mathbb Z\) given by \(f(x)=\lfloor x\rfloor\).
+
+\textbf{A.} Injective but not surjective\\
+\textbf{B.} Bijective\\
+\textbf{C.} Neither\\
+\textbf{D.} Surjective but not injective
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M29 \textbar{} Level 3 \textbar{} LN10 \textbar{}
+Infinite cardinality}\label{m29-level-3-ln10-infinite-cardinality}
+
+Let \(E=\{2n\mid n\in\mathbb N\}\). Which statement is correct?
+
+\textbf{A.} \(E=\mathbb N\)\\
+\textbf{B.} \(|E|<|\mathbb N|\)\\
+\textbf{C.} \(|E|>|\mathbb N|\)\\
+\textbf{D.} \(E\subsetneq\mathbb N\) and \(|E|=|\mathbb N|\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M30 \textbar{} Level 3 \textbar{} LN10 \textbar{}
+Cantor-Schroder-Bernstein}\label{m30-level-3-ln10-cantor-schroder-bernstein}
+
+If there are injections \(A\to B\) and \(B\to A\), which conclusion is
+justified?
+
+\textbf{A.} \(A=B\)\\
+\textbf{B.} \(|A|=|B|\)\\
+\textbf{C.} Both sets are finite\\
+\textbf{D.} Both given injections are surjective
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M41 \textbar{} Level 4 \textbar{} LN11 \textbar{}
+Binomial identities}\label{m41-level-4-ln11-binomial-identities}
+
+For an integer \(n\ge1\), what is \(\sum_{k=0}^{n}(-1)^k\binom nk\)?
+
+\textbf{A.} \(1\)\\
+\textbf{B.} \(0\)\\
+\textbf{C.} \(2^n\)\\
+\textbf{D.} \((-1)^n\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M42 \textbar{} Level 4 \textbar{} LN11 \textbar{} Proper
+finite subsets}\label{m42-level-4-ln11-proper-finite-subsets}
+
+Let \(A\subseteq B\), where \(B\) is finite. Which statement is
+necessarily true?
+
+\textbf{A.} \(A=B\)\\
+\textbf{B.} \(|A|=|B|\)\\
+\textbf{C.} \(A\subsetneq B\)\\
+\textbf{D.} \(\#A=\#B\) implies \(A=B\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M53 \textbar{} Level 5 \textbar{} LN08 \textbar{} Power
+sets of
+intersections}\label{m53-level-5-ln08-power-sets-of-intersections}
+
+Which identity holds for every pair of sets \(A,B\)?
+
+\textbf{A.} \(\mathcal P(A\cup B)=\mathcal P(A)\cup\mathcal P(B)\)\\
+\textbf{B.} \(\mathcal P(A\cap B)=\mathcal P(A)\cap\mathcal P(B)\)\\
+\textbf{C.}
+\(\mathcal P(A\setminus B)=\mathcal P(A)\setminus\mathcal P(B)\)\\
+\textbf{D.}
+\(\mathcal P(A\triangle B)=\mathcal P(A)\triangle\mathcal P(B)\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M54 \textbar{} Level 5 \textbar{} PS06 + LN11 \textbar{}
+Counting right
+inverses}\label{m54-level-5-ps06-ln11-counting-right-inverses}
+
+A surjection \(f:A\to\{0,1,2\}\) has fibers of sizes \(2,3,4\),
+respectively. How many right inverses does \(f\) have?
+
+\textbf{A.} \(9\)\\
+\textbf{B.} \(12\)\\
+\textbf{C.} \(4^3\)\\
+\textbf{D.} \(24\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\newpage
+
+\subsection{Free response}\label{free-response-2}
+
+\subsubsection{F20 \textbar{} Level 2 \textbar{} LN10 \textbar{} Bounds
+and extrema}\label{f20-level-2-ln10-bounds-and-extrema}
+
+For each set below, give its real infimum and supremum and say whether
+it has a minimum and a maximum: \(S=(0,1)\),
+\(T=\{1/n\mid n\in\mathbb N,\ n\ge1\}\), and
+\(U=\{z\in\mathbb Z\mid-3\le z\le4\}\).
+
+\vspace{1.1in}
+
+\subsubsection{F39 \textbar{} Level 4 \textbar{} LN11 \textbar{}
+Preserving versus fixing a
+subset}\label{f39-level-4-ln11-preserving-versus-fixing-a-subset}
+
+Let \(X\) have eight elements and \(S\subseteq X\) have three elements.
+Count permutations \(p:X\to X\) satisfying (a) \(p(S)=S\); (b)
+\(p(s)=s\) for every \(s\in S\).
+
+\vspace{1.1in}
+
+\newpage
+
+\subsection{Proof}\label{proof-6}
+
+\subsubsection{P27 \textbar{} Level 3 \textbar{} LN10 \textbar{} Left
+and right inverses
+coincide}\label{p27-level-3-ln10-left-and-right-inverses-coincide}
+
+Suppose \(f:A\to B\), \(g:B\to A\), and \(h:B\to A\) satisfy
+\(g\circ f=\operatorname{id}_A\) and \(f\circ h=\operatorname{id}_B\).
+Prove \(g=h\), and deduce uniqueness of a two-sided inverse.
+
+\vfill
+
+\newpage
+
+\subsection{Proof}\label{proof-7}
+
+\subsubsection{P40 \textbar{} Level 4 \textbar{} LN11 \textbar{}
+Power-set size by
+induction}\label{p40-level-4-ln11-power-set-size-by-induction}
+
+Prove by induction that a set with \(n\) elements has exactly \(2^n\)
+subsets. Do not cite the formula for the number of functions or power
+sets.
+
+\vfill
+
+\newpage
+
+\subsection{Proof}\label{proof-8}
+
+\subsubsection{P19 \textbar{} Level 2 \textbar{} LN09 \textbar{}
+Deriving induction from
+Infinity}\label{p19-level-2-ln09-deriving-induction-from-infinity}
+
+Suppose \(\mathbb N\) is inductive and is contained in every inductive
+set, as in the lecture's Infinity axiom. Given a formula \(\varphi\)
+with \(\varphi(0)\) and
+\((\forall n\in\mathbb N)(\varphi(n)\Rightarrow\varphi(s(n)))\), prove
+\((\forall n\in\mathbb N)\varphi(n)\). Use Separation and leastness; do
+not assume induction itself.
+
+\vfill
+
+\newpage
+
+\section{Practice paper 4}\label{practice-paper-4}
+
+Name: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date:
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+\subsection{Multiple choice}\label{multiple-choice-3}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M07 \textbar{} Level 1 \textbar{} LN08 \textbar{} Power
+sets}\label{m07-level-1-ln08-power-sets}
+
+What is \(\mathcal P(\varnothing)\)?
+
+\textbf{A.} \(\varnothing\)\\
+\textbf{B.} \(\{\varnothing\}\)\\
+\textbf{C.} \(\{\{\varnothing\}\}\)\\
+\textbf{D.} \(\{\varnothing,\{\varnothing\}\}\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M08 \textbar{} Level 1 \textbar{} LN09 \textbar{}
+Set-theoretic naturals}\label{m08-level-1-ln09-set-theoretic-naturals}
+
+With \(0=\varnothing\) and \(s(x)=x\cup\{x\}\), what is \(s(2)\)?
+
+\textbf{A.} \(\{0,1,2\}\)\\
+\textbf{B.} \(\{2\}\)\\
+\textbf{C.} \(\{0,1\}\)\\
+\textbf{D.} \(\{\{0,1,2\}\}\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M19 \textbar{} Level 2 \textbar{} LN10 \textbar{} Typed
+functions}\label{m19-level-2-ln10-typed-functions}
+
+Let \(f:\mathbb N\to\mathbb N\) and \(g:\mathbb N\to\mathbb Z\) both
+send \(n\) to \(n\). Using the lecture convention that a function
+includes its declared codomain, which is correct?
+
+\textbf{A.} \(f=g\) because their formulas agree\\
+\textbf{B.} \(f\ne g\) because their codomains differ\\
+\textbf{C.} \(g\) is surjective\\
+\textbf{D.} \(f\) is not injective
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M20 \textbar{} Level 2 \textbar{} LN09 \textbar{}
+Algebraic structures}\label{m20-level-2-ln09-algebraic-structures}
+
+Why is \((\mathbb N,+)\) not a group?
+
+\textbf{A.} Some elements have no additive inverse in \(\mathbb N\)\\
+\textbf{B.} Addition has no identity\\
+\textbf{C.} Addition is not associative\\
+\textbf{D.} Addition is not closed
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M31 \textbar{} Level 3 \textbar{} LN11 \textbar{} Finite
+sets}\label{m31-level-3-ln11-finite-sets}
+
+Let \(A\) be finite and \(f:A\to A\) injective. Which statement must be
+true?
+
+\textbf{A.} \(f=\operatorname{id}_A\)\\
+\textbf{B.} \(f\) has a fixed point\\
+\textbf{C.} \(f\) is bijective\\
+\textbf{D.} \(A=\varnothing\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M32 \textbar{} Level 3 \textbar{} LN11 \textbar{}
+Characteristic
+functions}\label{m32-level-3-ln11-characteristic-functions}
+
+If \(X\) is finite with \(\#X=5\), how many functions \(X\to\{0,1\}\)
+are there?
+
+\textbf{A.} \(32\)\\
+\textbf{B.} \(10\)\\
+\textbf{C.} \(25\)\\
+\textbf{D.} \(120\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M43 \textbar{} Level 4 \textbar{} PS07 \textbar{} Path
+graphs}\label{m43-level-4-ps07-path-graphs}
+
+How many vertices and edges does \(P_7\) have under the handout
+definition?
+
+\textbf{A.} 7 vertices, 7 edges\\
+\textbf{B.} 7 vertices, 6 edges\\
+\textbf{C.} 8 vertices, 7 edges\\
+\textbf{D.} 8 vertices, 8 edges
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M44 \textbar{} Level 4 \textbar{} PS07 \textbar{} Walks
+and paths}\label{m44-level-4-ps07-walks-and-paths}
+
+In the graph with vertices \(\{0,1\}\) and sole edge \(\{0,1\}\), the
+sequence \((0,1,0,1)\) determines:
+
+\textbf{A.} A walk of length 3 that is not a path\\
+\textbf{B.} A path of length 3\\
+\textbf{C.} A cycle of length 4\\
+\textbf{D.} No walk
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M55 \textbar{} Level 5 \textbar{} PS06 + LN11 \textbar{}
+Counting left
+inverses}\label{m55-level-5-ps06-ln11-counting-left-inverses}
+
+An injection \(f:A\to B\) has \(\#A=2\) and \(\#B=5\). How many left
+inverses \(g:B\to A\) does it have?
+
+\textbf{A.} \(2\)\\
+\textbf{B.} \(10\)\\
+\textbf{C.} \(8\)\\
+\textbf{D.} \(32\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M56 \textbar{} Level 5 \textbar{} LN11 \textbar{}
+Permutations preserving a
+subset}\label{m56-level-5-ln11-permutations-preserving-a-subset}
+
+Let \(S\subseteq X\), \(\#X=7\), and \(\#S=3\). How many permutations
+\(p:X\to X\) satisfy \(p(S)=S\)?
+
+\textbf{A.} \(144\)\\
+\textbf{B.} \(35\)\\
+\textbf{C.} \(5040\)\\
+\textbf{D.} \(24\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\newpage
+
+\subsection{Free response}\label{free-response-3}
+
+\subsubsection{F26 \textbar{} Level 3 \textbar{} PS06 \textbar{} All
+left inverses}\label{f26-level-3-ps06-all-left-inverses}
+
+Let \(f:\{0,1\}\to\{a,b,c\}\) satisfy \(f(0)=b\) and \(f(1)=a\). List
+every left inverse \(g:\{a,b,c\}\to\{0,1\}\).
+
+\vspace{1.1in}
+
+\subsubsection{F48 \textbar{} Level 4 \textbar{} PS07 + LN11 \textbar{}
+Counting paths}\label{f48-level-4-ps07-ln11-counting-paths}
+
+Let \(K_5\) be the complete graph on five vertices, and fix a starting
+vertex \(v\). How many paths of length three start at \(v\)? Count
+vertex maps \(P_3\hookrightarrow K_5\), so different vertex sequences
+are counted separately.
+
+\vspace{1.1in}
+
+\newpage
+
+\subsection{Proof}\label{proof-9}
+
+\subsubsection{P12 \textbar{} Level 1 \textbar{} LN10 + PS06 \textbar{}
+Consequences of a left
+inverse}\label{p12-level-1-ln10-ps06-consequences-of-a-left-inverse}
+
+Let \(f:A\to B\) and \(g:B\to A\) satisfy
+\(g\circ f=\operatorname{id}_A\). Prove \(f\) is injective and \(g\) is
+surjective. Do not assume either property in advance.
+
+\vfill
+
+\newpage
+
+\subsection{Proof}\label{proof-10}
+
+\subsubsection{P49 \textbar{} Level 5 \textbar{} PS07 \textbar{}
+Reversing walks and
+paths}\label{p49-level-5-ps07-reversing-walks-and-paths}
+
+Let \(f:P_k\to G\) be a walk from \(v\) to \(w\). Define \(r(i)=f(k-i)\)
+for \(0\le i\le k\). Prove that \(r\) is a walk from \(w\) to \(v\).
+Prove also that \(r\) is a path whenever \(f\) is a path.
+
+\vfill
+
+\newpage
+
+\subsection{Proof}\label{proof-11}
+
+\subsubsection{P24 \textbar{} Level 2 \textbar{} LN10 \textbar{}
+Existence of a function
+collection}\label{p24-level-2-ln10-existence-of-a-function-collection}
+
+Prove that the collection of all functions \(A\to B\), with fixed domain
+and codomain, is a set. You may assume \(A\times B\) exists, and may use
+Power and Separation.
+
+\vfill
+
+\newpage
+
+\section{Practice paper 5}\label{practice-paper-5}
+
+Name: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date:
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+\subsection{Multiple choice}\label{multiple-choice-4}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M09 \textbar{} Level 1 \textbar{} LN09 \textbar{}
+Membership versus
+inclusion}\label{m09-level-1-ln09-membership-versus-inclusion}
+
+For the set-theoretic natural numbers, which statement is false?
+
+\textbf{A.} \(2\in4\)\\
+\textbf{B.} \(2\subseteq4\)\\
+\textbf{C.} \(4\subseteq4\)\\
+\textbf{D.} \(4\in4\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M10 \textbar{} Level 1 \textbar{} LN10 \textbar{}
+Functions}\label{m10-level-1-ln10-functions}
+
+Which relation is a function from \(\{0,1\}\) to \(\{a,b\}\), where
+\(a\ne b\)?
+
+\textbf{A.} \(\{(0,a)\}\)\\
+\textbf{B.} \(\{(0,a),(0,b)\}\)\\
+\textbf{C.} \(\{(0,a),(1,a)\}\)\\
+\textbf{D.} \(\{(1,b)\}\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M21 \textbar{} Level 2 \textbar{} LN09 \textbar{}
+Algebraic structures}\label{m21-level-2-ln09-algebraic-structures}
+
+Which set with the displayed operation is a group?
+
+\textbf{A.} \((\mathbb N,+)\)\\
+\textbf{B.} \((\mathbb Z,\cdot)\)\\
+\textbf{C.} \((\mathbb Q,\cdot)\)\\
+\textbf{D.} \((\mathbb Q\setminus\{0\},\cdot)\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M22 \textbar{} Level 2 \textbar{} LN09 \textbar{}
+Cancellation}\label{m22-level-2-ln09-cancellation}
+
+Which extra hypothesis makes \(xz=yz\Rightarrow x=y\) valid for natural
+numbers?
+
+\textbf{A.} \(x\ne0\)\\
+\textbf{B.} \(y\ne0\)\\
+\textbf{C.} \(z\ne0\)\\
+\textbf{D.} No extra hypothesis is needed
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M33 \textbar{} Level 3 \textbar{} LN11 \textbar{}
+Counting functions}\label{m33-level-3-ln11-counting-functions}
+
+How many functions are there from a four-element set to a three-element
+set?
+
+\textbf{A.} \(12\)\\
+\textbf{B.} \(64\)\\
+\textbf{C.} \(24\)\\
+\textbf{D.} \(81\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M34 \textbar{} Level 3 \textbar{} LN11 \textbar{}
+Counting injections}\label{m34-level-3-ln11-counting-injections}
+
+How many injections are there from a three-element set into a
+five-element set?
+
+\textbf{A.} \(10\)\\
+\textbf{B.} \(60\)\\
+\textbf{C.} \(125\)\\
+\textbf{D.} \(15\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M45 \textbar{} Level 4 \textbar{} PS07 \textbar{} Graph
+homomorphisms}\label{m45-level-4-ps07-graph-homomorphisms}
+
+Let \(K_2\) be the graph on \(\{0,1\}\) with its sole possible edge.
+Which map is a homomorphism \(C_6\to K_2\)?
+
+\textbf{A.} \(f(i)=0\) for all \(i\)\\
+\textbf{B.} \(f(i)=0\) for even \(i\), and \(f(i)=1\) for odd \(i\)\\
+\textbf{C.} \(f(i)=0\) for \(i<3\), and \(f(i)=1\) otherwise\\
+\textbf{D.} \(f(0)=1\) and \(f(i)=0\) for \(i>0\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M46 \textbar{} Level 4 \textbar{} PS07 \textbar{} Odd
+cycles}\label{m46-level-4-ps07-odd-cycles}
+
+How many graph homomorphisms \(C_5\to K_2\) exist?
+
+\textbf{A.} \(2\)\\
+\textbf{B.} \(5\)\\
+\textbf{C.} \(10\)\\
+\textbf{D.} \(0\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M57 \textbar{} Level 5 \textbar{} LN11 \textbar{}
+Infinite discrete sets}\label{m57-level-5-ln11-infinite-discrete-sets}
+
+Which statement is necessarily true?
+
+\textbf{A.} Every infinite subset of \(\mathbb R\) is unbounded\\
+\textbf{B.} Every infinite subset of \(\mathbb Z\) is unbounded above\\
+\textbf{C.} Every bounded subset of \(\mathbb R\) is finite\\
+\textbf{D.} Every infinite subset of \(\mathbb N\) is unbounded above
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M58 \textbar{} Level 5 \textbar{} LN09 \textbar{}
+Regularity}\label{m58-level-5-ln09-regularity}
+
+Which configuration is forbidden by Regularity?
+
+\textbf{A.} \(a\in b\) and \(a\subseteq b\)\\
+\textbf{B.} \(a\in b\), \(b\in c\), and \(c\in a\)\\
+\textbf{C.} \(a\in c\) and \(b\in c\)\\
+\textbf{D.} \(a\subseteq b\) and \(b\subseteq c\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\newpage
+
+\subsection{Free response}\label{free-response-4}
+
+\subsubsection{F38 \textbar{} Level 4 \textbar{} LN11 \textbar{}
+Surjections by
+inclusion-exclusion}\label{f38-level-4-ln11-surjections-by-inclusion-exclusion}
+
+Count the surjections from a five-element set onto a three-element set.
+Explain each term in your calculation.
+
+\vspace{1.1in}
+
+\subsubsection{F56 \textbar{} Level 5 \textbar{} PS07 \textbar{}
+Deleting a repeated
+segment}\label{f56-level-5-ps07-deleting-a-repeated-segment}
+
+A walk has value sequence \((a,b,c,d,b,e,f)\), with \(a,b,c,d,e,f\)
+distinct. Delete the segment between the two occurrences of \(b\) using
+indices \(i=1,j=4\). Give the new sequence, its length, the index map
+\(q\), and the shortened walk's endpoints.
+
+\vspace{1.1in}
+
+\newpage
+
+\subsection{Proof}\label{proof-12}
+
+\subsubsection{P37 \textbar{} Level 4 \textbar{} LN11 \textbar{}
+Generalized pigeonhole
+principle}\label{p37-level-4-ln11-generalized-pigeonhole-principle}
+
+Let \(A,B\) be finite sets with \(B\ne\varnothing\) and \(f:A\to B\).
+Prove that some \(b\in B\) has at least \(\lceil\#A/\#B\rceil\)
+preimages. You may use the sum rule for a finite disjoint partition, but
+not the generalized pigeonhole principle itself.
+
+\vfill
+
+\newpage
+
+\subsection{Proof}\label{proof-13}
+
+\subsubsection{P53 \textbar{} Level 5 \textbar{} PS07 \textbar{} Strong
+induction: every walk contains a
+path}\label{p53-level-5-ps07-strong-induction-every-walk-contains-a-path}
+
+Prove that for every graph \(G\) and vertices \(v,w\in V(G)\), existence
+of a walk from \(v\) to \(w\) implies existence of a path from \(v\) to
+\(w\). Use strong induction on the walk length. If you delete a repeated
+segment, define the new vertex map and justify its edge condition and
+endpoints.
+
+\vfill
+
+\newpage
+
+\subsection{Proof}\label{proof-14}
+
+\subsubsection{P14 \textbar{} Level 2 \textbar{} LN08 \textbar{}
+Restricted axioms: intersections and
+differences}\label{p14-level-2-ln08-restricted-axioms-intersections-and-differences}
+
+Prove existence of \(A\cap B\) and \(A\setminus B\) using Separation and
+Extensionality. Do not invoke a theorem already asserting their
+existence.
+
+\vfill
+
+\newpage
+
+\section{Practice paper 6}\label{practice-paper-6}
+
+Name: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date:
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+\subsection{Multiple choice}\label{multiple-choice-5}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M11 \textbar{} Level 1 \textbar{} LN10 \textbar{}
+Range}\label{m11-level-1-ln10-range}
+
+For every function \(f:X\to Y\), which statement must hold?
+
+\textbf{A.} \(\operatorname{ran}(f)\subseteq Y\)\\
+\textbf{B.} \(\operatorname{ran}(f)=Y\)\\
+\textbf{C.} \(Y\subseteq\operatorname{ran}(f)\)\\
+\textbf{D.} \(\operatorname{ran}(f)\subseteq X\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M12 \textbar{} Level 1 \textbar{} LN10 \textbar{}
+Identity}\label{m12-level-1-ln10-identity}
+
+Which equation holds for every function \(f:X\to Y\)?
+
+\textbf{A.} \(f=\operatorname{id}_X\)\\
+\textbf{B.} \(f\circ f=f\) for every \(f\)\\
+\textbf{C.} \(\operatorname{id}_X=\operatorname{id}_Y\)\\
+\textbf{D.} \(\operatorname{id}_Y\circ f=f=f\circ\operatorname{id}_X\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M23 \textbar{} Level 2 \textbar{} LN10 \textbar{}
+Composition}\label{m23-level-2-ln10-composition}
+
+Let \(f:\mathbb Z\to\mathbb Z\), \(f(n)=n+1\), and
+\(g:\mathbb Z\to\mathbb Z\), \(g(n)=2n\). What is \((g\circ f)(n)\)?
+
+\textbf{A.} \(2n+1\)\\
+\textbf{B.} \(2n+2\)\\
+\textbf{C.} \(3n+1\)\\
+\textbf{D.} \(n+2\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M24 \textbar{} Level 2 \textbar{} LN10 \textbar{}
+Relative cardinality}\label{m24-level-2-ln10-relative-cardinality}
+
+What does \(|A|\le |B|\) mean by definition in the notes?
+
+\textbf{A.} There exists an injection \(A\to B\)\\
+\textbf{B.} \(A\subseteq B\)\\
+\textbf{C.} There exists a bijection \(A\to B\)\\
+\textbf{D.} Every function \(A\to B\) is injective
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M35 \textbar{} Level 3 \textbar{} LN11 \textbar{}
+Counting surjections}\label{m35-level-3-ln11-counting-surjections}
+
+How many surjections are there from a three-element set onto a
+two-element set?
+
+\textbf{A.} \(8\)\\
+\textbf{B.} \(4\)\\
+\textbf{C.} \(6\)\\
+\textbf{D.} \(2\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M36 \textbar{} Level 3 \textbar{} LN11 \textbar{}
+Pigeonhole principle}\label{m36-level-3-ln11-pigeonhole-principle}
+
+Seventeen objects are placed in four boxes. What is the largest integer
+\(t\) such that some box is guaranteed to contain at least \(t\)
+objects?
+
+\textbf{A.} \(5\)\\
+\textbf{B.} \(4\)\\
+\textbf{C.} \(6\)\\
+\textbf{D.} \(8\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M47 \textbar{} Level 4 \textbar{} PS07 \textbar{}
+Loopless graphs}\label{m47-level-4-ps07-loopless-graphs}
+
+A graph \(G\) has at least one edge. Can a constant vertex map from
+\(G\) into a simple loopless graph \(H\) be a graph homomorphism?
+
+\textbf{A.} Always\\
+\textbf{B.} Only when \(H\) has at least two vertices\\
+\textbf{C.} Never\\
+\textbf{D.} Only when \(G\) has an odd number of vertices
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M48 \textbar{} Level 4 \textbar{} PS07 + LN11 \textbar{}
+Counting edges}\label{m48-level-4-ps07-ln11-counting-edges}
+
+What is the maximum number of edges in a simple loopless graph with six
+vertices?
+
+\textbf{A.} \(15\)\\
+\textbf{B.} \(30\)\\
+\textbf{C.} \(36\)\\
+\textbf{D.} \(6\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M59 \textbar{} Level 5 \textbar{} LN10 \textbar{}
+Cardinal comparison versus
+equality}\label{m59-level-5-ln10-cardinal-comparison-versus-equality}
+
+On the collection of sets, define \(A\mathrel{R}B\) iff \(|A|\le|B|\).
+Why is \(R\) not antisymmetric with respect to equality of sets?
+
+\textbf{A.} Some set has no identity injection\\
+\textbf{B.} Injections do not compose\\
+\textbf{C.} Distinct sets can have equal cardinality\\
+\textbf{D.} Cantor-Schroder-Bernstein fails for finite sets
+
+\end{minipage}\par\vspace{0.08in}
+
+\noindent\begin{minipage}{\linewidth}
+
+\subsubsection{M60 \textbar{} Level 5 \textbar{} PS06 + LN11 \textbar{}
+Injective choice
+functions}\label{m60-level-5-ps06-ln11-injective-choice-functions}
+
+Let \(\mathcal A=\{\{0,1\},\{1,2\},\{0,2\}\}\). How many injective
+choice functions \(\tau:\mathcal A\to\{0,1,2\}\) exist, where
+\(\tau(S)\in S\) for each \(S\in\mathcal A\)?
+
+\textbf{A.} \(2\)\\
+\textbf{B.} \(6\)\\
+\textbf{C.} \(8\)\\
+\textbf{D.} \(3\)
+
+\end{minipage}\par\vspace{0.08in}
+
+\newpage
+
+\subsection{Free response}\label{free-response-5}
+
+\subsubsection{F51 \textbar{} Level 5 \textbar{} LN11 \textbar{}
+Recovering a
+cardinality}\label{f51-level-5-ln11-recovering-a-cardinality}
+
+A finite set \(X\) satisfies \(\#\mathcal P(\mathcal P(X))=65536\). Find
+\(\#X\) and the number of permutations of \(X\).
+
+\vspace{1.1in}
+
+\subsubsection{F60 \textbar{} Level 5 \textbar{} LN11 + PS07 \textbar{}
+Sharp triple
+threshold}\label{f60-level-5-ln11-ps07-sharp-triple-threshold}
+
+Let \[S=\{1,2,3,4,5,6,7,8,15,19,23,27\}.\] Find the smallest integer
+\(t\) such that every \(t\)-element subset of \(S\) contains three
+distinct elements summing to \(30\). Give a partition useful for the
+guarantee and a subset of size \(t-1\) showing sharpness. A concise
+counting explanation suffices.
+
+\vspace{1.1in}
+
+\newpage
+
+\subsection{Proof}\label{proof-15}
+
+\subsubsection{P48 \textbar{} Level 4 \textbar{} LN11 + PS07 \textbar{}
+A general triple pigeonhole
+argument}\label{p48-level-4-ln11-ps07-a-general-triple-pigeonhole-argument}
+
+Let \(X\) be partitioned into \(m\ge1\) disjoint three-element blocks.
+Prove that every subset \(Y\subseteq X\) with \(\#Y\ge2m+1\) contains an
+entire block. Show that the bound \(2m+1\) cannot be lowered in this
+general statement.
+
+\vfill
+
+\newpage
+
+\subsection{Proof}\label{proof-16}
+
+\subsubsection{P52 \textbar{} Level 5 \textbar{} PS07 \textbar{} Cycle
+parity}\label{p52-level-5-ps07-cycle-parity}
+
+For \(n\ge3\), prove that a homomorphism \(C_n\to K_2\) exists if and
+only if \(n\) is even. Here \(K_2\) has vertices \(0,1\) and the single
+edge \(\{0,1\}\).
+
+\vfill
+
+\newpage
+
+\subsection{Proof}\label{proof-17}
+
+\subsubsection{P22 \textbar{} Level 2 \textbar{} LN10 + PS05 \textbar{}
+Characteristic property of ordered
+pairs}\label{p22-level-2-ln10-ps05-characteristic-property-of-ordered-pairs}
+
+For \((a,b)=\{\{a\},\{a,b\}\}\), prove \((a,b)=(c,d)\) if and only if
+\(a=c\) and \(b=d\). Do not take the characteristic property of ordered
+pairs for granted.
+
+\vfill
+\end{document}

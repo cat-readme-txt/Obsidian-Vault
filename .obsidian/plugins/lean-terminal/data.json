@@ -27,6 +27,20 @@
       "name": "Terminal 1",
       "color": "",
       "cwd": "/Users/gjimb/Documents/Obsidian Vault",
+      "bufferSerial": "\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ mv The\\ Rule\\ of\\ Three.md C++ \r\n\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ \u001b[?2004h",
+      "closedAt": 1795121994329
+    },
+    {
+      "name": "Terminal 1",
+      "color": "",
+      "cwd": "/Users/gjimb/Documents/Obsidian Vault",
+      "bufferSerial": "\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ \u001b[?2004h",
+      "closedAt": 1793943979599
+    },
+    {
+      "name": "Terminal 1",
+      "color": "",
+      "cwd": "/Users/gjimb/Documents/Obsidian Vault",
       "bufferSerial": "\u001b[32mgjimb@wirelessprv-10-195-85-189\u001b[0m:\u001b[34m~/Documents/Obsidian Vault\u001b[0m$ \u001b[?2004h",
       "closedAt": 1793312185531
     },
@@ -136,5 +150,5 @@
   "readlineShortcuts": true,
   "keepFocusOnEscape": true,
   "showUpdateNotice": true,
-  "lastSeenVersion": "1.5.0"
+  "lastSeenVersion": "1.6.1"
 }

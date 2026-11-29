@@ -4,5 +4,6 @@
     "heading-colors",
     "wider-horizontal-view",
     "pdf-thumbnail-current-highlight"
-  ]
+  ],
+  "showRibbon": true
 }
